@@ -1,0 +1,19 @@
+split,Channel,Anomaly,Communication Gap,Rare Event
+calibration,channel_41,2,0,1
+calibration,channel_42,2,0,1
+calibration,channel_43,2,0,1
+calibration,channel_44,2,0,1
+calibration,channel_45,2,0,1
+calibration,channel_46,2,0,1
+fit,channel_41,20,4,26
+fit,channel_42,20,4,26
+fit,channel_43,20,4,25
+fit,channel_44,20,4,25
+fit,channel_45,20,4,26
+fit,channel_46,20,4,25
+test,channel_41,29,0,36
+test,channel_42,28,0,35
+test,channel_43,28,0,36
+test,channel_44,28,0,35
+test,channel_45,28,0,36
+test,channel_46,27,0,35

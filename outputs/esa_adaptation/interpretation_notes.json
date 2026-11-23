@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-11-21T11:34:07.475964+00:00",
+  "calibration_interpretation": "Empirical normal calibration budget only; not a bound on replay FPR. Hybrid calibration uses the fixed calibration std reference whereas replay uses causal rolling std thresholds. This is explicitly an exploratory hybrid-reference calibration, not exchangeable same-distribution score calibration.",
+  "cache_integrity": "Root register verifies frozen source hashes before any cache use. Each completed cache verifies all persisted artifact hashes.",
+  "potential_zero_std": "The std branch requires positive calibration threshold; verify per channel and budget from archived scores. Nonpositive threshold invalidates hybrid results.",
+  "new_system_attribution": "local_residual is traditional raw robust-reference scoring. mstf_supported is a neural/raw-support AND system. hybrid_std_mstf is an OR system with the traditional rolling std branch, not a neural-only improvement.",
+  "event_caveat": "Episode counts alone can be reduced by long alarms. Report window FPR, ordinary-normal alert hours, total alert duty and maximum episode duration together.",
+  "development_partition": "2005-01-01 fitting end, 2005-05-01 calibration end, 2006-10-01 development evaluation end; prevents the March 31-April 1 anomaly crossing calibration/evaluation."
+}

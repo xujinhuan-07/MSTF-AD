@@ -1,0 +1,26 @@
+{
+  "channel": "channel_44",
+  "development": false,
+  "device": "cpu",
+  "fit_end": "2006-10-01 00:00:00+00:00",
+  "calibration_end": "2007-01-01 00:00:00+00:00",
+  "evaluation_end": "2262-04-11 23:47:16.854775807+00:00",
+  "fit_windows": 709378,
+  "calibration_windows": 26484,
+  "test_windows": 736326,
+  "reference": {
+    "center": 0.7976043820381165,
+    "scale": 0.009445786476135254
+  },
+  "artifacts_sha256": {
+    "fitting_history.parquet": "fe5a11f3fb6c6fc70ed2aea5eb6b560bf4d0ab87ae04c8ed8cbf8149fb157036",
+    "calibration.parquet": "d4b7da82324c298fd0ec23afdf6bd02ced6fcac954f822a00b426d9a32d4ab4b",
+    "evaluation.parquet": "d5ca2c6a3a2186333afa61db54590500098546986c832ea98acc5960236a3d99",
+    "fitting_examples.parquet": "4b9d326d72e6925c6376413ec1dd83cc1ebadfce04585d999e2516fd5710eff3",
+    "events.parquet": "107c0c9be25bd776ea6c61da10ad66d1459bf9bd963016c14599fa4e1a8560a2",
+    "scores.npz": "546240cdc1182fcbbf481d85ae8e9f3f498f06a2451ed0d39bd3554b05df16a6",
+    "mstf_weights.pt": "079418d6f5b19a8af09e0daa328bf13b791b525249724fb26b3727f4ba185931",
+    "mstf_preprocessing.pkl": "6679134c387396cd285dc20b8a1b9d54edc66040631d8480d788ab376ad697bc",
+    "mstf_training_loss.csv": "9e8f2b9ba6869645b9e424f47b201792c5f2f0a16a69a707e710037f8b7a34b3"
+  }
+}

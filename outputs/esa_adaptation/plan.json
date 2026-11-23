@@ -1,0 +1,53 @@
+{
+  "seed": 42,
+  "settings": {
+    "history_days": 30,
+    "lag_days": 1,
+    "min_history_windows": 2016,
+    "guard_width_iqr": 6.0,
+    "max_center_step_iqr": 0.25,
+    "scale_ratio_lower": 0.95,
+    "scale_ratio_upper": 1.05,
+    "scale_floor_training_iqr": 0.1,
+    "scale_ceiling_training_iqr": 10.0
+  },
+  "reference_modes": [
+    "unfiltered",
+    "guarded"
+  ],
+  "budgets": [
+    0.001,
+    0.005,
+    0.01
+  ],
+  "development": {
+    "channel": "channel_41",
+    "fit_end": "2005-01-01",
+    "calibration_end": "2005-05-01",
+    "evaluation_end": "2006-10-01"
+  },
+  "replay": {
+    "channels": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "fit_end": "2006-10-01",
+    "calibration_end": "2007-01-01"
+  },
+  "calibration": "Each complete system re-calibrated to the same normal-window budget, including hybrid maxima.",
+  "selection": "Both reference candidates retained. Primary is guarded, regardless of development outcome; no official-test tuning.",
+  "success": "Retain every MSTF-fixed unique anomaly, reduce false episodes and window FPR. Also compare to stronger global_std rolling; do not attribute hybrid success to MSTF alone.",
+  "scope": "Exploratory additional chronological replay on previously inspected ESA data; one seed, not an untouched external test.",
+  "source_sha256": {
+    "esa_adaptation.py": "0ef73debf7f096ab407dd4e30558631d8198f93506aa2810fa713ea361ace722",
+    "esa_experiment.py": "ef9e839d0c8e8f77fe4dd8ab48541997976959aa026f4d5e44d933efa44d6b99",
+    "esa_rolling.py": "4a7244a748afaef92d0f81fe9c9ca6bcf1e5448359a9e9f63febfccc910543bf",
+    "esa_audit.py": "9890360e7bc40ac6804fa8dd7b1b67791f6ee9c1aafc2b38affb4dcf344dd7f9",
+    "mstf.py": "6309074b04fee723610687b1336b53272a78290080e7592c2e81677d92603bbc"
+  },
+  "created_utc": "2026-11-21T11:33:30.071159+00:00"
+}

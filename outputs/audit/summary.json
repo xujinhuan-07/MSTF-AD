@@ -1,0 +1,88 @@
+{
+  "source": "https://zenodo.org/records/15108715",
+  "verified_md5": {
+    "dataset.csv": "5246fdc5e4630a4cecbf7fb6bc8b795e",
+    "segments.csv": "72f109630abb933a386106897a631188"
+  },
+  "columns": {
+    "dataset.csv": [
+      "segment",
+      "anomaly",
+      "train",
+      "channel",
+      "sampling",
+      "duration",
+      "len",
+      "mean",
+      "var",
+      "std",
+      "kurtosis",
+      "skew",
+      "n_peaks",
+      "smooth10_n_peaks",
+      "smooth20_n_peaks",
+      "diff_peaks",
+      "diff2_peaks",
+      "diff_var",
+      "diff2_var",
+      "gaps_squared",
+      "len_weighted",
+      "var_div_duration",
+      "var_div_len"
+    ],
+    "segments.csv": [
+      "channel",
+      "timestamp",
+      "value",
+      "label",
+      "sampling",
+      "anomaly",
+      "segment",
+      "train"
+    ]
+  },
+  "segment_count": 2123,
+  "point_count": 303493,
+  "channel_count": 9,
+  "splits": {
+    "test": {
+      "nominal": 416,
+      "anomalous": 113
+    },
+    "train": {
+      "nominal": 1273,
+      "anomalous": 321
+    }
+  },
+  "length_quantiles": {
+    "0.0": 8.0,
+    "0.25": 40.0,
+    "0.5": 70.0,
+    "0.75": 201.0,
+    "1.0": 1040.0
+  },
+  "duration_seconds_quantiles": {
+    "0.0": 35.0,
+    "0.25": 175.0,
+    "0.5": 225.0,
+    "0.75": 330.0,
+    "1.0": 1335.0
+  },
+  "sampling_value_counts": {
+    "1": 793,
+    "5": 1330
+  },
+  "nonfinite_signal_values": 0,
+  "zero_signal_values": 46671,
+  "nonfinite_features": {},
+  "duplicate_timestamps_within_segment": 0,
+  "shared_channel_timestamp_test_rows": 0,
+  "shared_channel_timestamp_test_segments": 0,
+  "overlapping_same_channel_test_segments": 0,
+  "raw_text_label_by_anomaly": {
+    "anomaly": {
+      "0": 203229,
+      "1": 100264
+    }
+  }
+}

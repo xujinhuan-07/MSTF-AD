@@ -1,0 +1,375 @@
+{
+  "date": "2026-11-23",
+  "project": "小卫星遥测异常检测与低误报告警",
+  "status": "双人完整分工方案，姓名以成员 A 和成员 B 暂代",
+  "basis": "现有成果作为共同项目基础；个人贡献按实际接管、复现、修改、分析与验收记录填写。比例为工作量目标，不是已完成工时统计。",
+  "members": [
+    {
+      "id": "A",
+      "name": null,
+      "role": "时序表征、多尺度编码与时序对照实验负责人",
+      "target_share": "约 50%",
+      "responsibilities": [
+        "原始测点校验、采样缺口与零值处理；主导 OPSSAT 波形编码和 ESA 因果时间窗口构造",
+        "主导 MSTF 时序分支：多尺度卷积、有效掩码池化和时序表示",
+        "主导 CNN、LSTM、TCN、Transformer 对照，以及单尺度/多尺度和序列长度实验",
+        "主导 ESA 输入工况校正与历史/跨通道上下文时序实验，分析输入处理对异常证据的影响",
+        "负责模型导出、现场推理、CSV 导入流程，实验总览与波形诊断两页",
+        "负责启动、依赖与打包验收的执行；整理时序算法与实验的个人记录"
+      ],
+      "code_groups": {
+        "data_and_model": [
+          "opssat.py",
+          "audit.py",
+          "sequences.py",
+          "comparison_models.py"
+        ],
+        "drift_and_context": [
+          "esa_input_adaptation.py",
+          "esa_input_review.py",
+          "esa_context_data.py",
+          "esa_context_model.py",
+          "esa_context_experiment.py",
+          "esa_context_evaluation.py",
+          "esa_context_diagnostics.py",
+          "esa_context_review.py"
+        ],
+        "inference_and_explanations": [
+          "predict.py",
+          "audit_imports.py"
+        ],
+        "delivery": [
+          "preflight.py",
+          "verify_installation.py",
+          "launch_demo.py",
+          "launch_demo.cmd",
+          "launch_demo.ps1",
+          "build_release.py",
+          "requirements-windows39.lock.txt"
+        ],
+        "shared_file_sections": [
+          "mstf.py：TemporalEncoder；与 B 联调 MSTF.forward 的时序输入",
+          "preprocessing.py：序列变换与通道缩放部分；统计变换由 B 主责",
+          "experiment.py、extended_experiments.py：时序配置、序列长度、神经基线与训练调度；与 B 共同冻结划分和配置",
+          "esa_experiment.py：测点读取、因果窗口和神经时序输入；阈值与事件评价由 B 主责",
+          "imports.py：CSV 解析、缓存、推理与下载；describe 统计特征定义由 B 主责",
+          "server.py：数据目录、现场诊断、导入接口及模型推理整合",
+          "web/index.html、web/dashboard.js：overview 与 diagnosis；导入交互由 A、解释内容由 B 提供",
+          "tests/test_extended.py 的四类时序基线、test_esa_input_adaptation、test_esa_context_* 的数据/模型部分及导入流程检查"
+        ]
+      },
+      "evidence": [
+        "outputs/audit",
+        "outputs/mstf",
+        "outputs/mstf_test",
+        "outputs/extended",
+        "outputs/esa_input_adaptation",
+        "outputs/esa_context",
+        "outputs/demo_model",
+        "outputs/imports",
+        "outputs/clean_environment",
+        "dist"
+      ],
+      "deliverables": [
+        "时序输入与多尺度编码说明及本人复现记录",
+        "神经时序基线、尺度和长度实验图表",
+        "ESA 时序输入/上下文对照及失败案例分析",
+        "总览、波形诊断和导入流程的实现与验收记录",
+        "启动与打包验收记录、个人报告的时序算法材料"
+      ],
+      "report_focus": "时序表征与多尺度特征学习；重点分析时序基线、尺度/长度消融、ESA 输入和上下文实验，补充诊断应用与运行验收",
+      "defense_focus": "四通道编码、多尺度卷积和时序对照实验；演示实验总览、波形诊断与导入",
+      "algorithm_research": [
+        "构造幅值、相对形态、实测峰值和有效掩码四通道序列，保留时间间隔与缺口",
+        "设计并解释 TemporalEncoder 的多尺度卷积、掩码均值/最大值池化和表示投影",
+        "研究不同时间尺度、编码长度与序列模型对局部尖峰、平台和形态异常的影响",
+        "构造 ESA 因果历史窗口、历史上下文与输入工况校正，复核是否削弱真实异常证据"
+      ],
+      "controlled_experiments": [
+        "时序模型对照：仅时序分支、1D-CNN、LSTM、TCN、Transformer；统一划分与校准规则",
+        "结构消融：同参数量单尺度 (9,9,9) 与多尺度 (3,7,17)；分析结果接近或不占优的情形",
+        "序列长度实验：依据已保存配置比较长度变化，控制其他条件并分析运算代价",
+        "ESA 时序输入实验：原始输入与工况校正、无上下文与历史/跨通道上下文；同时核对异常事件与背景告警",
+        "与 B 共同验证完整 MSTF：核对时序分支带来的增益及异常案例，不重复认领同一组联合结果"
+      ],
+      "report_materials": [
+        "时序输入处理与编码流程说明",
+        "时序编码器及多尺度结构说明",
+        "时序基线、尺度/长度对照图表",
+        "ESA 输入/上下文对照与典型失败案例",
+        "本人页面、导入与运行验收记录"
+      ]
+    },
+    {
+      "id": "B",
+      "name": null,
+      "role": "统计表征、门控融合与低误报决策实验负责人",
+      "target_share": "约 50%",
+      "responsibilities": [
+        "统计特征定义、拟合集变换与新特征分组；主导 ESA 事件标注校验与评价口径",
+        "主导 MSTF 统计分支、门控/拼接融合、分类头、类别加权损失与校准阈值",
+        "主导传统基线、统计/时序/融合消融、损失与新特征对照，分析融合机制的增益与局限",
+        "主导 ESA 固定/滚动阈值、参考隔离、支持分支与正常关系预测对照，核对事件保留和误报代价",
+        "负责 Integrated Gradients 判定依据、模型实验与连续告警两页及全局布局",
+        "负责结果汇总、指标一致性、研究对照和材料整合；整理融合与决策实验的个人记录"
+      ],
+      "code_groups": {
+        "experiments": [
+          "baselines.py",
+          "quality_features.py",
+          "quality_pilot.py",
+          "quality_ablation.py",
+          "review_quality_ablation.py",
+          "audit_ablation_device.py",
+          "improvement_pilot.py",
+          "improvement_ensembles.py",
+          "assess_improvements.py",
+          "analyze_extended.py",
+          "case_study.py"
+        ],
+        "data_and_replay": [
+          "esa_members.json",
+          "fetch_esa_channel.ps1",
+          "esa_extract.py",
+          "esa_audit.py",
+          "esa_rolling.py",
+          "esa_compare.py"
+        ],
+        "drift_and_context": [
+          "esa_adaptation.py",
+          "esa_adaptation_review.py",
+          "esa_conditional.py"
+        ],
+        "inference_and_explanations": [
+          "explanations.py",
+          "audit_explanations.py"
+        ],
+        "delivery": [
+          "research_archive.py",
+          "prepare_materials.py"
+        ],
+        "shared_file_sections": [
+          "mstf.py：MSTF.statistics、gate、fusion、classifier 及融合计算；TemporalEncoder 由 A 主责",
+          "preprocessing.py：统计特征变换；imports.py 的 describe 特征定义，与 A 核对导入流程",
+          "experiment.py、extended_experiments.py：损失、融合/统计配置、传统基线和决策实验；与 A 共同冻结划分和配置",
+          "esa_experiment.py：统计基线、阈值校准、事件评价；原始时间窗口由 A 主责",
+          "server.py：模型实验、参数实验、判定依据、ESA 查询及研究记录接口",
+          "web/index.html、web/dashboard.js：models 与 alerts；全局布局、导航和对应样式",
+          "tests/test_calibration_rank、test_quality*、test_improvement、test_explanations，test_extended 的传统基线/决策部分以及 ESA 阈值/事件/关系预测检查"
+        ]
+      },
+      "evidence": [
+        "outputs/baselines",
+        "outputs/mstf",
+        "outputs/mstf_test",
+        "outputs/extended",
+        "outputs/improvement_pilot",
+        "outputs/improvement_assessment",
+        "outputs/quality_pilot",
+        "outputs/quality_ablation",
+        "outputs/explanations",
+        "outputs/esa_audit",
+        "outputs/esa",
+        "outputs/esa_rolling",
+        "outputs/esa_adaptation",
+        "outputs/esa_conditional"
+      ],
+      "deliverables": [
+        "统计分支、门控融合、损失和校准策略说明及本人复现记录",
+        "传统基线、融合/损失/新特征消融图表",
+        "ESA 阈值策略、关系预测与逐事件得失分析",
+        "模型实验、连续告警及贡献解释的实现与验收记录",
+        "公开研究对照与个人报告的融合决策材料"
+      ],
+      "report_focus": "统计特征与门控融合及低误报决策；重点分析传统基线、融合/损失/特征消融、ESA 阈值与事件评价，补充贡献解释及可视化",
+      "defense_focus": "统计分支、门控融合、类别加权与阈值校准；演示模型实验、贡献解释和连续告警",
+      "algorithm_research": [
+        "实现并解释统计特征分支及仅在拟合集估计的统计变换；研究稳定性、缺口与动态新特征",
+        "实现并解释门控权重、双分支拼接对照、融合表示与分类头，这是共享核心神经模型的一部分",
+        "研究类别加权 BCE 与普通 BCE、校准误报预算和阈值选择；区分模型得分与实际告警决策",
+        "设计固定阈值、滚动分位数、滚动中位数策略及事件合并/去重评价",
+        "分析统计/时序输入贡献和稀有正常误报，解释结果的适用范围"
+      ],
+      "controlled_experiments": [
+        "传统模型对照：逻辑回归、RBF-SVM、随机森林、Isolation Forest、XGBoost；统一划分与校准规则",
+        "融合消融：仅统计、仅时序、直接拼接、门控融合；以 A 的时序结果为共同控制并主导融合对照",
+        "训练与特征对照：加权/普通 BCE，新特征组拆分；负责学习率、Dropout、正样本权重及阈值规则结果分析",
+        "ESA 决策对照：相同分数上的固定/滚动阈值，参考隔离和支持分支、Ridge 关系预测；核对事件 ID、误报率、告警段和告警小时",
+        "与 A 共同核对完整 MSTF 在两数据集上的结果，保留不占优和未通过联合门槛的结论"
+      ],
+      "report_materials": [
+        "统计特征及门控融合流程说明",
+        "损失、校准与告警策略说明",
+        "传统基线及融合/损失/特征对照图表",
+        "ESA 策略取舍、逐事件结果及贡献解释案例",
+        "本人页面、结果汇总与指标核验记录"
+      ]
+    }
+  ],
+  "shared_contracts": [
+    "A 主导时序分支，B 主导统计分支与融合决策；两人共同集成同一个 MSTF，而非各自认领整个模型",
+    "两人均参与 OPSSAT 与 ESA，分别按照时序建模和统计融合/阈值决策分解个人贡献；报告都说明两个公开数据集的作用",
+    "仅时序与完整模型等共同控制可以被双方分析引用，须注明主导配置与共同验证，不重复记为两项独立开发",
+    "冻结同一数据划分、拟合范围、种子与评价规则；各自主导的实验按预定配置比较，不为个人报告另挑最优结果",
+    "共享源文件按类、方法和实验配置协作，A 集成推理与运行交付，B 整合结果与材料；修改核心模型或指标需双方复核",
+    "A 负责总览、波形诊断、导入及运行验收，B 负责模型实验、连续告警、贡献解释及全局布局；共同检查页面与实际模型/实验一致",
+    "各自维护本人算法和实验测试；完整回归由 A 执行，B 复核统计指标、事件计数与解释结论",
+    "公开研究对照和答辩手册由两人分别供稿，B 整理，A 复核时序与输入实验；组长由两人实际确定"
+  ],
+  "report_rules": [
+    "两人使用同一个完整项目主题与课程模板，每人独立提交一份个人报告",
+    "本人主责详述，对方主责简要概括并注明协作来源；不将两个数据集割裂成互不关联的项目",
+    "项目整体包含两个公开数据集，两份报告都交代总体设计和两个数据集的作用，详细实验分别围绕本人主责展开",
+    "双方都能够说明共享的数据划分、误报预算和指标定义；各自回答本人算法、实验和参数问题",
+    "已存在的代码和实验不能替代个人实际参与记录；保存复现命令、修改说明、图表解读及验收结果",
+    "按课程要求独立组织报告正文，当前分工材料作为计划与证据索引使用"
+  ],
+  "handoff_sequence": [
+    "先共同走通完整 MSTF 的输入、两分支、融合、损失和校准流程，各自解释主责模块",
+    "A 复现一组时序结构实验，B 复现一组融合/决策实验，共同核对控制组",
+    "两人分别整理 OPSSAT 与 ESA 中属于本人方向的实验和失败案例，并复核本人页面",
+    "联合完成整合与验收后，按实际工作分别撰写以时序学习、融合决策为主线的个人报告"
+  ],
+  "current_pending_assignment": {
+    "A": [
+      "浏览器 CSV 导入至下载的实际操作验收；此前自动文件选择未获授权",
+      "组织第二台实体机运行验收并记录环境"
+    ],
+    "B": [
+      "复核目标电脑上的模型/告警页面、贡献解释和事件结果"
+    ],
+    "both": [
+      "各自主导模块与对照实验的实际复现、分析和记录",
+      "后续个人报告及答辩演练"
+    ]
+  },
+  "revision": "两人分别主导核心模型模块及对照实验；数据集用于共同验证，不按数据集切断算法职责",
+  "purpose": "两人共同完成同一项目，各自主导核心算法、对照实验及应用模块，分别形成独立报告与答辩材料。",
+  "allocation_matrix": [
+    [
+      "数据与预处理",
+      "原始测点校验、波形分析、四通道序列编码、因果时间窗口",
+      "统计特征、拟合集变换、事件标注核验与统一评价口径"
+    ],
+    [
+      "核心算法",
+      "时序分支、多尺度卷积、掩码池化与时序表示",
+      "统计分支、门控/拼接融合、分类头、类别加权与校准"
+    ],
+    [
+      "基线对照",
+      "1D-CNN、LSTM、TCN、Transformer",
+      "逻辑回归、RBF-SVM、随机森林、Isolation Forest、XGBoost"
+    ],
+    [
+      "消融与参数",
+      "单尺度/多尺度、序列长度及相应代价分析",
+      "单分支/拼接/门控、加权/普通 BCE、新特征组及决策参数"
+    ],
+    [
+      "ESA 对照",
+      "输入工况校正、历史与跨通道上下文时序实验",
+      "固定/滚动阈值、参考隔离/支持分支、正常关系预测与逐事件评价"
+    ],
+    [
+      "系统页面",
+      "实验总览、波形诊断及 CSV 导入流程",
+      "模型实验、连续告警、贡献解释展示及全局布局"
+    ],
+    [
+      "工程与验证",
+      "模型导出、CPU 推理整合、启动入口、依赖和打包验收",
+      "贡献解释算法、实验记录整合、指标与事件计数复核、文献对照"
+    ],
+    [
+      "个人材料",
+      "时序建模方法、相应实验图表与运行验收记录",
+      "统计融合与决策方法、相应实验图表与结果分析"
+    ]
+  ],
+  "workload_note": "两人目标各约 50%。时序基线和长序列回放、融合/特征/阈值对照都计入研究工作；按实际复现、修改、分析和工程任务核对工作量。共享控制组和最终联调不重复计算。",
+  "milestones": [
+    {
+      "stage": "成果与方案核对",
+      "A": "走通原始测点到时序编码与模型预测的流程",
+      "B": "走通统计特征、门控融合到校准告警的流程",
+      "joint_output": "确认个人主责、共享接口和现有实验配置清单"
+    },
+    {
+      "stage": "分模块复现与分析",
+      "A": "复核时序基线、尺度/长度及 ESA 输入/上下文结果",
+      "B": "复核传统基线、融合/损失/特征及 ESA 决策结果",
+      "joint_output": "分别记录命令、配置、输出和结果解释，保持冻结评价口径"
+    },
+    {
+      "stage": "联合实验核验",
+      "A": "核查共同控制的时序输入、训练与推理一致性",
+      "B": "核查共同控制的融合、损失、阈值和指标计算",
+      "joint_output": "形成完整模型对照表及失败/误报/漏报案例记录"
+    },
+    {
+      "stage": "系统整合与验收",
+      "A": "检查总览、诊断、导入、模型导出及目标环境启动",
+      "B": "检查模型实验、告警、解释图表及显示数值",
+      "joint_output": "共同核对界面与真实模型/实验，保存测试、运行和交付清单"
+    },
+    {
+      "stage": "报告与答辩准备",
+      "A": "独立整理时序方法、实验和工程记录",
+      "B": "独立整理融合决策、实验和解释材料",
+      "joint_output": "各自提交个人报告，分段演示并回答本人模块问题"
+    }
+  ],
+  "report_chapter_boundary": [
+    [
+      "背景与总体方案",
+      "分别阐明共同业务问题、两个数据集与总体流程",
+      "分别阐明共同业务问题、两个数据集与总体流程"
+    ],
+    [
+      "数据处理",
+      "详写原始时间轴、采样缺口、序列编码和因果窗口",
+      "详写统计特征、拟合变换、事件类别与评价划分"
+    ],
+    [
+      "算法设计",
+      "详写时序编码器、多尺度卷积和上下文输入",
+      "详写统计分支、门控融合、损失与阈值策略"
+    ],
+    [
+      "实验与结果",
+      "详写时序基线、尺度/长度、输入/上下文对照",
+      "详写传统基线、融合/损失/特征、阈值/事件对照"
+    ],
+    [
+      "工程与案例",
+      "详写总览、诊断、导入及运行验收，分析时序案例",
+      "详写模型实验、告警和贡献解释，分析融合与告警案例"
+    ],
+    [
+      "总结与个人贡献",
+      "总结本人实际工作、失败分析和学习体会",
+      "总结本人实际工作、失败分析和学习体会"
+    ]
+  ],
+  "acceptance_criteria": {
+    "A": [
+      "能够独立解释并复核四通道序列、多尺度卷积和掩码池化",
+      "能够给出本人时序对照实验的配置、指标、代价与局限",
+      "能够演示总览、波形诊断、导入流程并说明模型导出与启动",
+      "能够定位本人代码、实验输出和验证记录"
+    ],
+    "B": [
+      "能够独立解释并复核统计分支、门控融合、损失和校准阈值",
+      "能够给出本人融合/特征/决策实验的配置、指标与局限",
+      "能够演示模型实验、连续告警及判定依据，并解释事件计数",
+      "能够定位本人代码、实验输出和验证记录"
+    ],
+    "both": [
+      "能够说明同一个完整模型及两数据集的作用",
+      "共享结果标明主导与共同验证，个人贡献与实际记录一致",
+      "个人报告保留完整模板、图表分析与参考来源，对对方主责简要概括",
+      "如实说明不占优实验、ESA 漂移尚未解决及尚待执行的验收项目"
+    ]
+  }
+}

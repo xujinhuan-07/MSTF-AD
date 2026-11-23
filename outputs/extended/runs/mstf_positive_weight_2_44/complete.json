@@ -1,0 +1,17 @@
+{
+  "model": "mstf",
+  "seed": 44,
+  "setting": {
+    "name": "positive_weight_2",
+    "factor": "positive_weight",
+    "value": "2.0",
+    "length": 128,
+    "learning_rate": 0.001,
+    "dropout": 0.2,
+    "positive_weight": 2.0
+  },
+  "parameters": 21121,
+  "positive_weight": 2.0,
+  "training_seconds": 7.436377999999877,
+  "finished_utc": "2026-11-21T09:40:28.418323+00:00"
+}

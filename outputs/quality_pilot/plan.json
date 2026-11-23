@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "modes": [
+    "original",
+    "capacity_control",
+    "quality"
+  ],
+  "fold_seed": 20261121,
+  "inner_split_seed": "900+fold",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 30,
+  "device": "cuda",
+  "features": [
+    "zero_fraction",
+    "zero_run_fraction",
+    "flat_pair_fraction",
+    "flat_run_fraction",
+    "gap_time_fraction",
+    "log_max_gap_ratio",
+    "max_step_over_spread",
+    "mean_step_over_spread",
+    "normalized_slope",
+    "head_tail_shift",
+    "lag1_correlation",
+    "robust_outlier_fraction",
+    "peak_asymmetry",
+    "relative_variation"
+  ],
+  "feature_labels_used": false,
+  "dataset_md5": {
+    "dataset.csv": "5246fdc5e4630a4cecbf7fb6bc8b795e",
+    "segments.csv": "72f109630abb933a386106897a631188"
+  },
+  "preprocessing": "Original 18 statistics transformed on fitting rows; quality columns separately transformed on fitting rows only.",
+  "controls": "original=18 features; capacity_control=18 + 14 constant zeros; quality=18 + 14 observed descriptors",
+  "training": {
+    "length": 128,
+    "lr": 0.001,
+    "dropout": 0.2,
+    "weight_decay": 0.0001,
+    "gradient_clip": 5.0,
+    "batch_size": 64,
+    "objective": "fit-class-ratio weighted BCE",
+    "scheduler": "cosine",
+    "checkpoint": "epoch 30; no evaluation-based stopping"
+  },
+  "promotion_rule": {
+    "pauc_gain_min": 0.005,
+    "recall_gain_min": 0.01,
+    "fpr_increase_max": 0.0025,
+    "ap_decrease_max": 0.003,
+    "fold_wins_min": 2,
+    "comparison": "Must pass against both controls"
+  },
+  "source_sha256": {
+    "quality_pilot.py": "27ac27742c3ca11a0308d5843f0d954c7dce51323ea95d44e5c17c24701693c1",
+    "quality_features.py": "fde3f109801330c0ad77160557ca8bcffca1da78ddf37baf6ad512bc74c68ba8",
+    "improvement_pilot.py": "11cb32846960f55baf5111ee38f8f4a144d3cbe586a8ba16ab13712d412c42cb",
+    "mstf.py": "6309074b04fee723610687b1336b53272a78290080e7592c2e81677d92603bbc",
+    "sequences.py": "2ab7666daeeadf01447c6202ba5cc2bc4316dacdbf842b4d07ee16b5b01d659d",
+    "preprocessing.py": "35431bc7418e4fec1f62f01611d1ebbf360eecd2de47be6041f25fc7648717dd"
+  },
+  "created_utc": "2026-11-21T11:18:27.758958+00:00"
+}

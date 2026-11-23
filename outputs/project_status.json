@@ -1,0 +1,45 @@
+{
+  "reviewed_date": "2026-11-23",
+  "timezone": "Asia/Shanghai",
+  "overall_status": "functional_deliverables_ready_report_deferred",
+  "current_scope": "停止追加模型优化，补齐系统功能与交付；报告暂缓",
+  "completed": [
+    {"item": "OPSSAT-AD 数据审计及官方划分", "evidence": "outputs/audit/summary.json"},
+    {"item": "ESA 六通道连续回放与策略对照", "evidence": "outputs/esa_rolling/group_policy_metrics.csv"},
+    {"item": "同协议基线、消融和参数实验", "evidence": "README.md"},
+    {"item": "四模块界面与 CPU 现场推理", "evidence": "server.py"},
+    {"item": "模型判定依据与两类归因 CSV", "evidence": "explanations.py"},
+    {"item": "新片段导入、校验、真实检测与导出", "evidence": "imports.py"},
+    {"item": "五批后续实验记录接入页面", "evidence": "research_archive.py"},
+    {"item": "三项公开研究的协议对照", "evidence": "docs/published_comparison.html"},
+    {"item": "演示与答辩手册", "evidence": "docs/defense_guide.html"},
+    {"item": "提交包构建与独立解压验收流程", "evidence": "build_release.py"},
+    {"item": "全新依赖安装、122 项测试与 Python 启动验收", "evidence": "outputs/clean_environment/summary.json"},
+    {"item": "双击启动入口验收", "evidence": "outputs/clean_environment/cmd_startup.json"},
+    {"item": "53 个依赖的版本与安装包校验锁定", "evidence": "requirements-windows39.lock.txt"}
+  ],
+  "latest_verification": {
+    "unit_and_integration_tests": {"passed": 122, "failed": 0, "log": "outputs/clean_environment/full_tests.log", "environment": "新建 venv；官方 PyPI 安装；无原环境 site-packages"},
+    "fresh_installation": {"passed": true, "python": "3.9.25 Windows x64", "application_dependencies": 53, "dependency_conflicts": false, "evidence": "outputs/clean_environment/summary.json"},
+    "startup_entries": {"python": true, "cmd": true, "powershell_policy_modified": false},
+    "explanation_audit": {"segments": 529, "passed_completeness_tolerance": 529, "summary": "outputs/explanations/summary.json"},
+    "browser": {
+      "checked": ["导入表单显示", "导入表单窄屏无横向溢出", "探索记录切换与结论显示", "公开研究对照与答辩手册排版", "控制台无警告或错误"],
+      "screenshot": "outputs/demo/import_workflow.jpg",
+      "not_verified": "浏览器文件选择动作被拒绝授权；未继续上传。导入真实推理与导出已通过本机 HTTP 检查。"
+    },
+    "model_retrained_or_replaced": false
+  },
+  "remaining": [
+    {"item": "第二台实体机验证", "status": "requires_target_environment", "acceptance": "同机全新依赖环境和独立解压验收已通过；第二台实体机尚未验证"},
+    {"item": "浏览器文件选择到结果下载的完整操作验证", "status": "not_authorized_in_browser", "acceptance": "此前文件选择授权被拒绝，未尝试绕过；模型计算、解析、导出与错误输入由本机 HTTP 测试验证"},
+    {"item": "课程 Word 报告", "status": "deferred_by_user", "acceptance": "后续按模板与实际分工独立撰写"}
+  ],
+  "research_limitations": [
+    "ESA 神经模型漂移与异常事件保留联合目标尚未达成，按用户安排不再追加优化",
+    "归因数值核对通过不等于物理故障因果解释成立",
+    "当前界面的 ESA 和模型实验读取已完成实验，不在页面重新训练"
+  ],
+  "release_evidence": "每个 dist 批次单独保存 acceptance.json、SHA256SUMS.txt；构建成功后 outputs/release_acceptance.json 指向最新验收",
+  "next_item": "在目标电脑实际完成实体换机与浏览器导入操作验收；课程报告按用户安排暂缓"
+}

@@ -1,0 +1,321 @@
+{
+  "schema": 1,
+  "created_utc": "2026-11-22T07:16:40.699606+00:00",
+  "source_script": "D:\\智能算法设计\\MSTF-AD\\esa_context_data.py",
+  "source_sha256": "6b09f7ec382f22e73d26dc0c0449b6a80e9077a9582e1258566115365569cf63",
+  "source_caches": [
+    {
+      "channel": "channel_41",
+      "cache_manifest": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_41\\scores_complete.json",
+      "cache_manifest_sha256": "268cf3d3910c358dbe0c33759cfc91a55a4d7c300241615580dcc810cd78a8b6",
+      "artifacts": [
+        {
+          "path": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_41\\fitting_history.parquet",
+          "sha256": "2ad9855f2114db65ba819ad20eee3e778abcc266fd0ecdc7382b0e2b38e4a371",
+          "selected_columns": [
+            "last"
+          ]
+        },
+        {
+          "path": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_41\\calibration.parquet",
+          "sha256": "ad9cbaa98b3903b541c0215dc9268540e19dc95ffbebe053b5bafdf3b267c0e1",
+          "selected_columns": [
+            "last"
+          ]
+        },
+        {
+          "path": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_41\\evaluation.parquet",
+          "sha256": "49a0088b90cec41d60201c88663c6a927b4159215654cb8d3710259221c5eb98",
+          "selected_columns": [
+            "last"
+          ]
+        }
+      ],
+      "partition_rows": {
+        "fitting_history.parquet": 709378,
+        "calibration.parquet": 26484,
+        "evaluation.parquet": 736326
+      }
+    },
+    {
+      "channel": "channel_42",
+      "cache_manifest": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_42\\scores_complete.json",
+      "cache_manifest_sha256": "6818bba798ca4be3664e6f1d0e58234dcc3b4a5d8df34b1cd4028635dd902d79",
+      "artifacts": [
+        {
+          "path": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_42\\fitting_history.parquet",
+          "sha256": "93a50a2d3a6adfc6f9d6e1867a83601062de7cd4fb2b1a759c912a228d65136f",
+          "selected_columns": [
+            "last"
+          ]
+        },
+        {
+          "path": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_42\\calibration.parquet",
+          "sha256": "c473080d4cec2d24a660572f0f0ec8acf1a8e058c7f5227fd65f02edfce2d66f",
+          "selected_columns": [
+            "last"
+          ]
+        },
+        {
+          "path": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_42\\evaluation.parquet",
+          "sha256": "434b1441111d46e7be088aeb9945954db6b6499a45f88127137d6411da0a588e",
+          "selected_columns": [
+            "last"
+          ]
+        }
+      ],
+      "partition_rows": {
+        "fitting_history.parquet": 709378,
+        "calibration.parquet": 26484,
+        "evaluation.parquet": 736326
+      }
+    },
+    {
+      "channel": "channel_43",
+      "cache_manifest": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_43\\scores_complete.json",
+      "cache_manifest_sha256": "f4b6e974b3e703eb07de89bd35e0fa3c74f4e85b94618c1d807826b578798db0",
+      "artifacts": [
+        {
+          "path": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_43\\fitting_history.parquet",
+          "sha256": "299649f457de41aeae2fa8669aebc45a5d2b4009b170e1789dd16f02fccf543e",
+          "selected_columns": [
+            "last"
+          ]
+        },
+        {
+          "path": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_43\\calibration.parquet",
+          "sha256": "8ae5d200931f3acc65122def684cb12d27f5049fd43f70fba849a46c856fe630",
+          "selected_columns": [
+            "last"
+          ]
+        },
+        {
+          "path": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_43\\evaluation.parquet",
+          "sha256": "15353d34fee634e6dc1040514f389bd0113ab88da60aaaa807a7b58a44a16522",
+          "selected_columns": [
+            "last"
+          ]
+        }
+      ],
+      "partition_rows": {
+        "fitting_history.parquet": 709378,
+        "calibration.parquet": 26484,
+        "evaluation.parquet": 736326
+      }
+    },
+    {
+      "channel": "channel_44",
+      "cache_manifest": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_44\\scores_complete.json",
+      "cache_manifest_sha256": "f826bfd84ac7180404f18e07d9022a1f353c24de0ab20aa8ea883497b53f2a64",
+      "artifacts": [
+        {
+          "path": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_44\\fitting_history.parquet",
+          "sha256": "fe5a11f3fb6c6fc70ed2aea5eb6b560bf4d0ab87ae04c8ed8cbf8149fb157036",
+          "selected_columns": [
+            "last"
+          ]
+        },
+        {
+          "path": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_44\\calibration.parquet",
+          "sha256": "d4b7da82324c298fd0ec23afdf6bd02ced6fcac954f822a00b426d9a32d4ab4b",
+          "selected_columns": [
+            "last"
+          ]
+        },
+        {
+          "path": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_44\\evaluation.parquet",
+          "sha256": "d5ca2c6a3a2186333afa61db54590500098546986c832ea98acc5960236a3d99",
+          "selected_columns": [
+            "last"
+          ]
+        }
+      ],
+      "partition_rows": {
+        "fitting_history.parquet": 709378,
+        "calibration.parquet": 26484,
+        "evaluation.parquet": 736326
+      }
+    },
+    {
+      "channel": "channel_45",
+      "cache_manifest": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_45\\scores_complete.json",
+      "cache_manifest_sha256": "73ed75ab9050e95b65b0553da83595b3f20104df506d1ad84ba41226608929e1",
+      "artifacts": [
+        {
+          "path": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_45\\fitting_history.parquet",
+          "sha256": "5fa0cd1d9ef7f4fec6067c88b1118510178ddb68aee92142626f7d19c1fb9bff",
+          "selected_columns": [
+            "last"
+          ]
+        },
+        {
+          "path": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_45\\calibration.parquet",
+          "sha256": "6e6379caa775a63828a67568865b4b5f641d2083732ad1440685d06947e80cea",
+          "selected_columns": [
+            "last"
+          ]
+        },
+        {
+          "path": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_45\\evaluation.parquet",
+          "sha256": "504084c90097a3a2dae1aacbfc96400ff599837c2caf3e9cf8800732f8fde9cc",
+          "selected_columns": [
+            "last"
+          ]
+        }
+      ],
+      "partition_rows": {
+        "fitting_history.parquet": 709378,
+        "calibration.parquet": 26484,
+        "evaluation.parquet": 736326
+      }
+    },
+    {
+      "channel": "channel_46",
+      "cache_manifest": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_46\\scores_complete.json",
+      "cache_manifest_sha256": "6459959e87b79ae1a36cb9e2d4d039aa40303ac5348650cd96bdd00591b67108",
+      "artifacts": [
+        {
+          "path": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_46\\fitting_history.parquet",
+          "sha256": "dfd5f270bb7413064327454b7c832951f112a2e310c47587a48f959dc6784987",
+          "selected_columns": [
+            "last"
+          ]
+        },
+        {
+          "path": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_46\\calibration.parquet",
+          "sha256": "b778a091f9b8744ae317a8f18507ba7c074dc46723d1bf90678c837614ed515f",
+          "selected_columns": [
+            "last"
+          ]
+        },
+        {
+          "path": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_adaptation\\replay\\channel_46\\evaluation.parquet",
+          "sha256": "46e2d70228c3e46a7bfae1a43ff2c93f549390e704fe0f3ff0eb10df9290982e",
+          "selected_columns": [
+            "last"
+          ]
+        }
+      ],
+      "partition_rows": {
+        "fitting_history.parquet": 709378,
+        "calibration.parquet": 26484,
+        "evaluation.parquet": 736326
+      }
+    }
+  ],
+  "grid_sha256": "e85929caba791d0eac462267e9bfc467825d931e0b102c44aa56e39c7b22bc73",
+  "context_columns_sha256": "f288acf3339c63e8254c5285e2f32d6e0bc429fb09b25d9fd90a2adfcf6349b4",
+  "channels": [
+    "channel_41",
+    "channel_42",
+    "channel_43",
+    "channel_44",
+    "channel_45",
+    "channel_46"
+  ],
+  "cadence": "5min",
+  "timezone": "UTC",
+  "endpoint": "right-labelled source bin end",
+  "first": "2000-01-01T01:00:00+00:00",
+  "last": "2014-01-01T00:00:00+00:00",
+  "rows": 1472821,
+  "grid_columns": [
+    {
+      "column": "channel_41",
+      "source": "last",
+      "available_at": "t (bin endpoint)",
+      "missing": "NaN; never filled"
+    },
+    {
+      "column": "channel_42",
+      "source": "last",
+      "available_at": "t (bin endpoint)",
+      "missing": "NaN; never filled"
+    },
+    {
+      "column": "channel_43",
+      "source": "last",
+      "available_at": "t (bin endpoint)",
+      "missing": "NaN; never filled"
+    },
+    {
+      "column": "channel_44",
+      "source": "last",
+      "available_at": "t (bin endpoint)",
+      "missing": "NaN; never filled"
+    },
+    {
+      "column": "channel_45",
+      "source": "last",
+      "available_at": "t (bin endpoint)",
+      "missing": "NaN; never filled"
+    },
+    {
+      "column": "channel_46",
+      "source": "last",
+      "available_at": "t (bin endpoint)",
+      "missing": "NaN; never filled"
+    },
+    {
+      "column": "channel_41__observed",
+      "source": "finite cached valid-window last availability",
+      "available_at": "t (bin endpoint)"
+    },
+    {
+      "column": "channel_42__observed",
+      "source": "finite cached valid-window last availability",
+      "available_at": "t (bin endpoint)"
+    },
+    {
+      "column": "channel_43__observed",
+      "source": "finite cached valid-window last availability",
+      "available_at": "t (bin endpoint)"
+    },
+    {
+      "column": "channel_44__observed",
+      "source": "finite cached valid-window last availability",
+      "available_at": "t (bin endpoint)"
+    },
+    {
+      "column": "channel_45__observed",
+      "source": "finite cached valid-window last availability",
+      "available_at": "t (bin endpoint)"
+    },
+    {
+      "column": "channel_46__observed",
+      "source": "finite cached valid-window last availability",
+      "available_at": "t (bin endpoint)"
+    }
+  ],
+  "missing_by_channel": {
+    "channel_41": 633,
+    "channel_42": 633,
+    "channel_43": 633,
+    "channel_44": 633,
+    "channel_45": 633,
+    "channel_46": 633
+  },
+  "all_channels_missing_slots": 633,
+  "default_context": {
+    "min_coverage": 0.5,
+    "scale_floor": 1e-08,
+    "fallback_scale": 1.0,
+    "require_full_window": true,
+    "exclude_target_current": true
+  },
+  "history_fields": [
+    "mean",
+    "std",
+    "slope_per_hour",
+    "coverage",
+    "valid",
+    "effective_scale",
+    "scale_fallback"
+  ],
+  "historical_scale": "population std (ddof=0), float64 compensated second moments with data-independent origin=0; variance within 8*eps*(abs(E[x^2])+abs(E[x])^2) set to zero, negative roundoff clipped; constant fixed effective-scale fallback, explicit flag",
+  "slope": "OLS using observed historical endpoints and elapsed hours; no interpolation",
+  "labels_read": false,
+  "imputation": "none",
+  "scaling_fit": "none; consumer must fit preprocessing using fitting rows only",
+  "caveat": "Cached last is available only on original valid-window endpoints; communication/warm-up masks are inherited from the previous benchmark cache."
+}

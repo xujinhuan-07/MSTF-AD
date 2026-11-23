@@ -1,0 +1,14 @@
+{
+  "stage": "development",
+  "channel": "channel_41",
+  "model": "ridge_full",
+  "sha256": {
+    "bundle.pkl": "a101ba6d664db71d1649cc754cdce016eb0f1031427f418256804a325306a719",
+    "cost.json": "b490ce67dab2f08574937d3fa92d6b0f688fb800eb7ca374aafe9164424059f9",
+    "daily_thresholds.parquet": "8e1ef645e574c5253e9874bf307171b9f714cc7c19797ddfd802d9eaba7a2243",
+    "event_background.csv": "9890c8c44392eba6aa313cc083695f62059c732dd1e4f04c0664b7cf69644df0",
+    "event_predictions.csv": "a7c9ce0b2a70407e34667def6196516a9cb56dab3fde1b6fd10b7941dee22acd",
+    "policy_metrics.csv": "691d4aeae8820107b4238ce9b48e25914df8f7fa9e040a01c2cbb75acf4281c2",
+    "scores.npz": "397dc8e9725ffd70f9a0adc08ff69f486da20c6ac6b6e02d5b6b299b67dbca81"
+  }
+}

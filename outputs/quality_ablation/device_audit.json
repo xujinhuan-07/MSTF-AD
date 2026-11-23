@@ -1,0 +1,20 @@
+{
+  "scope": "Post-selection deployment-device diagnostic, official training only",
+  "source_sha256": "a9ec34dff08ff7462a797eff49ffa3a4df6f906240e1c3e7faec6a6362d0baad",
+  "nominated_modes": [
+    "stability_gaps"
+  ],
+  "retrained": false,
+  "deployed": false,
+  "calibration": "Threshold recomputed from CPU calibration only; original CUDA assessment remains unchanged",
+  "mean_cpu_metrics": {
+    "stability_gaps": {
+      "recall": 0.877466251298027,
+      "fpr": 0.01231039585645579,
+      "pauc_01": 0.9120762427869187,
+      "average_precision": 0.969341283683771
+    }
+  },
+  "changed_validation_decisions": 0,
+  "note": "Do not apply a CUDA-calibrated threshold blindly to CPU scores. This is not new external validation."
+}

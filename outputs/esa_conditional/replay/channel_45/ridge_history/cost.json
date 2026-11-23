@@ -1,0 +1,14 @@
+{
+  "fit_seconds": 0.05393489999998735,
+  "calibration_inference_seconds": 0.16442169999999123,
+  "evaluation_inference_seconds": 4.243881000000002,
+  "parameters": 209,
+  "active_transformed_features": 28,
+  "device": "cpu",
+  "cpu_threads": 2,
+  "target_center": 0.8126155138015747,
+  "target_scale": 0.009327113628387451,
+  "target_scale_source": "ordinary-fitting IQR",
+  "ordinary_normal_fit_count": 16000,
+  "normal_fit_index_sha256": "926d336a9af003c1bf2285305a204a385aa22c20e1a4856a44f79626c98f8f69"
+}

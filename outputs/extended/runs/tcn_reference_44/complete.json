@@ -1,0 +1,17 @@
+{
+  "model": "tcn",
+  "seed": 44,
+  "setting": {
+    "name": "reference",
+    "factor": "reference",
+    "value": "reference",
+    "length": 128,
+    "learning_rate": 0.001,
+    "dropout": 0.2,
+    "positive_weight": null
+  },
+  "parameters": 25473,
+  "positive_weight": 3.9533678756476682,
+  "training_seconds": 357.5214401999999,
+  "finished_utc": "2026-11-21T09:35:36.400778+00:00"
+}

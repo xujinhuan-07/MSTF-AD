@@ -1,0 +1,10 @@
+# Keep reproducible source snapshots unchanged across Windows/Linux checkouts.
+# Frozen experiment records verify source SHA-256 values.
+* -text
+*.png binary
+*.jpg binary
+*.ttf binary
+*.pt binary
+*.npz binary
+*.pkl binary
+*.ubj binary

@@ -1,0 +1,15 @@
+group,feature,name_zh,definition_zh
+stability,zero_fraction,零值比例,观测值等于零的点数比例
+stability,zero_run_fraction,最长连续零值比例,长采样缺口会中断连续段
+stability,flat_pair_fraction,相邻恒值比例,只计算未跨长缺口的相邻点
+stability,flat_run_fraction,最长恒值段比例,长采样缺口会中断连续段
+gaps,gap_time_fraction,长缺口时间比例,仅统计超过三倍标称间隔的超额缺口
+gaps,log_max_gap_ratio,最大间隔对数比,log(1+最大采样间隔/标称间隔)
+dynamics,max_step_over_spread,最大局部跳变,未跨长缺口的最大绝对差/幅度尺度
+dynamics,mean_step_over_spread,平均局部变化,未跨长缺口的平均绝对差/幅度尺度
+dynamics,normalized_slope,归一化趋势斜率,归一化时间与幅度上的拟合斜率
+dynamics,head_tail_shift,首尾水平变化,(末20%均值-首20%均值)/幅度尺度
+dynamics,lag1_correlation,一阶相关性,未跨长缺口的相邻点相关系数
+dynamics,robust_outlier_fraction,稳健离群点比例,偏离中位数超过四倍稳健尺度的点数比例
+dynamics,peak_asymmetry,峰谷不对称性,(最大值+最小值-2*中位数)/幅度尺度
+dynamics,relative_variation,相对变化强度,标准差/(中位数绝对值+幅度尺度)

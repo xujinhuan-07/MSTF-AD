@@ -1,0 +1,24 @@
+{
+  "channel": "channel_45",
+  "raw_points": 15381169,
+  "bins_minutes": 5,
+  "lookback_bins": 12,
+  "fit_windows": 709378,
+  "training_examples": 16842,
+  "positive_training_examples": 450,
+  "calibration_windows": 26484,
+  "test_windows": 736326,
+  "seed": 42,
+  "device": "cuda",
+  "threshold_history_days": 30,
+  "history_lag_days": 1,
+  "min_history_windows": 4032,
+  "primary_budget": 0.001,
+  "budgets": [
+    0.001,
+    0.005,
+    0.01
+  ],
+  "daily_update_timezone": "UTC",
+  "threshold_history_labels": false
+}

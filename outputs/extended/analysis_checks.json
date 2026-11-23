@@ -1,0 +1,21 @@
+{
+  "completed_runs": 48,
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "torch_cuda": "11.3"
+  },
+  "independent_baselines": 9,
+  "main_model": "mstf",
+  "sensitivity_configurations": 11,
+  "sensitivity_training_runs": 33,
+  "new_baseline_training_runs": 15,
+  "sensitivity_scope": "development validation only",
+  "report_written": false,
+  "limitations": [
+    "Fixed compact baselines; not a reproduction of published paper settings or exhaustive hyperparameter optimization.",
+    "Neural models share representation, weighted BCE, 30 epochs and optimizer schedule, but parameter counts and wall time differ.",
+    "Sensitivity is one factor at a time and does not estimate interactions.",
+    "Test results are a supplementary comparison after the original test was already inspected; no untouched external test or new ESA runs are claimed.",
+    "Bootstrap intervals are exploratory, unadjusted for multiple comparisons, and conditional on the fixed models and dataset; they do not establish cross-mission generalization."
+  ]
+}

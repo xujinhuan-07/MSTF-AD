@@ -1,0 +1,14 @@
+{
+  "stage": "replay",
+  "channel": "channel_43",
+  "model": "ridge_full",
+  "sha256": {
+    "bundle.pkl": "943b0934cc7f2f00180b5f793108ebab3fd91a9f91db75cef5ca2f663c17d89e",
+    "cost.json": "096b7e8ca44f0fea8453a1eb55607625e26b64e3458c044c7e8cc78228c76e5b",
+    "daily_thresholds.parquet": "636a71eff9828748e5dd396f7f4a59b1931fe8e5f5e03f2d7773de1c74d1dbfc",
+    "event_background.csv": "a36ad4345c465825cdb8a5a4f1e6a68b3a78eeb4cd65e710ce065ff679b164f4",
+    "event_predictions.csv": "3ba278f435d6ea3796998eadf9f0648e3399250dce5e4405fbec147b65b1d4b4",
+    "policy_metrics.csv": "0525a1a28f9c46baf8724c6934999aa193b28f3821c54b791016f959077a361c",
+    "scores.npz": "9a866588ecfdcc40622cf1916b179fe2fef1cfaa062413ad6c048f85ed301492"
+  }
+}

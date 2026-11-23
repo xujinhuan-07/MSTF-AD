@@ -1,0 +1,17 @@
+{
+  "model": "mstf",
+  "seed": 44,
+  "setting": {
+    "name": "dropout_0.1",
+    "factor": "dropout",
+    "value": "0.1",
+    "length": 128,
+    "learning_rate": 0.001,
+    "dropout": 0.1,
+    "positive_weight": null
+  },
+  "parameters": 21121,
+  "positive_weight": 3.9533678756476682,
+  "training_seconds": 10.632925699999987,
+  "finished_utc": "2026-11-21T09:39:13.477841+00:00"
+}

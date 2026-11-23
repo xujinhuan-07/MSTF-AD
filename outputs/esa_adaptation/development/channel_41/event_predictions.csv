@@ -1,0 +1,487 @@
+event_id,category,has_valid_window,detected,delay_minutes,model,policy,budget
+id_100,Rare Event,True,True,0.88135,global_std,fixed,0.001
+id_101,Anomaly,True,True,1.63145,global_std,fixed,0.001
+id_102,Anomaly,True,True,4.4815,global_std,fixed,0.001
+id_103,Anomaly,True,True,1.63155,global_std,fixed,0.001
+id_104,Rare Event,True,True,3.1317,global_std,fixed,0.001
+id_106,Rare Event,True,False,,global_std,fixed,0.001
+id_107,Anomaly,True,True,4.34715,global_std,fixed,0.001
+id_109,Anomaly,True,True,4.2975,global_std,fixed,0.001
+id_16,Rare Event,True,True,39.88135,global_std,fixed,0.001
+id_100,Rare Event,True,True,0.88135,global_std,rolling_quantile,0.001
+id_101,Anomaly,True,True,1.63145,global_std,rolling_quantile,0.001
+id_102,Anomaly,True,True,69.48150000000001,global_std,rolling_quantile,0.001
+id_103,Anomaly,True,True,1.63155,global_std,rolling_quantile,0.001
+id_104,Rare Event,True,True,3.1317,global_std,rolling_quantile,0.001
+id_106,Rare Event,True,False,,global_std,rolling_quantile,0.001
+id_107,Anomaly,True,True,4.34715,global_std,rolling_quantile,0.001
+id_109,Anomaly,True,True,4.2975,global_std,rolling_quantile,0.001
+id_16,Rare Event,True,True,39.88135,global_std,rolling_quantile,0.001
+id_100,Rare Event,True,True,0.88135,global_std,rolling_median_shift,0.001
+id_101,Anomaly,True,True,1.63145,global_std,rolling_median_shift,0.001
+id_102,Anomaly,True,True,4.4815,global_std,rolling_median_shift,0.001
+id_103,Anomaly,True,True,1.63155,global_std,rolling_median_shift,0.001
+id_104,Rare Event,True,True,3.1317,global_std,rolling_median_shift,0.001
+id_106,Rare Event,True,True,6.68195,global_std,rolling_median_shift,0.001
+id_107,Anomaly,True,True,4.34715,global_std,rolling_median_shift,0.001
+id_109,Anomaly,True,True,4.2975,global_std,rolling_median_shift,0.001
+id_16,Rare Event,True,True,39.88135,global_std,rolling_median_shift,0.001
+id_100,Rare Event,True,False,,logistic_regression,fixed,0.001
+id_101,Anomaly,True,True,1.63145,logistic_regression,fixed,0.001
+id_102,Anomaly,True,True,4.4815,logistic_regression,fixed,0.001
+id_103,Anomaly,True,True,1.63155,logistic_regression,fixed,0.001
+id_104,Rare Event,True,False,,logistic_regression,fixed,0.001
+id_106,Rare Event,True,False,,logistic_regression,fixed,0.001
+id_107,Anomaly,True,True,4.34715,logistic_regression,fixed,0.001
+id_109,Anomaly,True,True,4.2975,logistic_regression,fixed,0.001
+id_16,Rare Event,True,False,,logistic_regression,fixed,0.001
+id_100,Rare Event,True,True,0.88135,logistic_regression,rolling_quantile,0.001
+id_101,Anomaly,True,True,1.63145,logistic_regression,rolling_quantile,0.001
+id_102,Anomaly,True,False,,logistic_regression,rolling_quantile,0.001
+id_103,Anomaly,True,False,,logistic_regression,rolling_quantile,0.001
+id_104,Rare Event,True,True,0.6317,logistic_regression,rolling_quantile,0.001
+id_106,Rare Event,True,False,,logistic_regression,rolling_quantile,0.001
+id_107,Anomaly,True,True,4.34715,logistic_regression,rolling_quantile,0.001
+id_109,Anomaly,True,True,4.2975,logistic_regression,rolling_quantile,0.001
+id_16,Rare Event,True,False,,logistic_regression,rolling_quantile,0.001
+id_100,Rare Event,True,True,0.88135,logistic_regression,rolling_median_shift,0.001
+id_101,Anomaly,True,False,,logistic_regression,rolling_median_shift,0.001
+id_102,Anomaly,True,False,,logistic_regression,rolling_median_shift,0.001
+id_103,Anomaly,True,False,,logistic_regression,rolling_median_shift,0.001
+id_104,Rare Event,True,False,,logistic_regression,rolling_median_shift,0.001
+id_106,Rare Event,True,False,,logistic_regression,rolling_median_shift,0.001
+id_107,Anomaly,True,True,4.34715,logistic_regression,rolling_median_shift,0.001
+id_109,Anomaly,True,True,4.2975,logistic_regression,rolling_median_shift,0.001
+id_16,Rare Event,True,False,,logistic_regression,rolling_median_shift,0.001
+id_100,Rare Event,True,False,,random_forest,fixed,0.001
+id_101,Anomaly,True,True,1.63145,random_forest,fixed,0.001
+id_102,Anomaly,True,True,4.4815,random_forest,fixed,0.001
+id_103,Anomaly,True,True,1.63155,random_forest,fixed,0.001
+id_104,Rare Event,True,False,,random_forest,fixed,0.001
+id_106,Rare Event,True,False,,random_forest,fixed,0.001
+id_107,Anomaly,True,False,,random_forest,fixed,0.001
+id_109,Anomaly,True,False,,random_forest,fixed,0.001
+id_16,Rare Event,True,False,,random_forest,fixed,0.001
+id_100,Rare Event,True,False,,random_forest,rolling_quantile,0.001
+id_101,Anomaly,True,True,1.63145,random_forest,rolling_quantile,0.001
+id_102,Anomaly,True,False,,random_forest,rolling_quantile,0.001
+id_103,Anomaly,True,True,11.63155,random_forest,rolling_quantile,0.001
+id_104,Rare Event,True,False,,random_forest,rolling_quantile,0.001
+id_106,Rare Event,True,False,,random_forest,rolling_quantile,0.001
+id_107,Anomaly,True,False,,random_forest,rolling_quantile,0.001
+id_109,Anomaly,True,False,,random_forest,rolling_quantile,0.001
+id_16,Rare Event,True,False,,random_forest,rolling_quantile,0.001
+id_100,Rare Event,True,False,,random_forest,rolling_median_shift,0.001
+id_101,Anomaly,True,True,1.63145,random_forest,rolling_median_shift,0.001
+id_102,Anomaly,True,True,4.4815,random_forest,rolling_median_shift,0.001
+id_103,Anomaly,True,True,1.63155,random_forest,rolling_median_shift,0.001
+id_104,Rare Event,True,False,,random_forest,rolling_median_shift,0.001
+id_106,Rare Event,True,False,,random_forest,rolling_median_shift,0.001
+id_107,Anomaly,True,False,,random_forest,rolling_median_shift,0.001
+id_109,Anomaly,True,False,,random_forest,rolling_median_shift,0.001
+id_16,Rare Event,True,False,,random_forest,rolling_median_shift,0.001
+id_100,Rare Event,True,False,,mstf,fixed,0.001
+id_101,Anomaly,True,True,11.63145,mstf,fixed,0.001
+id_102,Anomaly,True,True,9.4815,mstf,fixed,0.001
+id_103,Anomaly,True,True,1.63155,mstf,fixed,0.001
+id_104,Rare Event,True,False,,mstf,fixed,0.001
+id_106,Rare Event,True,False,,mstf,fixed,0.001
+id_107,Anomaly,True,False,,mstf,fixed,0.001
+id_109,Anomaly,True,False,,mstf,fixed,0.001
+id_16,Rare Event,True,False,,mstf,fixed,0.001
+id_100,Rare Event,True,True,0.88135,mstf,rolling_quantile,0.001
+id_101,Anomaly,True,True,6.63145,mstf,rolling_quantile,0.001
+id_102,Anomaly,True,True,84.48150000000001,mstf,rolling_quantile,0.001
+id_103,Anomaly,True,True,61.63155,mstf,rolling_quantile,0.001
+id_104,Rare Event,True,False,,mstf,rolling_quantile,0.001
+id_106,Rare Event,True,False,,mstf,rolling_quantile,0.001
+id_107,Anomaly,True,False,,mstf,rolling_quantile,0.001
+id_109,Anomaly,True,False,,mstf,rolling_quantile,0.001
+id_16,Rare Event,True,True,14.88135,mstf,rolling_quantile,0.001
+id_100,Rare Event,True,False,,mstf,rolling_median_shift,0.001
+id_101,Anomaly,True,True,11.63145,mstf,rolling_median_shift,0.001
+id_102,Anomaly,True,True,9.4815,mstf,rolling_median_shift,0.001
+id_103,Anomaly,True,True,1.63155,mstf,rolling_median_shift,0.001
+id_104,Rare Event,True,False,,mstf,rolling_median_shift,0.001
+id_106,Rare Event,True,False,,mstf,rolling_median_shift,0.001
+id_107,Anomaly,True,False,,mstf,rolling_median_shift,0.001
+id_109,Anomaly,True,False,,mstf,rolling_median_shift,0.001
+id_16,Rare Event,True,False,,mstf,rolling_median_shift,0.001
+id_100,Rare Event,True,True,0.88135,local_residual,unfiltered,0.001
+id_101,Anomaly,True,True,1.63145,local_residual,unfiltered,0.001
+id_102,Anomaly,True,True,4.4815,local_residual,unfiltered,0.001
+id_103,Anomaly,True,True,1.63155,local_residual,unfiltered,0.001
+id_104,Rare Event,True,True,3.1317,local_residual,unfiltered,0.001
+id_106,Rare Event,True,True,6.68195,local_residual,unfiltered,0.001
+id_107,Anomaly,True,True,4.34715,local_residual,unfiltered,0.001
+id_109,Anomaly,True,True,4.2975,local_residual,unfiltered,0.001
+id_16,Rare Event,True,True,39.88135,local_residual,unfiltered,0.001
+id_100,Rare Event,True,False,,mstf_supported,unfiltered,0.001
+id_101,Anomaly,True,True,6.63145,mstf_supported,unfiltered,0.001
+id_102,Anomaly,True,True,9.4815,mstf_supported,unfiltered,0.001
+id_103,Anomaly,True,True,1.63155,mstf_supported,unfiltered,0.001
+id_104,Rare Event,True,False,,mstf_supported,unfiltered,0.001
+id_106,Rare Event,True,False,,mstf_supported,unfiltered,0.001
+id_107,Anomaly,True,False,,mstf_supported,unfiltered,0.001
+id_109,Anomaly,True,False,,mstf_supported,unfiltered,0.001
+id_16,Rare Event,True,False,,mstf_supported,unfiltered,0.001
+id_100,Rare Event,True,True,0.88135,hybrid_std_mstf,unfiltered,0.001
+id_101,Anomaly,True,True,1.63145,hybrid_std_mstf,unfiltered,0.001
+id_102,Anomaly,True,True,9.4815,hybrid_std_mstf,unfiltered,0.001
+id_103,Anomaly,True,True,1.63155,hybrid_std_mstf,unfiltered,0.001
+id_104,Rare Event,True,True,3.1317,hybrid_std_mstf,unfiltered,0.001
+id_106,Rare Event,True,False,,hybrid_std_mstf,unfiltered,0.001
+id_107,Anomaly,True,True,4.34715,hybrid_std_mstf,unfiltered,0.001
+id_109,Anomaly,True,True,4.2975,hybrid_std_mstf,unfiltered,0.001
+id_16,Rare Event,True,True,39.88135,hybrid_std_mstf,unfiltered,0.001
+id_100,Rare Event,True,True,0.88135,local_residual,guarded,0.001
+id_101,Anomaly,True,True,1.63145,local_residual,guarded,0.001
+id_102,Anomaly,True,True,4.4815,local_residual,guarded,0.001
+id_103,Anomaly,True,True,1.63155,local_residual,guarded,0.001
+id_104,Rare Event,True,True,3.1317,local_residual,guarded,0.001
+id_106,Rare Event,True,False,,local_residual,guarded,0.001
+id_107,Anomaly,True,True,4.34715,local_residual,guarded,0.001
+id_109,Anomaly,True,True,4.2975,local_residual,guarded,0.001
+id_16,Rare Event,True,True,39.88135,local_residual,guarded,0.001
+id_100,Rare Event,True,False,,mstf_supported,guarded,0.001
+id_101,Anomaly,True,True,6.63145,mstf_supported,guarded,0.001
+id_102,Anomaly,True,True,9.4815,mstf_supported,guarded,0.001
+id_103,Anomaly,True,True,1.63155,mstf_supported,guarded,0.001
+id_104,Rare Event,True,False,,mstf_supported,guarded,0.001
+id_106,Rare Event,True,False,,mstf_supported,guarded,0.001
+id_107,Anomaly,True,False,,mstf_supported,guarded,0.001
+id_109,Anomaly,True,False,,mstf_supported,guarded,0.001
+id_16,Rare Event,True,False,,mstf_supported,guarded,0.001
+id_100,Rare Event,True,True,0.88135,hybrid_std_mstf,guarded,0.001
+id_101,Anomaly,True,True,1.63145,hybrid_std_mstf,guarded,0.001
+id_102,Anomaly,True,True,9.4815,hybrid_std_mstf,guarded,0.001
+id_103,Anomaly,True,True,1.63155,hybrid_std_mstf,guarded,0.001
+id_104,Rare Event,True,True,3.1317,hybrid_std_mstf,guarded,0.001
+id_106,Rare Event,True,False,,hybrid_std_mstf,guarded,0.001
+id_107,Anomaly,True,True,4.34715,hybrid_std_mstf,guarded,0.001
+id_109,Anomaly,True,True,4.2975,hybrid_std_mstf,guarded,0.001
+id_16,Rare Event,True,True,39.88135,hybrid_std_mstf,guarded,0.001
+id_100,Rare Event,True,True,0.88135,global_std,fixed,0.005
+id_101,Anomaly,True,True,1.63145,global_std,fixed,0.005
+id_102,Anomaly,True,True,4.4815,global_std,fixed,0.005
+id_103,Anomaly,True,True,1.63155,global_std,fixed,0.005
+id_104,Rare Event,True,True,3.1317,global_std,fixed,0.005
+id_106,Rare Event,True,False,,global_std,fixed,0.005
+id_107,Anomaly,True,True,4.34715,global_std,fixed,0.005
+id_109,Anomaly,True,True,4.2975,global_std,fixed,0.005
+id_16,Rare Event,True,True,39.88135,global_std,fixed,0.005
+id_100,Rare Event,True,True,0.88135,global_std,rolling_quantile,0.005
+id_101,Anomaly,True,True,1.63145,global_std,rolling_quantile,0.005
+id_102,Anomaly,True,True,44.4815,global_std,rolling_quantile,0.005
+id_103,Anomaly,True,True,1.63155,global_std,rolling_quantile,0.005
+id_104,Rare Event,True,True,3.1317,global_std,rolling_quantile,0.005
+id_106,Rare Event,True,False,,global_std,rolling_quantile,0.005
+id_107,Anomaly,True,True,4.34715,global_std,rolling_quantile,0.005
+id_109,Anomaly,True,True,4.2975,global_std,rolling_quantile,0.005
+id_16,Rare Event,True,True,39.88135,global_std,rolling_quantile,0.005
+id_100,Rare Event,True,True,0.88135,global_std,rolling_median_shift,0.005
+id_101,Anomaly,True,True,1.63145,global_std,rolling_median_shift,0.005
+id_102,Anomaly,True,True,4.4815,global_std,rolling_median_shift,0.005
+id_103,Anomaly,True,True,1.63155,global_std,rolling_median_shift,0.005
+id_104,Rare Event,True,True,3.1317,global_std,rolling_median_shift,0.005
+id_106,Rare Event,True,True,6.68195,global_std,rolling_median_shift,0.005
+id_107,Anomaly,True,True,4.34715,global_std,rolling_median_shift,0.005
+id_109,Anomaly,True,True,4.2975,global_std,rolling_median_shift,0.005
+id_16,Rare Event,True,True,39.88135,global_std,rolling_median_shift,0.005
+id_100,Rare Event,True,True,0.88135,logistic_regression,fixed,0.005
+id_101,Anomaly,True,True,1.63145,logistic_regression,fixed,0.005
+id_102,Anomaly,True,True,4.4815,logistic_regression,fixed,0.005
+id_103,Anomaly,True,True,1.63155,logistic_regression,fixed,0.005
+id_104,Rare Event,True,True,0.6317,logistic_regression,fixed,0.005
+id_106,Rare Event,True,True,3.18195,logistic_regression,fixed,0.005
+id_107,Anomaly,True,True,4.34715,logistic_regression,fixed,0.005
+id_109,Anomaly,True,True,4.2975,logistic_regression,fixed,0.005
+id_16,Rare Event,True,False,,logistic_regression,fixed,0.005
+id_100,Rare Event,True,True,0.88135,logistic_regression,rolling_quantile,0.005
+id_101,Anomaly,True,True,1.63145,logistic_regression,rolling_quantile,0.005
+id_102,Anomaly,True,True,4.4815,logistic_regression,rolling_quantile,0.005
+id_103,Anomaly,True,True,1.63155,logistic_regression,rolling_quantile,0.005
+id_104,Rare Event,True,True,0.6317,logistic_regression,rolling_quantile,0.005
+id_106,Rare Event,True,True,3.18195,logistic_regression,rolling_quantile,0.005
+id_107,Anomaly,True,True,4.34715,logistic_regression,rolling_quantile,0.005
+id_109,Anomaly,True,True,4.2975,logistic_regression,rolling_quantile,0.005
+id_16,Rare Event,True,False,,logistic_regression,rolling_quantile,0.005
+id_100,Rare Event,True,True,0.88135,logistic_regression,rolling_median_shift,0.005
+id_101,Anomaly,True,True,1.63145,logistic_regression,rolling_median_shift,0.005
+id_102,Anomaly,True,True,4.4815,logistic_regression,rolling_median_shift,0.005
+id_103,Anomaly,True,True,1.63155,logistic_regression,rolling_median_shift,0.005
+id_104,Rare Event,True,True,0.6317,logistic_regression,rolling_median_shift,0.005
+id_106,Rare Event,True,True,3.18195,logistic_regression,rolling_median_shift,0.005
+id_107,Anomaly,True,True,4.34715,logistic_regression,rolling_median_shift,0.005
+id_109,Anomaly,True,True,4.2975,logistic_regression,rolling_median_shift,0.005
+id_16,Rare Event,True,False,,logistic_regression,rolling_median_shift,0.005
+id_100,Rare Event,True,False,,random_forest,fixed,0.005
+id_101,Anomaly,True,True,1.63145,random_forest,fixed,0.005
+id_102,Anomaly,True,True,4.4815,random_forest,fixed,0.005
+id_103,Anomaly,True,True,1.63155,random_forest,fixed,0.005
+id_104,Rare Event,True,False,,random_forest,fixed,0.005
+id_106,Rare Event,True,False,,random_forest,fixed,0.005
+id_107,Anomaly,True,False,,random_forest,fixed,0.005
+id_109,Anomaly,True,False,,random_forest,fixed,0.005
+id_16,Rare Event,True,False,,random_forest,fixed,0.005
+id_100,Rare Event,True,False,,random_forest,rolling_quantile,0.005
+id_101,Anomaly,True,True,1.63145,random_forest,rolling_quantile,0.005
+id_102,Anomaly,True,True,4.4815,random_forest,rolling_quantile,0.005
+id_103,Anomaly,True,True,6.63155,random_forest,rolling_quantile,0.005
+id_104,Rare Event,True,False,,random_forest,rolling_quantile,0.005
+id_106,Rare Event,True,True,4.18195,random_forest,rolling_quantile,0.005
+id_107,Anomaly,True,True,4.34715,random_forest,rolling_quantile,0.005
+id_109,Anomaly,True,True,4.2975,random_forest,rolling_quantile,0.005
+id_16,Rare Event,True,False,,random_forest,rolling_quantile,0.005
+id_100,Rare Event,True,False,,random_forest,rolling_median_shift,0.005
+id_101,Anomaly,True,True,1.63145,random_forest,rolling_median_shift,0.005
+id_102,Anomaly,True,True,4.4815,random_forest,rolling_median_shift,0.005
+id_103,Anomaly,True,True,1.63155,random_forest,rolling_median_shift,0.005
+id_104,Rare Event,True,False,,random_forest,rolling_median_shift,0.005
+id_106,Rare Event,True,False,,random_forest,rolling_median_shift,0.005
+id_107,Anomaly,True,False,,random_forest,rolling_median_shift,0.005
+id_109,Anomaly,True,False,,random_forest,rolling_median_shift,0.005
+id_16,Rare Event,True,False,,random_forest,rolling_median_shift,0.005
+id_100,Rare Event,True,True,0.88135,mstf,fixed,0.005
+id_101,Anomaly,True,True,6.63145,mstf,fixed,0.005
+id_102,Anomaly,True,True,4.4815,mstf,fixed,0.005
+id_103,Anomaly,True,True,1.63155,mstf,fixed,0.005
+id_104,Rare Event,True,False,,mstf,fixed,0.005
+id_106,Rare Event,True,False,,mstf,fixed,0.005
+id_107,Anomaly,True,False,,mstf,fixed,0.005
+id_109,Anomaly,True,False,,mstf,fixed,0.005
+id_16,Rare Event,True,True,49.88135,mstf,fixed,0.005
+id_100,Rare Event,True,True,0.88135,mstf,rolling_quantile,0.005
+id_101,Anomaly,True,True,1.63145,mstf,rolling_quantile,0.005
+id_102,Anomaly,True,True,79.48150000000001,mstf,rolling_quantile,0.005
+id_103,Anomaly,True,True,61.63155,mstf,rolling_quantile,0.005
+id_104,Rare Event,True,False,,mstf,rolling_quantile,0.005
+id_106,Rare Event,True,False,,mstf,rolling_quantile,0.005
+id_107,Anomaly,True,False,,mstf,rolling_quantile,0.005
+id_109,Anomaly,True,False,,mstf,rolling_quantile,0.005
+id_16,Rare Event,True,True,14.88135,mstf,rolling_quantile,0.005
+id_100,Rare Event,True,True,0.88135,mstf,rolling_median_shift,0.005
+id_101,Anomaly,True,True,6.63145,mstf,rolling_median_shift,0.005
+id_102,Anomaly,True,True,4.4815,mstf,rolling_median_shift,0.005
+id_103,Anomaly,True,True,1.63155,mstf,rolling_median_shift,0.005
+id_104,Rare Event,True,False,,mstf,rolling_median_shift,0.005
+id_106,Rare Event,True,False,,mstf,rolling_median_shift,0.005
+id_107,Anomaly,True,False,,mstf,rolling_median_shift,0.005
+id_109,Anomaly,True,False,,mstf,rolling_median_shift,0.005
+id_16,Rare Event,True,True,44.88135,mstf,rolling_median_shift,0.005
+id_100,Rare Event,True,True,0.88135,local_residual,unfiltered,0.005
+id_101,Anomaly,True,True,1.63145,local_residual,unfiltered,0.005
+id_102,Anomaly,True,True,4.4815,local_residual,unfiltered,0.005
+id_103,Anomaly,True,True,1.63155,local_residual,unfiltered,0.005
+id_104,Rare Event,True,True,3.1317,local_residual,unfiltered,0.005
+id_106,Rare Event,True,True,6.68195,local_residual,unfiltered,0.005
+id_107,Anomaly,True,True,4.34715,local_residual,unfiltered,0.005
+id_109,Anomaly,True,True,4.2975,local_residual,unfiltered,0.005
+id_16,Rare Event,True,True,39.88135,local_residual,unfiltered,0.005
+id_100,Rare Event,True,True,0.88135,mstf_supported,unfiltered,0.005
+id_101,Anomaly,True,True,6.63145,mstf_supported,unfiltered,0.005
+id_102,Anomaly,True,True,4.4815,mstf_supported,unfiltered,0.005
+id_103,Anomaly,True,True,1.63155,mstf_supported,unfiltered,0.005
+id_104,Rare Event,True,False,,mstf_supported,unfiltered,0.005
+id_106,Rare Event,True,False,,mstf_supported,unfiltered,0.005
+id_107,Anomaly,True,False,,mstf_supported,unfiltered,0.005
+id_109,Anomaly,True,False,,mstf_supported,unfiltered,0.005
+id_16,Rare Event,True,True,49.88135,mstf_supported,unfiltered,0.005
+id_100,Rare Event,True,True,0.88135,hybrid_std_mstf,unfiltered,0.005
+id_101,Anomaly,True,True,1.63145,hybrid_std_mstf,unfiltered,0.005
+id_102,Anomaly,True,True,4.4815,hybrid_std_mstf,unfiltered,0.005
+id_103,Anomaly,True,True,1.63155,hybrid_std_mstf,unfiltered,0.005
+id_104,Rare Event,True,True,3.1317,hybrid_std_mstf,unfiltered,0.005
+id_106,Rare Event,True,False,,hybrid_std_mstf,unfiltered,0.005
+id_107,Anomaly,True,True,4.34715,hybrid_std_mstf,unfiltered,0.005
+id_109,Anomaly,True,True,4.2975,hybrid_std_mstf,unfiltered,0.005
+id_16,Rare Event,True,True,39.88135,hybrid_std_mstf,unfiltered,0.005
+id_100,Rare Event,True,True,0.88135,local_residual,guarded,0.005
+id_101,Anomaly,True,True,1.63145,local_residual,guarded,0.005
+id_102,Anomaly,True,True,4.4815,local_residual,guarded,0.005
+id_103,Anomaly,True,True,1.63155,local_residual,guarded,0.005
+id_104,Rare Event,True,True,3.1317,local_residual,guarded,0.005
+id_106,Rare Event,True,True,6.68195,local_residual,guarded,0.005
+id_107,Anomaly,True,True,4.34715,local_residual,guarded,0.005
+id_109,Anomaly,True,True,4.2975,local_residual,guarded,0.005
+id_16,Rare Event,True,True,14.88135,local_residual,guarded,0.005
+id_100,Rare Event,True,True,0.88135,mstf_supported,guarded,0.005
+id_101,Anomaly,True,True,6.63145,mstf_supported,guarded,0.005
+id_102,Anomaly,True,True,4.4815,mstf_supported,guarded,0.005
+id_103,Anomaly,True,True,1.63155,mstf_supported,guarded,0.005
+id_104,Rare Event,True,False,,mstf_supported,guarded,0.005
+id_106,Rare Event,True,False,,mstf_supported,guarded,0.005
+id_107,Anomaly,True,False,,mstf_supported,guarded,0.005
+id_109,Anomaly,True,False,,mstf_supported,guarded,0.005
+id_16,Rare Event,True,True,49.88135,mstf_supported,guarded,0.005
+id_100,Rare Event,True,True,0.88135,hybrid_std_mstf,guarded,0.005
+id_101,Anomaly,True,True,1.63145,hybrid_std_mstf,guarded,0.005
+id_102,Anomaly,True,True,4.4815,hybrid_std_mstf,guarded,0.005
+id_103,Anomaly,True,True,1.63155,hybrid_std_mstf,guarded,0.005
+id_104,Rare Event,True,True,3.1317,hybrid_std_mstf,guarded,0.005
+id_106,Rare Event,True,False,,hybrid_std_mstf,guarded,0.005
+id_107,Anomaly,True,True,4.34715,hybrid_std_mstf,guarded,0.005
+id_109,Anomaly,True,True,4.2975,hybrid_std_mstf,guarded,0.005
+id_16,Rare Event,True,True,39.88135,hybrid_std_mstf,guarded,0.005
+id_100,Rare Event,True,True,0.88135,global_std,fixed,0.01
+id_101,Anomaly,True,True,1.63145,global_std,fixed,0.01
+id_102,Anomaly,True,True,4.4815,global_std,fixed,0.01
+id_103,Anomaly,True,True,1.63155,global_std,fixed,0.01
+id_104,Rare Event,True,True,3.1317,global_std,fixed,0.01
+id_106,Rare Event,True,False,,global_std,fixed,0.01
+id_107,Anomaly,True,True,4.34715,global_std,fixed,0.01
+id_109,Anomaly,True,True,4.2975,global_std,fixed,0.01
+id_16,Rare Event,True,True,39.88135,global_std,fixed,0.01
+id_100,Rare Event,True,True,0.88135,global_std,rolling_quantile,0.01
+id_101,Anomaly,True,True,1.63145,global_std,rolling_quantile,0.01
+id_102,Anomaly,True,True,4.4815,global_std,rolling_quantile,0.01
+id_103,Anomaly,True,True,1.63155,global_std,rolling_quantile,0.01
+id_104,Rare Event,True,True,3.1317,global_std,rolling_quantile,0.01
+id_106,Rare Event,True,False,,global_std,rolling_quantile,0.01
+id_107,Anomaly,True,True,4.34715,global_std,rolling_quantile,0.01
+id_109,Anomaly,True,True,4.2975,global_std,rolling_quantile,0.01
+id_16,Rare Event,True,True,39.88135,global_std,rolling_quantile,0.01
+id_100,Rare Event,True,True,0.88135,global_std,rolling_median_shift,0.01
+id_101,Anomaly,True,True,1.63145,global_std,rolling_median_shift,0.01
+id_102,Anomaly,True,True,4.4815,global_std,rolling_median_shift,0.01
+id_103,Anomaly,True,True,1.63155,global_std,rolling_median_shift,0.01
+id_104,Rare Event,True,True,3.1317,global_std,rolling_median_shift,0.01
+id_106,Rare Event,True,True,6.68195,global_std,rolling_median_shift,0.01
+id_107,Anomaly,True,True,4.34715,global_std,rolling_median_shift,0.01
+id_109,Anomaly,True,True,4.2975,global_std,rolling_median_shift,0.01
+id_16,Rare Event,True,True,39.88135,global_std,rolling_median_shift,0.01
+id_100,Rare Event,True,True,0.88135,logistic_regression,fixed,0.01
+id_101,Anomaly,True,True,1.63145,logistic_regression,fixed,0.01
+id_102,Anomaly,True,True,4.4815,logistic_regression,fixed,0.01
+id_103,Anomaly,True,True,1.63155,logistic_regression,fixed,0.01
+id_104,Rare Event,True,True,0.6317,logistic_regression,fixed,0.01
+id_106,Rare Event,True,True,3.18195,logistic_regression,fixed,0.01
+id_107,Anomaly,True,True,4.34715,logistic_regression,fixed,0.01
+id_109,Anomaly,True,True,4.2975,logistic_regression,fixed,0.01
+id_16,Rare Event,True,False,,logistic_regression,fixed,0.01
+id_100,Rare Event,True,True,0.88135,logistic_regression,rolling_quantile,0.01
+id_101,Anomaly,True,True,1.63145,logistic_regression,rolling_quantile,0.01
+id_102,Anomaly,True,True,4.4815,logistic_regression,rolling_quantile,0.01
+id_103,Anomaly,True,True,1.63155,logistic_regression,rolling_quantile,0.01
+id_104,Rare Event,True,True,0.6317,logistic_regression,rolling_quantile,0.01
+id_106,Rare Event,True,True,3.18195,logistic_regression,rolling_quantile,0.01
+id_107,Anomaly,True,True,4.34715,logistic_regression,rolling_quantile,0.01
+id_109,Anomaly,True,True,4.2975,logistic_regression,rolling_quantile,0.01
+id_16,Rare Event,True,False,,logistic_regression,rolling_quantile,0.01
+id_100,Rare Event,True,True,0.88135,logistic_regression,rolling_median_shift,0.01
+id_101,Anomaly,True,True,1.63145,logistic_regression,rolling_median_shift,0.01
+id_102,Anomaly,True,True,4.4815,logistic_regression,rolling_median_shift,0.01
+id_103,Anomaly,True,True,1.63155,logistic_regression,rolling_median_shift,0.01
+id_104,Rare Event,True,True,0.6317,logistic_regression,rolling_median_shift,0.01
+id_106,Rare Event,True,True,3.18195,logistic_regression,rolling_median_shift,0.01
+id_107,Anomaly,True,True,4.34715,logistic_regression,rolling_median_shift,0.01
+id_109,Anomaly,True,True,4.2975,logistic_regression,rolling_median_shift,0.01
+id_16,Rare Event,True,True,49.88135,logistic_regression,rolling_median_shift,0.01
+id_100,Rare Event,True,False,,random_forest,fixed,0.01
+id_101,Anomaly,True,True,1.63145,random_forest,fixed,0.01
+id_102,Anomaly,True,True,4.4815,random_forest,fixed,0.01
+id_103,Anomaly,True,True,1.63155,random_forest,fixed,0.01
+id_104,Rare Event,True,False,,random_forest,fixed,0.01
+id_106,Rare Event,True,False,,random_forest,fixed,0.01
+id_107,Anomaly,True,False,,random_forest,fixed,0.01
+id_109,Anomaly,True,True,4.2975,random_forest,fixed,0.01
+id_16,Rare Event,True,False,,random_forest,fixed,0.01
+id_100,Rare Event,True,True,0.88135,random_forest,rolling_quantile,0.01
+id_101,Anomaly,True,True,1.63145,random_forest,rolling_quantile,0.01
+id_102,Anomaly,True,True,4.4815,random_forest,rolling_quantile,0.01
+id_103,Anomaly,True,True,6.63155,random_forest,rolling_quantile,0.01
+id_104,Rare Event,True,False,,random_forest,rolling_quantile,0.01
+id_106,Rare Event,True,True,4.18195,random_forest,rolling_quantile,0.01
+id_107,Anomaly,True,True,4.34715,random_forest,rolling_quantile,0.01
+id_109,Anomaly,True,True,4.2975,random_forest,rolling_quantile,0.01
+id_16,Rare Event,True,False,,random_forest,rolling_quantile,0.01
+id_100,Rare Event,True,False,,random_forest,rolling_median_shift,0.01
+id_101,Anomaly,True,True,1.63145,random_forest,rolling_median_shift,0.01
+id_102,Anomaly,True,True,4.4815,random_forest,rolling_median_shift,0.01
+id_103,Anomaly,True,True,1.63155,random_forest,rolling_median_shift,0.01
+id_104,Rare Event,True,False,,random_forest,rolling_median_shift,0.01
+id_106,Rare Event,True,False,,random_forest,rolling_median_shift,0.01
+id_107,Anomaly,True,False,,random_forest,rolling_median_shift,0.01
+id_109,Anomaly,True,True,4.2975,random_forest,rolling_median_shift,0.01
+id_16,Rare Event,True,False,,random_forest,rolling_median_shift,0.01
+id_100,Rare Event,True,True,0.88135,mstf,fixed,0.01
+id_101,Anomaly,True,True,6.63145,mstf,fixed,0.01
+id_102,Anomaly,True,True,4.4815,mstf,fixed,0.01
+id_103,Anomaly,True,True,1.63155,mstf,fixed,0.01
+id_104,Rare Event,True,False,,mstf,fixed,0.01
+id_106,Rare Event,True,False,,mstf,fixed,0.01
+id_107,Anomaly,True,False,,mstf,fixed,0.01
+id_109,Anomaly,True,False,,mstf,fixed,0.01
+id_16,Rare Event,True,True,49.88135,mstf,fixed,0.01
+id_100,Rare Event,True,True,0.88135,mstf,rolling_quantile,0.01
+id_101,Anomaly,True,True,1.63145,mstf,rolling_quantile,0.01
+id_102,Anomaly,True,True,49.4815,mstf,rolling_quantile,0.01
+id_103,Anomaly,True,True,51.63155,mstf,rolling_quantile,0.01
+id_104,Rare Event,True,False,,mstf,rolling_quantile,0.01
+id_106,Rare Event,True,False,,mstf,rolling_quantile,0.01
+id_107,Anomaly,True,False,,mstf,rolling_quantile,0.01
+id_109,Anomaly,True,True,4.2975,mstf,rolling_quantile,0.01
+id_16,Rare Event,True,True,14.88135,mstf,rolling_quantile,0.01
+id_100,Rare Event,True,True,0.88135,mstf,rolling_median_shift,0.01
+id_101,Anomaly,True,True,6.63145,mstf,rolling_median_shift,0.01
+id_102,Anomaly,True,True,4.4815,mstf,rolling_median_shift,0.01
+id_103,Anomaly,True,True,1.63155,mstf,rolling_median_shift,0.01
+id_104,Rare Event,True,False,,mstf,rolling_median_shift,0.01
+id_106,Rare Event,True,False,,mstf,rolling_median_shift,0.01
+id_107,Anomaly,True,False,,mstf,rolling_median_shift,0.01
+id_109,Anomaly,True,False,,mstf,rolling_median_shift,0.01
+id_16,Rare Event,True,True,14.88135,mstf,rolling_median_shift,0.01
+id_100,Rare Event,True,True,0.88135,local_residual,unfiltered,0.01
+id_101,Anomaly,True,True,1.63145,local_residual,unfiltered,0.01
+id_102,Anomaly,True,True,4.4815,local_residual,unfiltered,0.01
+id_103,Anomaly,True,True,1.63155,local_residual,unfiltered,0.01
+id_104,Rare Event,True,True,3.1317,local_residual,unfiltered,0.01
+id_106,Rare Event,True,True,6.68195,local_residual,unfiltered,0.01
+id_107,Anomaly,True,True,4.34715,local_residual,unfiltered,0.01
+id_109,Anomaly,True,True,4.2975,local_residual,unfiltered,0.01
+id_16,Rare Event,True,True,14.88135,local_residual,unfiltered,0.01
+id_100,Rare Event,True,True,0.88135,mstf_supported,unfiltered,0.01
+id_101,Anomaly,True,True,1.63145,mstf_supported,unfiltered,0.01
+id_102,Anomaly,True,True,4.4815,mstf_supported,unfiltered,0.01
+id_103,Anomaly,True,True,1.63155,mstf_supported,unfiltered,0.01
+id_104,Rare Event,True,False,,mstf_supported,unfiltered,0.01
+id_106,Rare Event,True,False,,mstf_supported,unfiltered,0.01
+id_107,Anomaly,True,False,,mstf_supported,unfiltered,0.01
+id_109,Anomaly,True,False,,mstf_supported,unfiltered,0.01
+id_16,Rare Event,True,True,14.88135,mstf_supported,unfiltered,0.01
+id_100,Rare Event,True,True,0.88135,hybrid_std_mstf,unfiltered,0.01
+id_101,Anomaly,True,True,1.63145,hybrid_std_mstf,unfiltered,0.01
+id_102,Anomaly,True,True,4.4815,hybrid_std_mstf,unfiltered,0.01
+id_103,Anomaly,True,True,1.63155,hybrid_std_mstf,unfiltered,0.01
+id_104,Rare Event,True,True,3.1317,hybrid_std_mstf,unfiltered,0.01
+id_106,Rare Event,True,False,,hybrid_std_mstf,unfiltered,0.01
+id_107,Anomaly,True,True,4.34715,hybrid_std_mstf,unfiltered,0.01
+id_109,Anomaly,True,True,4.2975,hybrid_std_mstf,unfiltered,0.01
+id_16,Rare Event,True,True,39.88135,hybrid_std_mstf,unfiltered,0.01
+id_100,Rare Event,True,True,0.88135,local_residual,guarded,0.01
+id_101,Anomaly,True,True,1.63145,local_residual,guarded,0.01
+id_102,Anomaly,True,True,4.4815,local_residual,guarded,0.01
+id_103,Anomaly,True,True,1.63155,local_residual,guarded,0.01
+id_104,Rare Event,True,True,3.1317,local_residual,guarded,0.01
+id_106,Rare Event,True,True,6.68195,local_residual,guarded,0.01
+id_107,Anomaly,True,True,4.34715,local_residual,guarded,0.01
+id_109,Anomaly,True,True,4.2975,local_residual,guarded,0.01
+id_16,Rare Event,True,True,14.88135,local_residual,guarded,0.01
+id_100,Rare Event,True,True,0.88135,mstf_supported,guarded,0.01
+id_101,Anomaly,True,True,1.63145,mstf_supported,guarded,0.01
+id_102,Anomaly,True,True,4.4815,mstf_supported,guarded,0.01
+id_103,Anomaly,True,True,1.63155,mstf_supported,guarded,0.01
+id_104,Rare Event,True,False,,mstf_supported,guarded,0.01
+id_106,Rare Event,True,False,,mstf_supported,guarded,0.01
+id_107,Anomaly,True,False,,mstf_supported,guarded,0.01
+id_109,Anomaly,True,False,,mstf_supported,guarded,0.01
+id_16,Rare Event,True,True,14.88135,mstf_supported,guarded,0.01
+id_100,Rare Event,True,True,0.88135,hybrid_std_mstf,guarded,0.01
+id_101,Anomaly,True,True,1.63145,hybrid_std_mstf,guarded,0.01
+id_102,Anomaly,True,True,4.4815,hybrid_std_mstf,guarded,0.01
+id_103,Anomaly,True,True,1.63155,hybrid_std_mstf,guarded,0.01
+id_104,Rare Event,True,True,3.1317,hybrid_std_mstf,guarded,0.01
+id_106,Rare Event,True,False,,hybrid_std_mstf,guarded,0.01
+id_107,Anomaly,True,True,4.34715,hybrid_std_mstf,guarded,0.01
+id_109,Anomaly,True,True,4.2975,hybrid_std_mstf,guarded,0.01
+id_16,Rare Event,True,True,39.88135,hybrid_std_mstf,guarded,0.01

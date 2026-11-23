@@ -1,0 +1,20 @@
+{
+  "verified_utc": "2026-11-22T07:39:34.697784+00:00",
+  "tests_passed": 10,
+  "command": "python -B -m unittest discover -s tests -p test_esa_conditional.py -v",
+  "completed_fits": 14,
+  "per_channel_stochastic_replicates": 1,
+  "no_seed_variability_claim": true,
+  "checks": [
+    "Ordinary-normal-only fitting transform and target scale",
+    "Current target exclusion and future observation invariance",
+    "Long-history removes peer values and masks",
+    "Physical min/max peaks preserved in score",
+    "Parent cache corruption detection",
+    "Saved bundle roundtrip",
+    "Event-ID changes cannot hide behind equal counts",
+    "14 complete source/output SHA manifests",
+    "64 real calibration predictions and scores reproduced from frozen context",
+    "29 anomaly +36 rare unique event opportunities retained"
+  ]
+}

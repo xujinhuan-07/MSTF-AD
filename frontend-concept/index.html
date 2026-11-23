@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#091c29">
+  <title>轨道流光 · 遥测实验室设计预览</title>
+  <link rel="stylesheet" href="theme.css">
+  <script src="data.js" defer></script>
+  <script src="preview.js" defer></script>
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"><div class="haze one"></div><div class="haze two"></div><div class="orbit"></div></div>
+  <aside class="sidebar" aria-label="实验室导航">
+      <a class="identity" href="#overview"><span class="brand-orbit" aria-hidden="true"></span><span>遥测实验室<small>轨道流光 / 设计预览</small></span></a>
+      <div class="nav-caption">分析工作区</div>
+      <nav class="glass" aria-label="分析视图">
+        <span class="nav-lens" aria-hidden="true"></span>
+        <button class="active" aria-pressed="true" data-view="overview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><span>实验总览</span></button>
+        <button aria-pressed="false" data-view="diagnosis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><span>波形诊断</span></button>
+        <button aria-pressed="false" data-view="models"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10m7 10V4m7 16v-7"/></svg><span>模型实验</span></button>
+        <button aria-pressed="false" data-view="alerts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16h14l-2-4V9a5 5 0 0 0-10 0v3l-2 4ZM10 20h4"/></svg><span>连续告警</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="mission-mark" aria-hidden="true"><span></span><i></i></div>
+        <div class="mission-caption">从遥测信号<br>看见在轨状态</div>
+        <div class="data-status"><span class="status-dot"></span><span>OPSSAT-AD / ESA</span></div>
+      <button id="motion" class="glass motion" aria-pressed="true"><span class="breath-dot"></span><span id="motion-label">动态开启</span></button>
+      </div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div class="breadcrumb">分析工作区<span>/</span><b id="current-view">实验总览</b></div><span class="preview-status"><span class="soft-dot"></span>轨道流光 · 交互预览</span></header>
+    <main>
+      <section id="overview" class="view active" aria-labelledby="overview-title">
+        <div class="intro"><div><div class="eyebrow"><span class="status-dot"></span>OPSSAT-AD / ESA Mission 1</div><h1 id="overview-title">从在轨信号，到异常发现</h1><p>真实航天遥测的片段诊断、模型比较与连续告警实验。</p></div><div class="source"><b>MSTF-AD</b><span>多尺度时序与统计特征融合</span></div></div>
+        <section class="overview-metrics" aria-label="实验数据概况">
+          <div><span>标注遥测片段</span><strong id="overview-segments"></strong><small>OPSSAT-AD / 9 个通道</small></div>
+          <div><span>连续遥测通道</span><strong id="overview-channels"></strong><small>ESA Mission 1 / 通道 41–46</small></div>
+          <div><span>有效测试窗口</span><strong id="overview-windows"></strong><small>按时间切分 / 5 分钟步长</small></div>
+          <div><span>唯一异常检出</span><strong id="overview-events"></strong><small>全局标准差 / 滚动分位数</small></div>
+        </section>
+        <div class="overview-main">
+          <section class="overview-signal signal-stage" aria-labelledby="overview-signal-title"><div class="signal-toolbar"><h2 id="overview-signal-title" class="chart-title"><span class="line-key"></span>在轨遥测切片</h2><button class="text-action" data-open="diagnosis">查看诊断 <span aria-hidden="true">↗</span></button></div><div class="overview-wave-meta">CADC0872 / 磁强计通道 / 异常片段 13</div><svg id="overview-wave" viewBox="0 0 700 220" role="img" aria-label="片段 13 的 230 个原始遥测采样点，121 至 170 秒出现零值平台"></svg><div class="chart-bottom"><span>230 个实测点 / 229 秒</span><span>保留原始波形与零值</span></div></section>
+          <section class="overview-benefit glass" aria-labelledby="overview-benefit-title"><h2 id="overview-benefit-title">滚动阈值的告警收益</h2><strong id="overview-reduction"></strong><p>每有效通道日误报告警下降</p><div class="benefit-comparison"><span>固定阈值</span><b id="overview-fixed"></b></div><div class="benefit-comparison"><span>滚动分位数</span><b id="overview-rolling"></b></div><small>保留原先检出的 27 个异常事件。<br>全局标准差模型 / 0.1% 校准预算</small><button class="text-action" data-open="alerts">查看连续告警 <span aria-hidden="true">↗</span></button></section>
+        </div>
+        <div class="overview-detail">
+          <section aria-labelledby="coverage-title"><div class="section-heading"><h2 id="coverage-title">遥测通道分布</h2><div class="coverage-legend"><span>正常</span><span>异常</span></div></div><div id="coverage-bars" class="coverage-bars"></div></section>
+          <section aria-labelledby="overview-policy-title"><div class="section-heading"><h2 id="overview-policy-title">告警策略比较</h2><button class="text-action" data-open="models">查看模型实验 <span aria-hidden="true">↗</span></button></div><p class="overview-policy-note">六通道汇总 / 每有效通道日误报告警</p><div id="overview-policies" class="overview-policies"></div><p class="foot-context">三种策略均检出 27 / 29 个唯一异常事件。</p></section>
+        </div>
+        <details class="overview-settings"><summary>数据来源与实验设置</summary><p>OPSSAT-AD 保留官方训练与测试划分；ESA Mission 1 使用通道 41–46，逐通道训练后按事件 ID 汇总。滚动阈值每天更新，使用滞后一天的 30 天未标注分数。</p><a href="https://zenodo.org/records/15108715" target="_blank" rel="noopener noreferrer">OPSSAT-AD 官方数据</a><a href="https://zenodo.org/records/15237121" target="_blank" rel="noopener noreferrer">ESA Mission 1 官方数据</a></details>
+      </section>
+      <section id="diagnosis" class="view" aria-labelledby="diagnosis-title" hidden>
+        <div class="intro"><div><div class="eyebrow"><span class="status-dot"></span>OPSSAT-AD 真实片段回放</div><h1 id="diagnosis-title">在轨遥测的异常剖面</h1><p>在轨信号、异常分数与人工标注，在同一个视野中对照。</p></div><div class="source"><b>CADC0872</b><span>磁强计遥测通道</span></div></div>
+        <div class="signal-stage">
+          <div class="signal-toolbar"><div class="chart-title"><span class="line-key"></span><span>原始采样曲线</span></div><label class="sample-switch glass"><span>查看片段</span><select id="sample" aria-label="查看遥测片段"><option value="5">正常片段 5</option><option value="13" selected>异常片段 13</option><option value="81">漏报片段 81</option></select></label></div>
+          <div class="chart-main">
+            <div class="wave-zone">
+              <div class="chart-unit" id="chart-unit"></div>
+              <canvas id="wave" role="img" aria-label="所选片段的原始遥测曲线，可悬停或拖动读取采样点"></canvas>
+              <div class="reading" aria-live="polite"><span id="reading-time"></span><strong id="reading-value"></strong><span class="reading-hint">移动指针查看采样值</span></div>
+              <div class="axis-title">片段内经过时间 / 秒</div>
+            </div>
+            <aside class="diagnosis-dock glass" aria-label="模型检测结果">
+              <div class="dock-label">MSTF-AD 检测</div><div class="verdict"><span id="verdict-mark"></span><h2 id="verdict"></h2></div><div id="agreement" class="agreement"></div>
+              <dl><div><dt>异常分数</dt><dd id="score"></dd></div><div><dt>告警阈值</dt><dd id="threshold"></dd></div><div><dt>人工标注</dt><dd id="truth"></dd></div></dl>
+              <div class="score-track" aria-hidden="true"><span id="score-fill"></span><i id="threshold-mark"></i></div><p class="score-note">分数超过阈值时触发告警</p>
+            </aside>
+          </div>
+          <div class="chart-bottom"><span id="sample-note"></span><span>完整片段推理 / seed 42 / 5% 校准预算</span></div>
+        </div>
+        <div class="lower-row"><section class="sample-facts" aria-label="片段信息"><div><span>实测采样点</span><strong id="points"></strong></div><div><span>片段时长</span><strong id="duration"></strong></div><div><span>标称间隔</span><strong id="cadence"></strong></div><div><span>数据划分</span><strong>官方测试</strong></div></section><div class="protocol"><span class="soft-dot"></span><p>曲线按原始时间轴绘制<br><span>保留尖峰、零值与数据缺口</span></p></div></div>
+      </section>
+
+      <section id="models" class="view" aria-labelledby="models-title" hidden>
+        <div class="intro"><div><div class="eyebrow">OPSSAT-AD 官方测试</div><h1 id="models-title">特征融合与异常检出</h1><p>相同划分下，观察模型的召回能力与误报代价。</p></div><div class="source"><b>529 段</b><span>三次独立训练 / 5% 校准预算</span></div></div>
+        <div class="results-stage"><div class="signal-toolbar"><div class="chart-title"><span class="line-key"></span>异常召回率</div><span class="chart-context">同一组测试片段</span></div><div id="model-bars" class="model-bars"></div></div>
+        <div class="foot-context">每个模型的数字来自已完成的三次训练结果。误报率为测试集实测值。</div>
+      </section>
+
+      <section id="alerts" class="view" aria-labelledby="alerts-title" hidden>
+        <div class="intro"><div><div class="eyebrow">ESA Mission 1 / 六通道回放</div><h1 id="alerts-title">连续遥测的告警表现</h1><p>全局标准差模型在三种阈值策略下的处置负担。</p></div><div class="source"><b>27 / 29</b><span>三种策略检出的唯一异常</span></div></div>
+        <div class="alert-stage"><div class="alert-insight"><span>滚动分位数</span><strong>92.3<span>%</span></strong><p>每有效通道日误报告警下降</p><small>相对固定阈值，保留原先检出的 27 个异常。</small></div><div class="alert-comparison" id="alert-bars"></div></div>
+        <div class="foot-context">0.1% 校准预算 / 事件按 ID 去重 / 滚动阈值使用滞后一天的 30 天未标注分数。</div>
+      </section>
+    </main>
+    <footer><span>公开航天遥测数据</span><span>材质与动效概念预览</span><span>可关闭动态</span></footer>
+  </div>
+</body>
+</html>

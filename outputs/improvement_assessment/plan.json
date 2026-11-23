@@ -1,0 +1,21 @@
+{
+  "scope": "Post-hoc exploratory audit, after both pilots completed. Official training only.",
+  "modes": [
+    "original",
+    "capacity_control",
+    "quality"
+  ],
+  "budgets": [
+    0.01,
+    0.05
+  ],
+  "policies": [
+    "empirical_normal_quantile",
+    "normal_rank"
+  ],
+  "model_selection": "None; retain original predeclared candidate decisions unchanged.",
+  "interpretation": "Three overlapping training folds, each with three paired seeds. Nine runs are not nine independent datasets.",
+  "reference": "https://arxiv.org/abs/2104.08279",
+  "script_sha256": "dcfa8d59831cf55462b785fc2ac56732eedefd1957a4ef0290738f0440ee7ab8",
+  "created_utc": "2026-11-21T11:25:14.327279+00:00"
+}

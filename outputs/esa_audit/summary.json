@@ -1,0 +1,33 @@
+{
+  "source": "https://zenodo.org/records/15237121",
+  "channels": [
+    "channel_41",
+    "channel_42",
+    "channel_43",
+    "channel_44",
+    "channel_45",
+    "channel_46"
+  ],
+  "fit_end": "2006-10-01T00:00:00+00:00",
+  "test_start": "2007-01-01T00:00:00+00:00",
+  "annotation_rows": 1255,
+  "unique_event_ids": 118,
+  "cross_boundary_event_ids": [],
+  "unique_events_by_onset": {
+    "calibration": {
+      "Anomaly": 2,
+      "Communication Gap": 0,
+      "Rare Event": 1
+    },
+    "fit": {
+      "Anomaly": 20,
+      "Communication Gap": 4,
+      "Rare Event": 26
+    },
+    "test": {
+      "Anomaly": 29,
+      "Communication Gap": 0,
+      "Rare Event": 36
+    }
+  }
+}

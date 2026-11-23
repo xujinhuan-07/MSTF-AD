@@ -1,0 +1,16 @@
+{
+  "verified_utc": "2026-11-21T09:43:04.344495+00:00",
+  "integration_and_experiment_tests_passed": 21,
+  "test_command": "python -B -m unittest discover -s tests -v",
+  "completed_training_runs": 48,
+  "frozen_source_hashes": {
+    "extended_experiments.py": true,
+    "comparison_models.py": true,
+    "mstf.py": true,
+    "preprocessing.py": true,
+    "sequences.py": true,
+    "baselines.py": true
+  },
+  "sensitivity_uses_official_test": false,
+  "report_written": false
+}

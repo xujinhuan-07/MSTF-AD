@@ -1,0 +1,27 @@
+{
+  "channels": [
+    "channel_41",
+    "channel_42",
+    "channel_43",
+    "channel_44",
+    "channel_45",
+    "channel_46"
+  ],
+  "protocol": {
+    "bins_minutes": 5,
+    "lookback_bins": 12,
+    "threshold_history_days": 30,
+    "history_lag_days": 1,
+    "min_history_windows": 4032,
+    "daily_update_timezone": "UTC",
+    "threshold_history_labels": false,
+    "primary_budget": 0.001,
+    "budgets": [
+      0.001,
+      0.005,
+      0.01
+    ],
+    "seed": 42
+  },
+  "unique_event_rule": "any annotated channel"
+}

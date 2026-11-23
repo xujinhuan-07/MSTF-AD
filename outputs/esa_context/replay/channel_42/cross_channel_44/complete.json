@@ -1,0 +1,16 @@
+{
+  "model": "cross_channel",
+  "seed": 44,
+  "stage": "replay",
+  "channel": "channel_42",
+  "sha256": {
+    "cost.json": "ca7cb0e84f57de00edb78e28e73d5d7b4d99b61ef69f70d3917c185a6bf04f3c",
+    "daily_thresholds.parquet": "1a97b313366a13c250a456f159ff1894aac252532b8c3c9aca0bb5d5dec02a5e",
+    "event_background.csv": "560350ed9722c24c2f59c2fb3c6adb1114e1e7553a6666b7ce19b809dd924743",
+    "event_predictions.csv": "4f1c822d6f7d8c4ff88cdf12b8108a6ecef486b3fc9d54ba332564445e81f76a",
+    "policy_metrics.csv": "7fdadb157691c6d480744047d15da89ae1e9736332ef748761aee1493753f4e9",
+    "scores.npz": "16a535b7085ac72618dce9b1f0d0118f32cc7492119b046df78edd508e1eccf4",
+    "training_loss.csv": "bb3ce8ae1af1e587e1fe35074d80d8599c6dbcb1f5796fca3c8d9251b1c75b5a",
+    "weights.pt": "650e4b586cfa1024ac46afbb9905b4cd7777c7249653ab3722c983b4b42eb6fe"
+  }
+}

@@ -1,0 +1,3 @@
+model,deterministic_fits,fit_seconds,evaluation_inference_seconds,calibration_inference_seconds,parameters_per_channel,active_context_features
+ridge_full,6,0.34450380000000513,26.260896600000024,1.005307299999991,209,208
+ridge_history,6,0.3270169999999798,25.611824400000007,0.9958182999999927,209,28

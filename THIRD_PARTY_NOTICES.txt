@@ -1,0 +1,16 @@
+公开来源与许可证
+
+1. OPSSAT-AD 数据与特征定义：KP Labs，MIT License。
+   官方代码：https://github.com/kplabs-pl/OPS-SAT-AD
+   数据版本：https://zenodo.org/records/15108715
+   imports.py 的特征计算依据官方 dataset_generator.ipynb；原始公开笔记本和完整许可保存在 sources/。
+
+2. ESA-ADB 官方代码：Airbus、KP Labs 等，MIT License，完整许可见 sources/esa_license.txt。
+   数据：https://zenodo.org/records/15237121，数据使用遵循该发布页的许可与引用要求。
+   项目仅分发用于课程实验的 Mission 1 六通道子集及标注；不是整个官方数据集。
+
+3. Geist 字体：完整 OFL 许可见 assets/Geist-OFL.txt。
+
+4. Python 第三方库遵循各自许可证；提交包不捆绑 Python 解释器、CUDA 或第三方安装包。
+
+5. 公开论文只作为对照来源，不将其算法结果标记为本项目重训或复现结果。

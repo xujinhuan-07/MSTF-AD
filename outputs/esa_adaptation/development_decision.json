@@ -1,0 +1,6 @@
+{
+  "primary": "guarded",
+  "selected_from_official_test": false,
+  "decision": "Keep both predeclared references; no parameter tuning after development.",
+  "metrics_sha256": "ed712749be9a78d0104034e0703a2c91d238e44cbabfaae08a948b5f676b8721"
+}

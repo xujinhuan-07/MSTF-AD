@@ -1,0 +1,7 @@
+{
+  "parameters": 216,
+  "training_seconds": 0.27518860000009226,
+  "calibration_inference_seconds": 0.39770279999993363,
+  "evaluation_inference_seconds": 9.05308550000018,
+  "device": "cpu"
+}

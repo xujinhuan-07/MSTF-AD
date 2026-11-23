@@ -1,0 +1,11 @@
+{
+  "segments": 2123,
+  "feature_cells": 38214,
+  "differences": 10,
+  "finite_all": true,
+  "rtol": 1e-07,
+  "atol": 1e-12,
+  "note": "All differences are retained, not substituted from benchmark metadata. Smooth peak counts near floating-point ties can differ across persisted signals or numeric versions. Imported scores are computed from the uploaded signal.",
+  "code_sha256": "2de4589b309893fb532820f595ebca20813e76e8aec17c8ccaeee22f70d1ea92",
+  "official_generator_sha256": "0b2ce8fc5c2d3b863f3bb312ce9444bb67e9bafe09ae9cc4f1c667a4336b2652"
+}

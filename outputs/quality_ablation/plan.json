@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "scope": "Exploratory sequential development study; official training only, no new test",
+  "groups": {
+    "stability": [
+      "zero_fraction",
+      "zero_run_fraction",
+      "flat_pair_fraction",
+      "flat_run_fraction"
+    ],
+    "gaps": [
+      "gap_time_fraction",
+      "log_max_gap_ratio"
+    ],
+    "dynamics": [
+      "max_step_over_spread",
+      "mean_step_over_spread",
+      "normalized_slope",
+      "head_tail_shift",
+      "lag1_correlation",
+      "robust_outlier_fraction",
+      "peak_asymmetry",
+      "relative_variation"
+    ]
+  },
+  "modes": {
+    "none": [
+      0,
+      0,
+      0
+    ],
+    "dynamics": [
+      0,
+      0,
+      1
+    ],
+    "gaps": [
+      0,
+      1,
+      0
+    ],
+    "gaps_dynamics": [
+      0,
+      1,
+      1
+    ],
+    "stability": [
+      1,
+      0,
+      0
+    ],
+    "stability_dynamics": [
+      1,
+      0,
+      1
+    ],
+    "stability_gaps": [
+      1,
+      1,
+      0
+    ],
+    "stability_gaps_dynamics": [
+      1,
+      1,
+      1
+    ]
+  },
+  "folds": 3,
+  "fold_seed": 20261121,
+  "inner_split_seed": "900+fold",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "device": "cuda",
+  "epochs": 30,
+  "capacity": "All modes use 32 statistical input columns; excluded descriptors are zeroed after fit-only transformation",
+  "controls": "Reuse 18 frozen prior runs (none/full); train remaining 54 runs under exactly the same protocol",
+  "training": "quality_pilot.train: weighted BCE, length128, batch64, lr.001, dropout.2, cosine, clip5, final epoch30",
+  "primary": {
+    "policy": "normal_rank",
+    "budget": 0.01
+  },
+  "secondary": {
+    "policies": [
+      "normal_rank",
+      "nominal_quantile",
+      "f05_constrained"
+    ],
+    "budgets": [
+      0.01,
+      0.05
+    ]
+  },
+  "analyses": "Report all cells; balanced factorial main effects; remove-one from full; segment and channel changes. No significance tests.",
+  "followup_rule": {
+    "vs_none": {
+      "pauc_gain_min": 0.005,
+      "recall_gain_min": 0.01,
+      "fpr_increase_max": 0.0025,
+      "ap_decrease_max": 0.003,
+      "pauc_fold_wins_min": 2
+    },
+    "vs_full": {
+      "fpr_increase_max": 0.0,
+      "recall_decrease_max": 0.01
+    },
+    "decision": "Follow-up only; no automatic deployment or external validation claim"
+  },
+  "dataset_md5": {
+    "dataset.csv": "5246fdc5e4630a4cecbf7fb6bc8b795e",
+    "segments.csv": "72f109630abb933a386106897a631188"
+  },
+  "source_sha256": {
+    "quality_ablation.py": "bb83b4317fe9897f13bcdc576ab4490cb5c2287d94369c59ca6180940cd110e6",
+    "quality_pilot.py": "27ac27742c3ca11a0308d5843f0d954c7dce51323ea95d44e5c17c24701693c1",
+    "quality_features.py": "fde3f109801330c0ad77160557ca8bcffca1da78ddf37baf6ad512bc74c68ba8",
+    "assess_improvements.py": "dcfa8d59831cf55462b785fc2ac56732eedefd1957a4ef0290738f0440ee7ab8",
+    "improvement_pilot.py": "11cb32846960f55baf5111ee38f8f4a144d3cbe586a8ba16ab13712d412c42cb",
+    "baselines.py": "9c03b5447686f6bdbbfd4c1e0ad0f19f655af9f430c768b4180c2c204f4faf55",
+    "mstf.py": "6309074b04fee723610687b1336b53272a78290080e7592c2e81677d92603bbc",
+    "sequences.py": "2ab7666daeeadf01447c6202ba5cc2bc4316dacdbf842b4d07ee16b5b01d659d",
+    "preprocessing.py": "35431bc7418e4fec1f62f01611d1ebbf360eecd2de47be6041f25fc7648717dd"
+  },
+  "reused_artifacts": {
+    "outputs\\quality_pilot\\plan.json": "051fe198b22979908a5a13544f0d50a7a6ae3e0ce5366f08c0847b2e10545885",
+    "outputs\\quality_pilot\\fold_assignments.csv": "5d09c3dca77036f8f66d43c560894988bd70a895faea48c4bc55808baa665341",
+    "outputs\\quality_pilot\\observed_descriptors.csv": "0fc8d766066a558645ef9a83e3ededff062a628ba1be41880b314c2dc8ca37ba",
+    "outputs\\quality_pilot\\runs\\fold0_capacity_control_42\\complete.json": "5dafed722adc5abb05f5482d62b2454827a64a5ff2013b188bfb2be604dee0e1",
+    "outputs\\quality_pilot\\runs\\fold0_capacity_control_42\\weights.pt": "f4ed7cba3e1e643c32fa982d5d2812e346d49bcf26d1aa2b03dcafadaf70463b",
+    "outputs\\quality_pilot\\runs\\fold0_capacity_control_42\\calibration_scores.csv": "9d998d7cdfae8a57d7e034ba6f9dedd93deae1befd94fccec8de8ab38c843762",
+    "outputs\\quality_pilot\\runs\\fold0_capacity_control_42\\predictions.csv": "914059dedb37d62797a8a577c05f03784e141986acf2fdc166eab77528c67bd0",
+    "outputs\\quality_pilot\\runs\\fold0_quality_42\\complete.json": "7a3d139568e026484780a416797bca436c50cbd6582fccaed4424d697d3f0da4",
+    "outputs\\quality_pilot\\runs\\fold0_quality_42\\weights.pt": "d50eca5559f65afc2468730f6d94c1ee6a2cb773009e7e98c155374dd82ce13c",
+    "outputs\\quality_pilot\\runs\\fold0_quality_42\\calibration_scores.csv": "3a7a7e15b9edc67e58c5ecf132b0b564e82f007dcafd61db74e17ee6e5a71b36",
+    "outputs\\quality_pilot\\runs\\fold0_quality_42\\predictions.csv": "af8da364ceb11ee42f30077a6bafdc432e4828762a3e25fe54a2578292507049",
+    "outputs\\quality_pilot\\runs\\fold0_capacity_control_43\\complete.json": "7a48242bc60382dbfe493cfea5bfbe8ace3a479aa98b94eecf0b58ff1d20aecd",
+    "outputs\\quality_pilot\\runs\\fold0_capacity_control_43\\weights.pt": "933278026d4ac574406910e4ec28905e3cdb56dd8016213b4a3b32e2b83aef71",
+    "outputs\\quality_pilot\\runs\\fold0_capacity_control_43\\calibration_scores.csv": "1f6c6674cff0554eb2bc7bc184343b3337430cc3bbcf26d8cb236481d8f1279a",
+    "outputs\\quality_pilot\\runs\\fold0_capacity_control_43\\predictions.csv": "dab69350b4ebfb8131ff9d0d324580997e25ed46cd1bf34b58914beddf8cb678",
+    "outputs\\quality_pilot\\runs\\fold0_quality_43\\complete.json": "d1d7490c3ac7d7f5e0ff0d14e6dac8f6b61b71c0b4706875eded1e39440a74eb",
+    "outputs\\quality_pilot\\runs\\fold0_quality_43\\weights.pt": "9c945f5b13fa9930b08a8416985c23d0410277a0191781ad5027213af850cf78",
+    "outputs\\quality_pilot\\runs\\fold0_quality_43\\calibration_scores.csv": "75525bc8e4b507af63898ffd07106a78cd00f2cf8d31c4d99139b830f093dd0b",
+    "outputs\\quality_pilot\\runs\\fold0_quality_43\\predictions.csv": "8fa61e0a9ea45dcac447f745ccef002b29b960a3d08a391768181f275de1890d",
+    "outputs\\quality_pilot\\runs\\fold0_capacity_control_44\\complete.json": "b1f982438dcc67b67edd773ef83bd7f6edfb072f98608d2bc78bdb34c9c216bd",
+    "outputs\\quality_pilot\\runs\\fold0_capacity_control_44\\weights.pt": "51bdba8e095046002af9f564dc82c6bbcc23633d302bd87766ec22c0c82c711e",
+    "outputs\\quality_pilot\\runs\\fold0_capacity_control_44\\calibration_scores.csv": "ec0c74de60bff0b4f0c9f0958ddd435bb20ceade3a413bd50d40a08f8f09df46",
+    "outputs\\quality_pilot\\runs\\fold0_capacity_control_44\\predictions.csv": "bf4959a6da14375ea040ad08aa0f3f1737cdd9a3736aa855d6040039e8db7296",
+    "outputs\\quality_pilot\\runs\\fold0_quality_44\\complete.json": "784056f96114a6c65dca2dbfa5f318d79ece32d3fd6cbb91742e3ddb53d75e27",
+    "outputs\\quality_pilot\\runs\\fold0_quality_44\\weights.pt": "0032980d2ece300a209559b70c39f604a384f5c2f23df24bcbdacf066bed906c",
+    "outputs\\quality_pilot\\runs\\fold0_quality_44\\calibration_scores.csv": "9f540943971a7398ce02ea03fb948288f782f598ab8cb9f2ec295e3a18778b4c",
+    "outputs\\quality_pilot\\runs\\fold0_quality_44\\predictions.csv": "40b2f9dad353c26cf8d83e5e8b26886c11d401d3c33e6940b20346532cb672ac",
+    "outputs\\quality_pilot\\runs\\fold1_capacity_control_42\\complete.json": "192d90a9d4a7b344bf5b245a5de0419d3db0c7f9bf6360abfb5a44538afba311",
+    "outputs\\quality_pilot\\runs\\fold1_capacity_control_42\\weights.pt": "47590eb566680efbc59b5cd20a8a7c691fbd096295977a12b7dfa495a92a8673",
+    "outputs\\quality_pilot\\runs\\fold1_capacity_control_42\\calibration_scores.csv": "376309b2b530d497007eb59ece8571972cd3ae77e3d32e9212ecb0f0f7bf3214",
+    "outputs\\quality_pilot\\runs\\fold1_capacity_control_42\\predictions.csv": "d3723c0e0f52931370e590621aa6a22b3fad9b558fc33de94eb257034f8c9740",
+    "outputs\\quality_pilot\\runs\\fold1_quality_42\\complete.json": "1336012423363a855b0fa9095a02f752712c700203f3c1da0d508868480c6055",
+    "outputs\\quality_pilot\\runs\\fold1_quality_42\\weights.pt": "a586206f47b684c8e3c6d94205e262245b41f30c61bfb443b279d532aede4dc1",
+    "outputs\\quality_pilot\\runs\\fold1_quality_42\\calibration_scores.csv": "e6ac11a1e8280043b6632e41c605fa79840524a08927d7af7cca6d0c1c02834b",
+    "outputs\\quality_pilot\\runs\\fold1_quality_42\\predictions.csv": "affa4188d545e3058606c8b9bcae2d65aaef7642f9a1a8372f4ade1f96add15d",
+    "outputs\\quality_pilot\\runs\\fold1_capacity_control_43\\complete.json": "e7bf156c922ac28354b8b892e12f3348196ae4d695c5915665aaacc6682d4f7e",
+    "outputs\\quality_pilot\\runs\\fold1_capacity_control_43\\weights.pt": "3d816918ee1a059ba6ad1359129038fb5bb362561a906917ed0a9413c804d4f9",
+    "outputs\\quality_pilot\\runs\\fold1_capacity_control_43\\calibration_scores.csv": "880bfbe629950ce9f42b7ca6280869f49660efa0ed2f91993082fbe42ea14c7a",
+    "outputs\\quality_pilot\\runs\\fold1_capacity_control_43\\predictions.csv": "0cb1d4fd9b8c5f61331cb996367d42f748816abc8b9f9c378993533457770c96",
+    "outputs\\quality_pilot\\runs\\fold1_quality_43\\complete.json": "305d35b57e66118d57d8f7b29bc63435e8d03db097b4e807d24217a9065a0000",
+    "outputs\\quality_pilot\\runs\\fold1_quality_43\\weights.pt": "3f4255db36dc85acef111f4f2897dd3298591f8b363accd9b13d40f0c5aa8bb2",
+    "outputs\\quality_pilot\\runs\\fold1_quality_43\\calibration_scores.csv": "efeb4fb45faab35a1bf614adc7d30e8882dde5a5d7411340182e6d863a82662d",
+    "outputs\\quality_pilot\\runs\\fold1_quality_43\\predictions.csv": "3cee1463bc1b705c76380a48bdcf96d51fb063df52653b05db4c75bc0ba82795",
+    "outputs\\quality_pilot\\runs\\fold1_capacity_control_44\\complete.json": "8a72438bbe75c87419d2a7370452d55ba06287d7cdadca3feacbaa9aab191614",
+    "outputs\\quality_pilot\\runs\\fold1_capacity_control_44\\weights.pt": "bf868b86a330b4691add2d0f3b482749fdd5365a955c89d69bd52a54fc985b82",
+    "outputs\\quality_pilot\\runs\\fold1_capacity_control_44\\calibration_scores.csv": "4fb40b33a2b46a50002005913193307db5e467b88166de9f853ed74093914fb7",
+    "outputs\\quality_pilot\\runs\\fold1_capacity_control_44\\predictions.csv": "0efdd3a2f2bfd9f8a833ef2a106472decb9a1c5582aae72aeccdae878048f19b",
+    "outputs\\quality_pilot\\runs\\fold1_quality_44\\complete.json": "c81ca051b3bc4678ef2252b51442930f76ee98433555a36628a7dac2a52f1274",
+    "outputs\\quality_pilot\\runs\\fold1_quality_44\\weights.pt": "eb06e94aa40a0a1e5044213caace5323afb18d9eaa3ed32f6d3e20fdf7f1ec18",
+    "outputs\\quality_pilot\\runs\\fold1_quality_44\\calibration_scores.csv": "b51f95b29fdf54adff50c940b612d18ea2577ffcc1c8e951eea3f077502c5a6c",
+    "outputs\\quality_pilot\\runs\\fold1_quality_44\\predictions.csv": "df28cc61be2f44ecfd195d635356ae8b88182295d3b678fc7d475695ec225f90",
+    "outputs\\quality_pilot\\runs\\fold2_capacity_control_42\\complete.json": "24c5bbd3fc9a37712952f282067db3664c2e6d81214e4a314ad95384d9890d6d",
+    "outputs\\quality_pilot\\runs\\fold2_capacity_control_42\\weights.pt": "30c6f2f22f9e574afb4967155832096bfd4fa7320acced25b051eae48a84de22",
+    "outputs\\quality_pilot\\runs\\fold2_capacity_control_42\\calibration_scores.csv": "df7b9f37f95a8c92ccb70f2c2a867a4f6b19cd92d81c0a20e77d05d7ad4f0f72",
+    "outputs\\quality_pilot\\runs\\fold2_capacity_control_42\\predictions.csv": "1ebb76a2ad4bf148a6f94412d4423ebd192e2ce9a2d184aa1b14c6697adeaca3",
+    "outputs\\quality_pilot\\runs\\fold2_quality_42\\complete.json": "478b247029346b906610475866d1e318910f70f2580128f1e2e1f47eea0c5773",
+    "outputs\\quality_pilot\\runs\\fold2_quality_42\\weights.pt": "4ef46f83d9e7894b3b542b155c483f37a1e0ee18220ea6c6c597fc2b81ba872a",
+    "outputs\\quality_pilot\\runs\\fold2_quality_42\\calibration_scores.csv": "e0a0831079767e34c2d873909e21f42d4cc122c28edf042af66db036f960f590",
+    "outputs\\quality_pilot\\runs\\fold2_quality_42\\predictions.csv": "22010a196deec284c6f38e11b2fa024da94e2dd238909d1fe95c937080e06ae4",
+    "outputs\\quality_pilot\\runs\\fold2_capacity_control_43\\complete.json": "a5fbb15f3f4c6d24c549b3c2128edd2a3e36253ad2059274ce496c323cbf19b8",
+    "outputs\\quality_pilot\\runs\\fold2_capacity_control_43\\weights.pt": "94434a26832ba8cff1ffdeb9070db88c399d9e345f9b5b2eb20003634c7752ca",
+    "outputs\\quality_pilot\\runs\\fold2_capacity_control_43\\calibration_scores.csv": "2c4ded79b6e6363d64ea60d18f7afbb3bbd3be8924f98327fd4048de22078e54",
+    "outputs\\quality_pilot\\runs\\fold2_capacity_control_43\\predictions.csv": "09af5fe433350088ef36a3536d4d1fd89437f0bb793ec09165076cf9d5a20220",
+    "outputs\\quality_pilot\\runs\\fold2_quality_43\\complete.json": "f919d74e5dffdb7126e82b7c14c7c8015bb8a25e0c27d9c1057dcb7f7f6e6f98",
+    "outputs\\quality_pilot\\runs\\fold2_quality_43\\weights.pt": "81cd0159c0a6cf70475cae3cb41d8920566631c995a0c11716656fbbcf8b7ef9",
+    "outputs\\quality_pilot\\runs\\fold2_quality_43\\calibration_scores.csv": "d2fd05774e0b5c6586fd0be8ba7058aca59ef81231e8b9a69a2a9318b705a2ca",
+    "outputs\\quality_pilot\\runs\\fold2_quality_43\\predictions.csv": "48a984aacd65152373b57a81e24d1ba3b16bb6274086895efb2f0c4342f63d77",
+    "outputs\\quality_pilot\\runs\\fold2_capacity_control_44\\complete.json": "437874f04fc5b769f691093a9c91734313e27d517f2d7fd4c82b2b450820ac82",
+    "outputs\\quality_pilot\\runs\\fold2_capacity_control_44\\weights.pt": "a9a15a33cbdda513a844fd0a28e0e86658629494a39e6d42d13d19196e5733fd",
+    "outputs\\quality_pilot\\runs\\fold2_capacity_control_44\\calibration_scores.csv": "56b41ef1a59e0cce194be936c9df74d9622bf79df69494260c1271aaa18cd3fd",
+    "outputs\\quality_pilot\\runs\\fold2_capacity_control_44\\predictions.csv": "80c7d0be26af04df8f267ae8f69cafc762e1bd9672908d0bfdff2b86817307a9",
+    "outputs\\quality_pilot\\runs\\fold2_quality_44\\complete.json": "854b3095e85f0f157ffaed2f0ce842ba5c2d4a64de750d3092afbc1c2ad624bf",
+    "outputs\\quality_pilot\\runs\\fold2_quality_44\\weights.pt": "67342262ca69f7c552838e6313f2eef91ff7c649d8db6a7dc7dbe32841860b4d",
+    "outputs\\quality_pilot\\runs\\fold2_quality_44\\calibration_scores.csv": "9babec380bfc1708007bcd955d467edf09d1a0ec00bbfb12d04fdbb03a8f5ea7",
+    "outputs\\quality_pilot\\runs\\fold2_quality_44\\predictions.csv": "ce67e0df44f16fc787d1a3aeddb991bbf1402852bee92384f5ccc39525bf2e68"
+  },
+  "created_utc": "2026-11-21T11:31:37.421939+00:00"
+}

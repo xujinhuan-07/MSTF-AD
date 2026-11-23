@@ -1,0 +1,58 @@
+{
+  "scope": "Exploratory development analysis, not an untouched external validation",
+  "interpretation_coverage": "11/11 checked",
+  "confidence": "CAUTION",
+  "training_segments": 1594,
+  "training_anomalies": 321,
+  "training_prevalence": 0.2013801756587202,
+  "checks": [
+    {
+      "type": "Simpson paradox",
+      "finding": "All fold means, channel rates and equal-channel macro rates saved with denominators. Candidate macro and overall recall gains agree; gains are not uniform across channels."
+    },
+    {
+      "type": "Ecological fallacy",
+      "finding": "Offline segment recall is not interpreted as ESA event recall or mission reliability."
+    },
+    {
+      "type": "Berkson selection",
+      "finding": "Published benchmark sampling and label prevalence may differ from deployment."
+    },
+    {
+      "type": "Collider bias",
+      "finding": "No causal adjustment or physical-cause inference. Groups are computational inputs, not interventions on spacecraft."
+    },
+    {
+      "type": "Base-rate neglect",
+      "finding": "Channel class denominators and training prevalence saved; operational PPV cannot be read from benchmark precision."
+    },
+    {
+      "type": "Regression to mean",
+      "finding": "All eight cells use paired folds and seeds; no worst-run-only comparison."
+    },
+    {
+      "type": "Survivorship bias",
+      "finding": "All 54 new fits and 18 reused controls included. Artifact completion checks passed."
+    },
+    {
+      "type": "Look-elsewhere effect",
+      "finding": "Eight cells and all effects retained. Selected candidate is exploratory; no significance claim."
+    },
+    {
+      "type": "Forking paths",
+      "finding": "Prior structural and descriptor exploration disclosed. New primary rank policy and candidate criteria froze before new runs."
+    },
+    {
+      "type": "Correlation versus causation",
+      "finding": "Group contributions are predictive under the registered architecture; physical fault causes remain unproven."
+    },
+    {
+      "type": "Reverse causality",
+      "finding": "Descriptors do not read labels; whole-segment observations imply end-of-segment classification, not early warning."
+    }
+  ],
+  "caution": "Three overlapping folds and three seeds are not nine independent datasets. Main effects average over interactions.",
+  "source_sha256": "b7acc5f16a88b7aeae28e445d00d1fc3ce8a09b55c71cd5bba60b37581688244",
+  "plan_sha256": "5957f5c6a7bd4c732b1aeff1cfecb4c9edef5e0d8bdd9d3d4f1fe87f6083aa00",
+  "deployed": false
+}

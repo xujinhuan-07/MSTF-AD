@@ -1,0 +1,17 @@
+{
+  "model": "mstf",
+  "seed": 43,
+  "setting": {
+    "name": "learning_rate_0.0005",
+    "factor": "learning_rate",
+    "value": "0.0005",
+    "length": 128,
+    "learning_rate": 0.0005,
+    "dropout": 0.2,
+    "positive_weight": null
+  },
+  "parameters": 21121,
+  "positive_weight": 3.9533678756476682,
+  "training_seconds": 12.076013400000193,
+  "finished_utc": "2026-11-21T09:38:33.263556+00:00"
+}

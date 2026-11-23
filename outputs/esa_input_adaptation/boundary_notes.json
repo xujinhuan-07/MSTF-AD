@@ -1,0 +1,32 @@
+[
+  {
+    "channel": "channel_41",
+    "crossing_test_start_ids": [],
+    "onset_vs_endtime_filter_equivalent": true
+  },
+  {
+    "channel": "channel_42",
+    "crossing_test_start_ids": [],
+    "onset_vs_endtime_filter_equivalent": true
+  },
+  {
+    "channel": "channel_43",
+    "crossing_test_start_ids": [],
+    "onset_vs_endtime_filter_equivalent": true
+  },
+  {
+    "channel": "channel_44",
+    "crossing_test_start_ids": [],
+    "onset_vs_endtime_filter_equivalent": true
+  },
+  {
+    "channel": "channel_45",
+    "crossing_test_start_ids": [],
+    "onset_vs_endtime_filter_equivalent": true
+  },
+  {
+    "channel": "channel_46",
+    "crossing_test_start_ids": [],
+    "onset_vs_endtime_filter_equivalent": true
+  }
+]

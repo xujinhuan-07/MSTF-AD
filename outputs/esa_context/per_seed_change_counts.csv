@@ -1,0 +1,1186 @@
+model,seed,policy,budget,control,category,transition,events
+cross_channel,42,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,gained,4
+cross_channel,42,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+cross_channel,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,gained,10
+cross_channel,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,lost,5
+cross_channel,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,retained,21
+cross_channel,42,fixed,0.001,historical_std_rolling_engineering,Anomaly,gained,2
+cross_channel,42,fixed,0.001,historical_std_rolling_engineering,Anomaly,retained,27
+cross_channel,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,gained,24
+cross_channel,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,lost,3
+cross_channel,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,neither,2
+cross_channel,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,retained,7
+cross_channel,42,fixed,0.001,paired_none_fixed_same_seed,Anomaly,retained,29
+cross_channel,42,fixed,0.001,paired_none_fixed_same_seed,Rare Event,gained,1
+cross_channel,42,fixed,0.001,paired_none_fixed_same_seed,Rare Event,neither,5
+cross_channel,42,fixed,0.001,paired_none_fixed_same_seed,Rare Event,retained,30
+cross_channel,42,fixed,0.005,paired_none_fixed_same_seed,Anomaly,retained,29
+cross_channel,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,gained,1
+cross_channel,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,lost,1
+cross_channel,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,neither,3
+cross_channel,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,retained,31
+cross_channel,42,fixed,0.01,paired_none_fixed_same_seed,Anomaly,retained,29
+cross_channel,42,fixed,0.01,paired_none_fixed_same_seed,Rare Event,lost,2
+cross_channel,42,fixed,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+cross_channel,42,fixed,0.01,paired_none_fixed_same_seed,Rare Event,retained,33
+cross_channel,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,gained,2
+cross_channel,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,lost,8
+cross_channel,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,neither,2
+cross_channel,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,retained,17
+cross_channel,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,gained,1
+cross_channel,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,lost,16
+cross_channel,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,neither,9
+cross_channel,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,retained,10
+cross_channel,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,lost,8
+cross_channel,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+cross_channel,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,retained,19
+cross_channel,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,gained,8
+cross_channel,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,lost,7
+cross_channel,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,neither,18
+cross_channel,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,retained,3
+cross_channel,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,lost,10
+cross_channel,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,retained,19
+cross_channel,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,lost,19
+cross_channel,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+cross_channel,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,retained,11
+cross_channel,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,lost,9
+cross_channel,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,retained,20
+cross_channel,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,gained,1
+cross_channel,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,lost,18
+cross_channel,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,neither,3
+cross_channel,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,retained,14
+cross_channel,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,lost,9
+cross_channel,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,retained,20
+cross_channel,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,lost,20
+cross_channel,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+cross_channel,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,retained,15
+cross_channel,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+cross_channel,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,lost,1
+cross_channel,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+cross_channel,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,retained,24
+cross_channel,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,gained,1
+cross_channel,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,lost,17
+cross_channel,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,neither,9
+cross_channel,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,retained,9
+cross_channel,42,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,lost,2
+cross_channel,42,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+cross_channel,42,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,retained,25
+cross_channel,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,gained,6
+cross_channel,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,lost,6
+cross_channel,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,neither,20
+cross_channel,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,retained,4
+cross_channel,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,lost,4
+cross_channel,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,retained,25
+cross_channel,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,gained,1
+cross_channel,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,lost,21
+cross_channel,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,neither,5
+cross_channel,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,retained,9
+cross_channel,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,lost,3
+cross_channel,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,retained,26
+cross_channel,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,gained,1
+cross_channel,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,lost,19
+cross_channel,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,neither,3
+cross_channel,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,retained,13
+cross_channel,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,lost,3
+cross_channel,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,retained,26
+cross_channel,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,lost,19
+cross_channel,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+cross_channel,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,retained,16
+cross_channel,43,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,gained,4
+cross_channel,43,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+cross_channel,43,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,gained,10
+cross_channel,43,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,lost,4
+cross_channel,43,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,retained,22
+cross_channel,43,fixed,0.001,historical_std_rolling_engineering,Anomaly,gained,2
+cross_channel,43,fixed,0.001,historical_std_rolling_engineering,Anomaly,retained,27
+cross_channel,43,fixed,0.001,historical_std_rolling_engineering,Rare Event,gained,24
+cross_channel,43,fixed,0.001,historical_std_rolling_engineering,Rare Event,lost,2
+cross_channel,43,fixed,0.001,historical_std_rolling_engineering,Rare Event,neither,2
+cross_channel,43,fixed,0.001,historical_std_rolling_engineering,Rare Event,retained,8
+cross_channel,43,fixed,0.001,paired_none_fixed_same_seed,Anomaly,retained,29
+cross_channel,43,fixed,0.001,paired_none_fixed_same_seed,Rare Event,gained,2
+cross_channel,43,fixed,0.001,paired_none_fixed_same_seed,Rare Event,neither,4
+cross_channel,43,fixed,0.001,paired_none_fixed_same_seed,Rare Event,retained,30
+cross_channel,43,fixed,0.005,paired_none_fixed_same_seed,Anomaly,retained,29
+cross_channel,43,fixed,0.005,paired_none_fixed_same_seed,Rare Event,lost,2
+cross_channel,43,fixed,0.005,paired_none_fixed_same_seed,Rare Event,neither,2
+cross_channel,43,fixed,0.005,paired_none_fixed_same_seed,Rare Event,retained,32
+cross_channel,43,fixed,0.01,paired_none_fixed_same_seed,Anomaly,retained,29
+cross_channel,43,fixed,0.01,paired_none_fixed_same_seed,Rare Event,lost,2
+cross_channel,43,fixed,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+cross_channel,43,fixed,0.01,paired_none_fixed_same_seed,Rare Event,retained,33
+cross_channel,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+cross_channel,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,lost,7
+cross_channel,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+cross_channel,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,retained,18
+cross_channel,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,gained,1
+cross_channel,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,lost,17
+cross_channel,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,neither,9
+cross_channel,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,retained,9
+cross_channel,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,lost,8
+cross_channel,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+cross_channel,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,retained,19
+cross_channel,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,gained,8
+cross_channel,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,lost,8
+cross_channel,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,neither,18
+cross_channel,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,retained,2
+cross_channel,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,lost,10
+cross_channel,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,retained,19
+cross_channel,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,lost,20
+cross_channel,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+cross_channel,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,retained,10
+cross_channel,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,lost,8
+cross_channel,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,retained,21
+cross_channel,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,lost,21
+cross_channel,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,neither,2
+cross_channel,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,retained,13
+cross_channel,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,lost,5
+cross_channel,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,retained,24
+cross_channel,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,lost,20
+cross_channel,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+cross_channel,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,retained,15
+cross_channel,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+cross_channel,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+cross_channel,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+cross_channel,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,gained,1
+cross_channel,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,lost,18
+cross_channel,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,neither,9
+cross_channel,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,retained,8
+cross_channel,43,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,lost,1
+cross_channel,43,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+cross_channel,43,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,retained,26
+cross_channel,43,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,gained,6
+cross_channel,43,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,lost,7
+cross_channel,43,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,neither,20
+cross_channel,43,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,retained,3
+cross_channel,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,lost,3
+cross_channel,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,retained,26
+cross_channel,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,lost,21
+cross_channel,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+cross_channel,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,retained,9
+cross_channel,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,lost,3
+cross_channel,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,retained,26
+cross_channel,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,lost,23
+cross_channel,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,neither,2
+cross_channel,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,retained,11
+cross_channel,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,lost,3
+cross_channel,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,retained,26
+cross_channel,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,lost,19
+cross_channel,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+cross_channel,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,retained,16
+cross_channel,44,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,gained,4
+cross_channel,44,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+cross_channel,44,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,gained,10
+cross_channel,44,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,lost,7
+cross_channel,44,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,retained,19
+cross_channel,44,fixed,0.001,historical_std_rolling_engineering,Anomaly,gained,2
+cross_channel,44,fixed,0.001,historical_std_rolling_engineering,Anomaly,retained,27
+cross_channel,44,fixed,0.001,historical_std_rolling_engineering,Rare Event,gained,24
+cross_channel,44,fixed,0.001,historical_std_rolling_engineering,Rare Event,lost,5
+cross_channel,44,fixed,0.001,historical_std_rolling_engineering,Rare Event,neither,2
+cross_channel,44,fixed,0.001,historical_std_rolling_engineering,Rare Event,retained,5
+cross_channel,44,fixed,0.001,paired_none_fixed_same_seed,Anomaly,gained,1
+cross_channel,44,fixed,0.001,paired_none_fixed_same_seed,Anomaly,retained,28
+cross_channel,44,fixed,0.001,paired_none_fixed_same_seed,Rare Event,gained,1
+cross_channel,44,fixed,0.001,paired_none_fixed_same_seed,Rare Event,lost,2
+cross_channel,44,fixed,0.001,paired_none_fixed_same_seed,Rare Event,neither,5
+cross_channel,44,fixed,0.001,paired_none_fixed_same_seed,Rare Event,retained,28
+cross_channel,44,fixed,0.005,paired_none_fixed_same_seed,Anomaly,retained,29
+cross_channel,44,fixed,0.005,paired_none_fixed_same_seed,Rare Event,neither,4
+cross_channel,44,fixed,0.005,paired_none_fixed_same_seed,Rare Event,retained,32
+cross_channel,44,fixed,0.01,paired_none_fixed_same_seed,Anomaly,retained,29
+cross_channel,44,fixed,0.01,paired_none_fixed_same_seed,Rare Event,lost,1
+cross_channel,44,fixed,0.01,paired_none_fixed_same_seed,Rare Event,neither,2
+cross_channel,44,fixed,0.01,paired_none_fixed_same_seed,Rare Event,retained,33
+cross_channel,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+cross_channel,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,lost,8
+cross_channel,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+cross_channel,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,retained,17
+cross_channel,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,gained,1
+cross_channel,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,lost,16
+cross_channel,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,neither,9
+cross_channel,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,retained,10
+cross_channel,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,lost,9
+cross_channel,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+cross_channel,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,retained,18
+cross_channel,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,gained,9
+cross_channel,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,lost,8
+cross_channel,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,neither,17
+cross_channel,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,retained,2
+cross_channel,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,lost,10
+cross_channel,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,neither,1
+cross_channel,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,retained,18
+cross_channel,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,lost,19
+cross_channel,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+cross_channel,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,retained,11
+cross_channel,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,lost,8
+cross_channel,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,retained,21
+cross_channel,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,lost,18
+cross_channel,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,neither,4
+cross_channel,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,retained,14
+cross_channel,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,lost,5
+cross_channel,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,retained,24
+cross_channel,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,lost,19
+cross_channel,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,neither,2
+cross_channel,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,retained,15
+cross_channel,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+cross_channel,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+cross_channel,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+cross_channel,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,gained,1
+cross_channel,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,lost,17
+cross_channel,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,neither,9
+cross_channel,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,retained,9
+cross_channel,44,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,lost,1
+cross_channel,44,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+cross_channel,44,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,retained,26
+cross_channel,44,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,gained,8
+cross_channel,44,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,lost,8
+cross_channel,44,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,neither,18
+cross_channel,44,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,retained,2
+cross_channel,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,lost,2
+cross_channel,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,neither,1
+cross_channel,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,retained,26
+cross_channel,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,lost,20
+cross_channel,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+cross_channel,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,retained,10
+cross_channel,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,lost,3
+cross_channel,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,retained,26
+cross_channel,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,lost,18
+cross_channel,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,neither,4
+cross_channel,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,retained,14
+cross_channel,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,lost,3
+cross_channel,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,retained,26
+cross_channel,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,lost,18
+cross_channel,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,neither,2
+cross_channel,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,retained,16
+full,42,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,gained,4
+full,42,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+full,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,gained,10
+full,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,lost,6
+full,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,retained,20
+full,42,fixed,0.001,historical_std_rolling_engineering,Anomaly,gained,2
+full,42,fixed,0.001,historical_std_rolling_engineering,Anomaly,retained,27
+full,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,gained,24
+full,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,lost,4
+full,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,neither,2
+full,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,retained,6
+full,42,fixed,0.001,paired_none_fixed_same_seed,Anomaly,retained,29
+full,42,fixed,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+full,42,fixed,0.001,paired_none_fixed_same_seed,Rare Event,retained,30
+full,42,fixed,0.005,paired_none_fixed_same_seed,Anomaly,retained,29
+full,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,gained,1
+full,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,lost,1
+full,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,neither,3
+full,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,retained,31
+full,42,fixed,0.01,paired_none_fixed_same_seed,Anomaly,retained,29
+full,42,fixed,0.01,paired_none_fixed_same_seed,Rare Event,lost,3
+full,42,fixed,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+full,42,fixed,0.01,paired_none_fixed_same_seed,Rare Event,retained,32
+full,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,gained,2
+full,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,lost,8
+full,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,neither,2
+full,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,retained,17
+full,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,gained,1
+full,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,lost,18
+full,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,neither,9
+full,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,retained,8
+full,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,lost,8
+full,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+full,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,retained,19
+full,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,gained,7
+full,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,lost,8
+full,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,neither,19
+full,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,retained,2
+full,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,lost,10
+full,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,retained,19
+full,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,lost,21
+full,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+full,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,retained,9
+full,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,lost,9
+full,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,retained,20
+full,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,gained,1
+full,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,lost,18
+full,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,neither,3
+full,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,retained,14
+full,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,lost,9
+full,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,retained,20
+full,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,lost,20
+full,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+full,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,retained,15
+full,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+full,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,lost,1
+full,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+full,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,retained,24
+full,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,gained,1
+full,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,lost,17
+full,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,neither,9
+full,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,retained,9
+full,42,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,lost,2
+full,42,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+full,42,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,retained,25
+full,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,gained,6
+full,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,lost,6
+full,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,neither,20
+full,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,retained,4
+full,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,lost,4
+full,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,retained,25
+full,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,gained,1
+full,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,lost,21
+full,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,neither,5
+full,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,retained,9
+full,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,lost,4
+full,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,retained,25
+full,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,gained,1
+full,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,lost,20
+full,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,neither,3
+full,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,retained,12
+full,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,lost,3
+full,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,retained,26
+full,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,lost,20
+full,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+full,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,retained,15
+full,43,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,gained,4
+full,43,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+full,43,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,gained,10
+full,43,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,lost,6
+full,43,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,retained,20
+full,43,fixed,0.001,historical_std_rolling_engineering,Anomaly,gained,2
+full,43,fixed,0.001,historical_std_rolling_engineering,Anomaly,retained,27
+full,43,fixed,0.001,historical_std_rolling_engineering,Rare Event,gained,24
+full,43,fixed,0.001,historical_std_rolling_engineering,Rare Event,lost,4
+full,43,fixed,0.001,historical_std_rolling_engineering,Rare Event,neither,2
+full,43,fixed,0.001,historical_std_rolling_engineering,Rare Event,retained,6
+full,43,fixed,0.001,paired_none_fixed_same_seed,Anomaly,retained,29
+full,43,fixed,0.001,paired_none_fixed_same_seed,Rare Event,gained,2
+full,43,fixed,0.001,paired_none_fixed_same_seed,Rare Event,lost,2
+full,43,fixed,0.001,paired_none_fixed_same_seed,Rare Event,neither,4
+full,43,fixed,0.001,paired_none_fixed_same_seed,Rare Event,retained,28
+full,43,fixed,0.005,paired_none_fixed_same_seed,Anomaly,retained,29
+full,43,fixed,0.005,paired_none_fixed_same_seed,Rare Event,lost,1
+full,43,fixed,0.005,paired_none_fixed_same_seed,Rare Event,neither,2
+full,43,fixed,0.005,paired_none_fixed_same_seed,Rare Event,retained,33
+full,43,fixed,0.01,paired_none_fixed_same_seed,Anomaly,retained,29
+full,43,fixed,0.01,paired_none_fixed_same_seed,Rare Event,lost,1
+full,43,fixed,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+full,43,fixed,0.01,paired_none_fixed_same_seed,Rare Event,retained,34
+full,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,lost,7
+full,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,neither,4
+full,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,retained,18
+full,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,gained,1
+full,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,lost,18
+full,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,neither,9
+full,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,retained,8
+full,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,lost,9
+full,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+full,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,retained,18
+full,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,gained,7
+full,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,lost,8
+full,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,neither,19
+full,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,retained,2
+full,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,lost,11
+full,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,retained,18
+full,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,lost,21
+full,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+full,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,retained,9
+full,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,lost,8
+full,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,retained,21
+full,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,lost,22
+full,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,neither,2
+full,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,retained,12
+full,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,lost,6
+full,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,retained,23
+full,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,lost,20
+full,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+full,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,retained,15
+full,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+full,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+full,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+full,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,gained,1
+full,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,lost,19
+full,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,neither,9
+full,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,retained,7
+full,43,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,lost,1
+full,43,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+full,43,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,retained,26
+full,43,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,gained,5
+full,43,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,lost,7
+full,43,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,neither,21
+full,43,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,retained,3
+full,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,lost,3
+full,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,retained,26
+full,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,lost,22
+full,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+full,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,retained,8
+full,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,lost,3
+full,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,retained,26
+full,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,lost,23
+full,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,neither,2
+full,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,retained,11
+full,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,lost,2
+full,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,retained,27
+full,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,lost,20
+full,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+full,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,retained,15
+full,44,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,gained,4
+full,44,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+full,44,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,gained,10
+full,44,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,lost,7
+full,44,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,retained,19
+full,44,fixed,0.001,historical_std_rolling_engineering,Anomaly,gained,2
+full,44,fixed,0.001,historical_std_rolling_engineering,Anomaly,retained,27
+full,44,fixed,0.001,historical_std_rolling_engineering,Rare Event,gained,24
+full,44,fixed,0.001,historical_std_rolling_engineering,Rare Event,lost,5
+full,44,fixed,0.001,historical_std_rolling_engineering,Rare Event,neither,2
+full,44,fixed,0.001,historical_std_rolling_engineering,Rare Event,retained,5
+full,44,fixed,0.001,paired_none_fixed_same_seed,Anomaly,gained,1
+full,44,fixed,0.001,paired_none_fixed_same_seed,Anomaly,retained,28
+full,44,fixed,0.001,paired_none_fixed_same_seed,Rare Event,gained,1
+full,44,fixed,0.001,paired_none_fixed_same_seed,Rare Event,lost,2
+full,44,fixed,0.001,paired_none_fixed_same_seed,Rare Event,neither,5
+full,44,fixed,0.001,paired_none_fixed_same_seed,Rare Event,retained,28
+full,44,fixed,0.005,paired_none_fixed_same_seed,Anomaly,retained,29
+full,44,fixed,0.005,paired_none_fixed_same_seed,Rare Event,gained,1
+full,44,fixed,0.005,paired_none_fixed_same_seed,Rare Event,lost,1
+full,44,fixed,0.005,paired_none_fixed_same_seed,Rare Event,neither,3
+full,44,fixed,0.005,paired_none_fixed_same_seed,Rare Event,retained,31
+full,44,fixed,0.01,paired_none_fixed_same_seed,Anomaly,retained,29
+full,44,fixed,0.01,paired_none_fixed_same_seed,Rare Event,gained,1
+full,44,fixed,0.01,paired_none_fixed_same_seed,Rare Event,lost,1
+full,44,fixed,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+full,44,fixed,0.01,paired_none_fixed_same_seed,Rare Event,retained,33
+full,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,lost,8
+full,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,neither,4
+full,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,retained,17
+full,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,lost,18
+full,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,neither,10
+full,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,retained,8
+full,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,lost,10
+full,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+full,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,retained,17
+full,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,gained,6
+full,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,lost,8
+full,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,neither,20
+full,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,retained,2
+full,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,lost,11
+full,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,neither,1
+full,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,retained,17
+full,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,lost,22
+full,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+full,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,retained,8
+full,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,lost,8
+full,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,retained,21
+full,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,lost,19
+full,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,neither,4
+full,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,retained,13
+full,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,lost,6
+full,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,retained,23
+full,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,lost,20
+full,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,neither,2
+full,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,retained,14
+full,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+full,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,lost,1
+full,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+full,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,retained,24
+full,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,gained,1
+full,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,lost,17
+full,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,neither,9
+full,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,retained,9
+full,44,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,lost,2
+full,44,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+full,44,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,retained,25
+full,44,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,gained,7
+full,44,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,lost,7
+full,44,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,neither,19
+full,44,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,retained,3
+full,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,lost,3
+full,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,neither,1
+full,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,retained,25
+full,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,lost,20
+full,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+full,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,retained,10
+full,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,lost,3
+full,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,retained,26
+full,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,lost,18
+full,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,neither,4
+full,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,retained,14
+full,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,lost,3
+full,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,retained,26
+full,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,lost,19
+full,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,neither,2
+full,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,retained,15
+linear_full,42,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+linear_full,42,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,lost,9
+linear_full,42,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+linear_full,42,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,retained,16
+linear_full,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,gained,1
+linear_full,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,lost,22
+linear_full,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,neither,9
+linear_full,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,retained,4
+linear_full,42,fixed,0.001,historical_std_rolling_engineering,Anomaly,lost,10
+linear_full,42,fixed,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+linear_full,42,fixed,0.001,historical_std_rolling_engineering,Anomaly,retained,17
+linear_full,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,gained,3
+linear_full,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,lost,8
+linear_full,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,neither,23
+linear_full,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,retained,2
+linear_full,42,fixed,0.001,paired_none_fixed_same_seed,Anomaly,lost,12
+linear_full,42,fixed,0.001,paired_none_fixed_same_seed,Anomaly,retained,17
+linear_full,42,fixed,0.001,paired_none_fixed_same_seed,Rare Event,lost,25
+linear_full,42,fixed,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+linear_full,42,fixed,0.001,paired_none_fixed_same_seed,Rare Event,retained,5
+linear_full,42,fixed,0.005,paired_none_fixed_same_seed,Anomaly,lost,9
+linear_full,42,fixed,0.005,paired_none_fixed_same_seed,Anomaly,retained,20
+linear_full,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,lost,21
+linear_full,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,neither,4
+linear_full,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,retained,11
+linear_full,42,fixed,0.01,paired_none_fixed_same_seed,Anomaly,lost,9
+linear_full,42,fixed,0.01,paired_none_fixed_same_seed,Anomaly,retained,20
+linear_full,42,fixed,0.01,paired_none_fixed_same_seed,Rare Event,lost,21
+linear_full,42,fixed,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+linear_full,42,fixed,0.01,paired_none_fixed_same_seed,Rare Event,retained,14
+linear_full,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+linear_full,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,lost,11
+linear_full,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+linear_full,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,retained,14
+linear_full,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,lost,23
+linear_full,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,neither,10
+linear_full,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,retained,3
+linear_full,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,lost,12
+linear_full,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+linear_full,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,retained,15
+linear_full,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,gained,1
+linear_full,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,lost,8
+linear_full,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,neither,25
+linear_full,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,retained,2
+linear_full,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,lost,14
+linear_full,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,retained,15
+linear_full,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,lost,27
+linear_full,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+linear_full,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,retained,3
+linear_full,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,lost,10
+linear_full,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,retained,19
+linear_full,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,lost,22
+linear_full,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,neither,4
+linear_full,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,retained,10
+linear_full,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,lost,8
+linear_full,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,retained,21
+linear_full,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,gained,1
+linear_full,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,lost,24
+linear_full,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,retained,11
+linear_full,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+linear_full,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,lost,6
+linear_full,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+linear_full,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,retained,19
+linear_full,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,gained,1
+linear_full,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,lost,19
+linear_full,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,neither,9
+linear_full,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,retained,7
+linear_full,42,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,lost,7
+linear_full,42,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+linear_full,42,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,retained,20
+linear_full,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,gained,5
+linear_full,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,lost,7
+linear_full,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,neither,21
+linear_full,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,retained,3
+linear_full,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,lost,9
+linear_full,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,retained,20
+linear_full,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,lost,22
+linear_full,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+linear_full,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,retained,8
+linear_full,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,lost,6
+linear_full,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,retained,23
+linear_full,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,lost,21
+linear_full,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,neither,4
+linear_full,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,retained,11
+linear_full,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,lost,5
+linear_full,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,retained,24
+linear_full,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,lost,22
+linear_full,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+linear_full,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,retained,13
+linear_none,42,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,gained,2
+linear_none,42,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,lost,14
+linear_none,42,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,neither,2
+linear_none,42,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,retained,11
+linear_none,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,gained,4
+linear_none,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,lost,3
+linear_none,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,neither,6
+linear_none,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,retained,23
+linear_none,42,fixed,0.001,historical_std_rolling_engineering,Anomaly,lost,14
+linear_none,42,fixed,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+linear_none,42,fixed,0.001,historical_std_rolling_engineering,Anomaly,retained,13
+linear_none,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,gained,19
+linear_none,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,lost,2
+linear_none,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,neither,7
+linear_none,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,retained,8
+linear_none,42,fixed,0.001,paired_none_fixed_same_seed,Anomaly,lost,16
+linear_none,42,fixed,0.001,paired_none_fixed_same_seed,Anomaly,retained,13
+linear_none,42,fixed,0.001,paired_none_fixed_same_seed,Rare Event,gained,4
+linear_none,42,fixed,0.001,paired_none_fixed_same_seed,Rare Event,lost,7
+linear_none,42,fixed,0.001,paired_none_fixed_same_seed,Rare Event,neither,2
+linear_none,42,fixed,0.001,paired_none_fixed_same_seed,Rare Event,retained,23
+linear_none,42,fixed,0.005,paired_none_fixed_same_seed,Anomaly,lost,15
+linear_none,42,fixed,0.005,paired_none_fixed_same_seed,Anomaly,retained,14
+linear_none,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,gained,4
+linear_none,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,lost,7
+linear_none,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,retained,25
+linear_none,42,fixed,0.01,paired_none_fixed_same_seed,Anomaly,lost,13
+linear_none,42,fixed,0.01,paired_none_fixed_same_seed,Anomaly,retained,16
+linear_none,42,fixed,0.01,paired_none_fixed_same_seed,Rare Event,gained,1
+linear_none,42,fixed,0.01,paired_none_fixed_same_seed,Rare Event,lost,6
+linear_none,42,fixed,0.01,paired_none_fixed_same_seed,Rare Event,retained,29
+linear_none,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,gained,2
+linear_none,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,lost,14
+linear_none,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,neither,2
+linear_none,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,retained,11
+linear_none,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,gained,5
+linear_none,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,lost,3
+linear_none,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,neither,5
+linear_none,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,retained,23
+linear_none,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,lost,14
+linear_none,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+linear_none,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,retained,13
+linear_none,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,gained,20
+linear_none,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,lost,2
+linear_none,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,neither,6
+linear_none,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,retained,8
+linear_none,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,lost,16
+linear_none,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,retained,13
+linear_none,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,gained,4
+linear_none,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,lost,6
+linear_none,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,neither,2
+linear_none,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,retained,24
+linear_none,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,lost,16
+linear_none,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,retained,13
+linear_none,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,gained,4
+linear_none,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,lost,6
+linear_none,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,retained,26
+linear_none,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,lost,14
+linear_none,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,retained,15
+linear_none,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,gained,1
+linear_none,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,lost,5
+linear_none,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,retained,30
+linear_none,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,gained,2
+linear_none,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,lost,14
+linear_none,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,neither,2
+linear_none,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,retained,11
+linear_none,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,gained,4
+linear_none,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,lost,7
+linear_none,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,neither,6
+linear_none,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,retained,19
+linear_none,42,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,lost,14
+linear_none,42,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+linear_none,42,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,retained,13
+linear_none,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,gained,15
+linear_none,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,lost,2
+linear_none,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,neither,11
+linear_none,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,retained,8
+linear_none,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,lost,16
+linear_none,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,retained,13
+linear_none,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,gained,3
+linear_none,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,lost,10
+linear_none,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,neither,3
+linear_none,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,retained,20
+linear_none,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,lost,15
+linear_none,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,retained,14
+linear_none,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,gained,4
+linear_none,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,lost,10
+linear_none,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,retained,22
+linear_none,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,lost,13
+linear_none,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,retained,16
+linear_none,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,gained,1
+linear_none,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,lost,8
+linear_none,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,retained,27
+long_history,42,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,gained,4
+long_history,42,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+long_history,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,gained,10
+long_history,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,lost,4
+long_history,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,retained,22
+long_history,42,fixed,0.001,historical_std_rolling_engineering,Anomaly,gained,2
+long_history,42,fixed,0.001,historical_std_rolling_engineering,Anomaly,retained,27
+long_history,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,gained,24
+long_history,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,lost,2
+long_history,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,neither,2
+long_history,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,retained,8
+long_history,42,fixed,0.001,paired_none_fixed_same_seed,Anomaly,retained,29
+long_history,42,fixed,0.001,paired_none_fixed_same_seed,Rare Event,gained,2
+long_history,42,fixed,0.001,paired_none_fixed_same_seed,Rare Event,neither,4
+long_history,42,fixed,0.001,paired_none_fixed_same_seed,Rare Event,retained,30
+long_history,42,fixed,0.005,paired_none_fixed_same_seed,Anomaly,retained,29
+long_history,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,gained,2
+long_history,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,lost,1
+long_history,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,neither,2
+long_history,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,retained,31
+long_history,42,fixed,0.01,paired_none_fixed_same_seed,Anomaly,retained,29
+long_history,42,fixed,0.01,paired_none_fixed_same_seed,Rare Event,lost,2
+long_history,42,fixed,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+long_history,42,fixed,0.01,paired_none_fixed_same_seed,Rare Event,retained,33
+long_history,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+long_history,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,lost,8
+long_history,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+long_history,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,retained,17
+long_history,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,gained,2
+long_history,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,lost,14
+long_history,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,neither,8
+long_history,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,retained,12
+long_history,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,lost,9
+long_history,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+long_history,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,retained,18
+long_history,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,gained,9
+long_history,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,lost,5
+long_history,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,neither,17
+long_history,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,retained,5
+long_history,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,lost,11
+long_history,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,retained,18
+long_history,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,gained,1
+long_history,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,lost,17
+long_history,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,neither,5
+long_history,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,retained,13
+long_history,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,lost,9
+long_history,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,retained,20
+long_history,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,gained,1
+long_history,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,lost,18
+long_history,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,neither,3
+long_history,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,retained,14
+long_history,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,lost,9
+long_history,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,retained,20
+long_history,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,lost,20
+long_history,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+long_history,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,retained,15
+long_history,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+long_history,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+long_history,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+long_history,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,gained,2
+long_history,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,lost,15
+long_history,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,neither,8
+long_history,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,retained,11
+long_history,42,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,lost,1
+long_history,42,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+long_history,42,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,retained,26
+long_history,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,gained,8
+long_history,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,lost,5
+long_history,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,neither,18
+long_history,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,retained,5
+long_history,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,lost,3
+long_history,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,retained,26
+long_history,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,gained,1
+long_history,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,lost,18
+long_history,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,neither,5
+long_history,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,retained,12
+long_history,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,lost,3
+long_history,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,retained,26
+long_history,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,gained,1
+long_history,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,lost,17
+long_history,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,neither,3
+long_history,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,retained,15
+long_history,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,lost,3
+long_history,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,retained,26
+long_history,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,lost,18
+long_history,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+long_history,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,retained,17
+long_history,43,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,gained,4
+long_history,43,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+long_history,43,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,gained,10
+long_history,43,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,lost,4
+long_history,43,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,retained,22
+long_history,43,fixed,0.001,historical_std_rolling_engineering,Anomaly,gained,2
+long_history,43,fixed,0.001,historical_std_rolling_engineering,Anomaly,retained,27
+long_history,43,fixed,0.001,historical_std_rolling_engineering,Rare Event,gained,24
+long_history,43,fixed,0.001,historical_std_rolling_engineering,Rare Event,lost,2
+long_history,43,fixed,0.001,historical_std_rolling_engineering,Rare Event,neither,2
+long_history,43,fixed,0.001,historical_std_rolling_engineering,Rare Event,retained,8
+long_history,43,fixed,0.001,paired_none_fixed_same_seed,Anomaly,retained,29
+long_history,43,fixed,0.001,paired_none_fixed_same_seed,Rare Event,gained,2
+long_history,43,fixed,0.001,paired_none_fixed_same_seed,Rare Event,neither,4
+long_history,43,fixed,0.001,paired_none_fixed_same_seed,Rare Event,retained,30
+long_history,43,fixed,0.005,paired_none_fixed_same_seed,Anomaly,retained,29
+long_history,43,fixed,0.005,paired_none_fixed_same_seed,Rare Event,gained,1
+long_history,43,fixed,0.005,paired_none_fixed_same_seed,Rare Event,lost,1
+long_history,43,fixed,0.005,paired_none_fixed_same_seed,Rare Event,neither,1
+long_history,43,fixed,0.005,paired_none_fixed_same_seed,Rare Event,retained,33
+long_history,43,fixed,0.01,paired_none_fixed_same_seed,Anomaly,retained,29
+long_history,43,fixed,0.01,paired_none_fixed_same_seed,Rare Event,lost,1
+long_history,43,fixed,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+long_history,43,fixed,0.01,paired_none_fixed_same_seed,Rare Event,retained,34
+long_history,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+long_history,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,lost,7
+long_history,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+long_history,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,retained,18
+long_history,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,gained,2
+long_history,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,lost,14
+long_history,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,neither,8
+long_history,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,retained,12
+long_history,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,lost,8
+long_history,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+long_history,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,retained,19
+long_history,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,gained,10
+long_history,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,lost,6
+long_history,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,neither,16
+long_history,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,retained,4
+long_history,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,lost,10
+long_history,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,retained,19
+long_history,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,lost,16
+long_history,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+long_history,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,retained,14
+long_history,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,lost,9
+long_history,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,retained,20
+long_history,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,lost,19
+long_history,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,neither,2
+long_history,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,retained,15
+long_history,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,lost,2
+long_history,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,retained,27
+long_history,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,lost,19
+long_history,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+long_history,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,retained,16
+long_history,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+long_history,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+long_history,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+long_history,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,gained,1
+long_history,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,lost,15
+long_history,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,neither,9
+long_history,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,retained,11
+long_history,43,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,lost,1
+long_history,43,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+long_history,43,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,retained,26
+long_history,43,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,gained,7
+long_history,43,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,lost,5
+long_history,43,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,neither,19
+long_history,43,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,retained,5
+long_history,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,lost,3
+long_history,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,retained,26
+long_history,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,lost,18
+long_history,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+long_history,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,retained,12
+long_history,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,lost,3
+long_history,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,retained,26
+long_history,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,lost,18
+long_history,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,neither,2
+long_history,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,retained,16
+long_history,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,lost,3
+long_history,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,retained,26
+long_history,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,lost,17
+long_history,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+long_history,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,retained,18
+long_history,44,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,gained,4
+long_history,44,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+long_history,44,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,gained,10
+long_history,44,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,lost,5
+long_history,44,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,retained,21
+long_history,44,fixed,0.001,historical_std_rolling_engineering,Anomaly,gained,2
+long_history,44,fixed,0.001,historical_std_rolling_engineering,Anomaly,retained,27
+long_history,44,fixed,0.001,historical_std_rolling_engineering,Rare Event,gained,24
+long_history,44,fixed,0.001,historical_std_rolling_engineering,Rare Event,lost,3
+long_history,44,fixed,0.001,historical_std_rolling_engineering,Rare Event,neither,2
+long_history,44,fixed,0.001,historical_std_rolling_engineering,Rare Event,retained,7
+long_history,44,fixed,0.001,paired_none_fixed_same_seed,Anomaly,gained,1
+long_history,44,fixed,0.001,paired_none_fixed_same_seed,Anomaly,retained,28
+long_history,44,fixed,0.001,paired_none_fixed_same_seed,Rare Event,gained,1
+long_history,44,fixed,0.001,paired_none_fixed_same_seed,Rare Event,neither,5
+long_history,44,fixed,0.001,paired_none_fixed_same_seed,Rare Event,retained,30
+long_history,44,fixed,0.005,paired_none_fixed_same_seed,Anomaly,retained,29
+long_history,44,fixed,0.005,paired_none_fixed_same_seed,Rare Event,neither,4
+long_history,44,fixed,0.005,paired_none_fixed_same_seed,Rare Event,retained,32
+long_history,44,fixed,0.01,paired_none_fixed_same_seed,Anomaly,retained,29
+long_history,44,fixed,0.01,paired_none_fixed_same_seed,Rare Event,neither,2
+long_history,44,fixed,0.01,paired_none_fixed_same_seed,Rare Event,retained,34
+long_history,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,gained,2
+long_history,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,lost,8
+long_history,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,neither,2
+long_history,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,retained,17
+long_history,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,gained,1
+long_history,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,lost,15
+long_history,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,neither,9
+long_history,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,retained,11
+long_history,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,lost,8
+long_history,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+long_history,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,retained,19
+long_history,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,gained,8
+long_history,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,lost,6
+long_history,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,neither,18
+long_history,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,retained,4
+long_history,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,gained,1
+long_history,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,lost,10
+long_history,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,retained,18
+long_history,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,lost,18
+long_history,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+long_history,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,retained,12
+long_history,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,lost,9
+long_history,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,retained,20
+long_history,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,lost,17
+long_history,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,neither,4
+long_history,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,retained,15
+long_history,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,lost,8
+long_history,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,retained,21
+long_history,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,lost,17
+long_history,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,neither,2
+long_history,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,retained,17
+long_history,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+long_history,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+long_history,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+long_history,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,gained,2
+long_history,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,lost,14
+long_history,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,neither,8
+long_history,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,retained,12
+long_history,44,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,lost,1
+long_history,44,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+long_history,44,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,retained,26
+long_history,44,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,gained,9
+long_history,44,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,lost,5
+long_history,44,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,neither,17
+long_history,44,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,retained,5
+long_history,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,lost,2
+long_history,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,neither,1
+long_history,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,retained,26
+long_history,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,lost,16
+long_history,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+long_history,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,retained,14
+long_history,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,lost,3
+long_history,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,retained,26
+long_history,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,lost,13
+long_history,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,neither,4
+long_history,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,retained,19
+long_history,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,lost,3
+long_history,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,retained,26
+long_history,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,lost,13
+long_history,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,neither,2
+long_history,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,retained,21
+none,42,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,gained,4
+none,42,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+none,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,gained,10
+none,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,lost,6
+none,42,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,retained,20
+none,42,fixed,0.001,historical_std_rolling_engineering,Anomaly,gained,2
+none,42,fixed,0.001,historical_std_rolling_engineering,Anomaly,retained,27
+none,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,gained,24
+none,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,lost,4
+none,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,neither,2
+none,42,fixed,0.001,historical_std_rolling_engineering,Rare Event,retained,6
+none,42,fixed,0.001,paired_none_fixed_same_seed,Anomaly,retained,29
+none,42,fixed,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+none,42,fixed,0.001,paired_none_fixed_same_seed,Rare Event,retained,30
+none,42,fixed,0.005,paired_none_fixed_same_seed,Anomaly,retained,29
+none,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,neither,4
+none,42,fixed,0.005,paired_none_fixed_same_seed,Rare Event,retained,32
+none,42,fixed,0.01,paired_none_fixed_same_seed,Anomaly,retained,29
+none,42,fixed,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+none,42,fixed,0.01,paired_none_fixed_same_seed,Rare Event,retained,35
+none,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+none,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,lost,11
+none,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+none,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,retained,14
+none,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,lost,14
+none,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,neither,10
+none,42,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,retained,12
+none,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,lost,12
+none,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+none,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,retained,15
+none,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,gained,8
+none,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,lost,6
+none,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,neither,18
+none,42,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,retained,4
+none,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,lost,14
+none,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,retained,15
+none,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,lost,18
+none,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+none,42,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,retained,12
+none,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,lost,11
+none,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,retained,18
+none,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,lost,17
+none,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,neither,4
+none,42,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,retained,15
+none,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,lost,8
+none,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,retained,21
+none,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,lost,18
+none,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+none,42,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,retained,17
+none,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,gained,2
+none,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,lost,10
+none,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,neither,2
+none,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,retained,15
+none,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,gained,1
+none,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,lost,16
+none,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,neither,9
+none,42,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,retained,10
+none,42,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,lost,10
+none,42,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+none,42,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,retained,17
+none,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,gained,7
+none,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,lost,6
+none,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,neither,19
+none,42,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,retained,4
+none,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,lost,12
+none,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,retained,17
+none,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,lost,19
+none,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+none,42,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,retained,11
+none,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,lost,9
+none,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,retained,20
+none,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,gained,1
+none,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,lost,18
+none,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,neither,3
+none,42,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,retained,14
+none,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,lost,9
+none,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,retained,20
+none,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,lost,20
+none,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+none,42,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,retained,15
+none,43,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,gained,4
+none,43,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+none,43,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,gained,10
+none,43,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,lost,6
+none,43,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,retained,20
+none,43,fixed,0.001,historical_std_rolling_engineering,Anomaly,gained,2
+none,43,fixed,0.001,historical_std_rolling_engineering,Anomaly,retained,27
+none,43,fixed,0.001,historical_std_rolling_engineering,Rare Event,gained,24
+none,43,fixed,0.001,historical_std_rolling_engineering,Rare Event,lost,4
+none,43,fixed,0.001,historical_std_rolling_engineering,Rare Event,neither,2
+none,43,fixed,0.001,historical_std_rolling_engineering,Rare Event,retained,6
+none,43,fixed,0.001,paired_none_fixed_same_seed,Anomaly,retained,29
+none,43,fixed,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+none,43,fixed,0.001,paired_none_fixed_same_seed,Rare Event,retained,30
+none,43,fixed,0.005,paired_none_fixed_same_seed,Anomaly,retained,29
+none,43,fixed,0.005,paired_none_fixed_same_seed,Rare Event,neither,2
+none,43,fixed,0.005,paired_none_fixed_same_seed,Rare Event,retained,34
+none,43,fixed,0.01,paired_none_fixed_same_seed,Anomaly,retained,29
+none,43,fixed,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+none,43,fixed,0.01,paired_none_fixed_same_seed,Rare Event,retained,35
+none,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,lost,9
+none,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,neither,4
+none,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,retained,16
+none,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,lost,15
+none,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,neither,10
+none,43,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,retained,11
+none,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,lost,11
+none,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+none,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,retained,16
+none,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,gained,7
+none,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,lost,6
+none,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,neither,19
+none,43,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,retained,4
+none,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,lost,13
+none,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,retained,16
+none,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,lost,19
+none,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+none,43,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,retained,11
+none,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,lost,12
+none,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,retained,17
+none,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,lost,18
+none,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,neither,2
+none,43,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,retained,16
+none,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,lost,8
+none,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,retained,21
+none,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,lost,18
+none,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+none,43,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,retained,17
+none,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+none,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+none,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+none,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,gained,1
+none,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,lost,16
+none,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,neither,9
+none,43,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,retained,10
+none,43,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,lost,1
+none,43,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+none,43,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,retained,26
+none,43,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,gained,7
+none,43,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,lost,6
+none,43,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,neither,19
+none,43,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,retained,4
+none,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,lost,3
+none,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,retained,26
+none,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,lost,19
+none,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+none,43,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,retained,11
+none,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,lost,3
+none,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,retained,26
+none,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,lost,19
+none,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,neither,2
+none,43,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,retained,15
+none,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,lost,3
+none,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,retained,26
+none,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,lost,20
+none,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,neither,1
+none,43,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,retained,15
+none,44,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,gained,3
+none,44,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,neither,1
+none,44,fixed,0.001,historical_logistic_fixed_engineering,Anomaly,retained,25
+none,44,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,gained,10
+none,44,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,lost,6
+none,44,fixed,0.001,historical_logistic_fixed_engineering,Rare Event,retained,20
+none,44,fixed,0.001,historical_std_rolling_engineering,Anomaly,gained,2
+none,44,fixed,0.001,historical_std_rolling_engineering,Anomaly,lost,1
+none,44,fixed,0.001,historical_std_rolling_engineering,Anomaly,retained,26
+none,44,fixed,0.001,historical_std_rolling_engineering,Rare Event,gained,24
+none,44,fixed,0.001,historical_std_rolling_engineering,Rare Event,lost,4
+none,44,fixed,0.001,historical_std_rolling_engineering,Rare Event,neither,2
+none,44,fixed,0.001,historical_std_rolling_engineering,Rare Event,retained,6
+none,44,fixed,0.001,paired_none_fixed_same_seed,Anomaly,neither,1
+none,44,fixed,0.001,paired_none_fixed_same_seed,Anomaly,retained,28
+none,44,fixed,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+none,44,fixed,0.001,paired_none_fixed_same_seed,Rare Event,retained,30
+none,44,fixed,0.005,paired_none_fixed_same_seed,Anomaly,retained,29
+none,44,fixed,0.005,paired_none_fixed_same_seed,Rare Event,neither,4
+none,44,fixed,0.005,paired_none_fixed_same_seed,Rare Event,retained,32
+none,44,fixed,0.01,paired_none_fixed_same_seed,Anomaly,retained,29
+none,44,fixed,0.01,paired_none_fixed_same_seed,Rare Event,neither,2
+none,44,fixed,0.01,paired_none_fixed_same_seed,Rare Event,retained,34
+none,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,lost,10
+none,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,neither,4
+none,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Anomaly,retained,15
+none,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,lost,14
+none,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,neither,10
+none,44,rolling_median_shift,0.001,historical_logistic_fixed_engineering,Rare Event,retained,12
+none,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,lost,12
+none,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+none,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Anomaly,retained,15
+none,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,gained,8
+none,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,lost,6
+none,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,neither,18
+none,44,rolling_median_shift,0.001,historical_std_rolling_engineering,Rare Event,retained,4
+none,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,lost,13
+none,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,neither,1
+none,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Anomaly,retained,15
+none,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,lost,18
+none,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,neither,6
+none,44,rolling_median_shift,0.001,paired_none_fixed_same_seed,Rare Event,retained,12
+none,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,lost,11
+none,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Anomaly,retained,18
+none,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,lost,18
+none,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,neither,4
+none,44,rolling_median_shift,0.005,paired_none_fixed_same_seed,Rare Event,retained,14
+none,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,lost,8
+none,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Anomaly,retained,21
+none,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,lost,16
+none,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,neither,2
+none,44,rolling_median_shift,0.01,paired_none_fixed_same_seed,Rare Event,retained,18
+none,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,gained,1
+none,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,lost,4
+none,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,neither,3
+none,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Anomaly,retained,21
+none,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,gained,1
+none,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,lost,14
+none,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,neither,9
+none,44,rolling_quantile,0.001,historical_logistic_fixed_engineering,Rare Event,retained,12
+none,44,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,lost,5
+none,44,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,neither,2
+none,44,rolling_quantile,0.001,historical_std_rolling_engineering,Anomaly,retained,22
+none,44,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,gained,7
+none,44,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,lost,4
+none,44,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,neither,19
+none,44,rolling_quantile,0.001,historical_std_rolling_engineering,Rare Event,retained,6
+none,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,lost,6
+none,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,neither,1
+none,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Anomaly,retained,22
+none,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,gained,1
+none,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,lost,18
+none,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,neither,5
+none,44,rolling_quantile,0.001,paired_none_fixed_same_seed,Rare Event,retained,12
+none,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,lost,5
+none,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Anomaly,retained,24
+none,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,lost,19
+none,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,neither,4
+none,44,rolling_quantile,0.005,paired_none_fixed_same_seed,Rare Event,retained,13
+none,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,lost,5
+none,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Anomaly,retained,24
+none,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,lost,18
+none,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,neither,2
+none,44,rolling_quantile,0.01,paired_none_fixed_same_seed,Rare Event,retained,16

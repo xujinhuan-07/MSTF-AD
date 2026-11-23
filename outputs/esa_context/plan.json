@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "modes": {
+    "none": [],
+    "long_history": [
+      "long_history"
+    ],
+    "cross_channel": [
+      "cross_channel"
+    ],
+    "full": [
+      "long_history",
+      "cross_channel"
+    ]
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 20,
+  "device": "cuda",
+  "tf32": false,
+  "primary": {
+    "model": "full",
+    "policy": "fixed",
+    "budget": 0.001
+  },
+  "secondary": {
+    "policies": [
+      "fixed",
+      "rolling_quantile",
+      "rolling_median_shift"
+    ],
+    "budgets": [
+      0.001,
+      0.005,
+      0.01
+    ]
+  },
+  "context": "104 columns: own past24h/7d history (14), other five channels current and past summaries (90). Target current and deviation absent.",
+  "preprocessing": "Fit-only context median and p90-p10 scale, SD fallback then1; clip[-20,20]; append missing masks. Disabled groups zero values AND masks.",
+  "sampling": "Reuse exact prior post-365d-warmup fitting examples; all modes/seeds share timestamps and labels.",
+  "architecture": "Original raw temporal/statistical MSTF evidence + context adjustment initialized to zero; raw-head auxiliary BCE .1; adjustment multiplier .5.",
+  "training": {
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "scheduler": "cosine20",
+    "gradient_clip": 5.0,
+    "positive_weight": "min(20, fitting negative/positive ratio)",
+    "checkpoint": "final epoch; no evaluation-based stopping"
+  },
+  "classical_controls": "linear_none/full: same raw-statistic/context information, LogisticRegression C=.1, max_iter1000, same positive weight, one deterministic fit seed42",
+  "evaluation": "Standard event recall unchanged. Also predeclared low-background diagnostic: preceding24h ordinary-normal>=144bins and alarm fraction<=.01.",
+  "promotion": "Primary full must lose no none-fixed event for every seed, reduce mean FPR and false episodes, not increase mean rare hits. Engineering gate additionally retains all std-rolling events and no higher alarm/rare burden.",
+  "scope": "Sequential exploratory development plus replay on previously inspected ESA Mission1, not untouched external validation. Three seeds are not independent missions.",
+  "development": {
+    "channel": 41,
+    "fit_end": "2005-01-01",
+    "calibration_end": "2005-05-01",
+    "evaluation_end": "2006-10-01"
+  },
+  "replay": {
+    "channels": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "fit_end": "2006-10-01",
+    "calibration_end": "2007-01-01"
+  },
+  "source_sha256": {
+    "esa_context_experiment.py": "c6ccdee4e74012f5ba85464217a42aaafafcfb7e40c5c39ddbc7f1957a3fcc42",
+    "esa_context_data.py": "6b09f7ec382f22e73d26dc0c0449b6a80e9077a9582e1258566115365569cf63",
+    "esa_context_model.py": "80f11e814ceaf02a1445fa1cf71bc3e11c82658a6a83e716ce4b2ba0e3a6b77c",
+    "esa_context_evaluation.py": "e4c84ad7a398798ade0f4d5561b3c00e555e6cf4556fc93f080d7aa4d0636df4",
+    "esa_experiment.py": "ef9e839d0c8e8f77fe4dd8ab48541997976959aa026f4d5e44d933efa44d6b99",
+    "esa_rolling.py": "4a7244a748afaef92d0f81fe9c9ca6bcf1e5448359a9e9f63febfccc910543bf",
+    "esa_input_adaptation.py": "31a2df7b3e5a563fe8f2f0f9d364785424b2974401b1e23bc72de0c58323b351",
+    "mstf.py": "6309074b04fee723610687b1336b53272a78290080e7592c2e81677d92603bbc"
+  },
+  "parent_manifests": {
+    "outputs\\esa_input_adaptation\\development\\channel_41": "7fdb38e948a000ce41fb870219dac2d8e55500e099372a860eef8a7d15d37580",
+    "outputs\\esa_input_adaptation\\replay\\channel_41": "aedc6abd3303ecb77cb1b534ac284162642e90bfd2accbb2afeff62df94ed963",
+    "outputs\\esa_input_adaptation\\replay\\channel_42": "0fa7d010745acd4f43111cb8151e53e38e53d643a794938ff9634f139848ae8f",
+    "outputs\\esa_input_adaptation\\replay\\channel_43": "ea059d9ace9ec76c398928ddafc5f8f5cc6bff970f20b8777bb546ce07887410",
+    "outputs\\esa_input_adaptation\\replay\\channel_44": "24df901df2bcdcf3f27869c89ab67b4916c817ebbfb09a77bd94b153f5649c56",
+    "outputs\\esa_input_adaptation\\replay\\channel_45": "096b1c9bfe3bc10cf86c69113b864cc4971a8f8cc09819316c4f9db24a601d40",
+    "outputs\\esa_input_adaptation\\replay\\channel_46": "f6b72d64a20b5ecbe12276cc8260eca9733678361ccca1fb426c274ced30580b"
+  },
+  "grid_fingerprint": "600179fa8350d01f76fe8cb42ed1b25224d0bdf949bdd87b099ca026e4d2e4ff",
+  "created_utc": "2026-11-22T07:17:58.229724+00:00"
+}

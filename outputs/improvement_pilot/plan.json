@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "fold_seed": 20261121,
+  "inner_split_seed": "900 + fold",
+  "folds": 3,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "modes": [
+    "gate",
+    "concat",
+    "residual",
+    "auxiliary",
+    "ranked"
+  ],
+  "epochs": 30,
+  "device": "cuda",
+  "scope": "OPSSAT official training only",
+  "budgets": [
+    0.01,
+    0.05
+  ],
+  "training": {
+    "length": 128,
+    "lr": 0.001,
+    "dropout": 0.2,
+    "weight_decay": 0.0001,
+    "loss": "fit-class-ratio weighted BCE",
+    "optimizer": "AdamW + cosine decay",
+    "gradient_clip": 5.0,
+    "auxiliary_loss_weight": 0.1,
+    "ranking_loss_weight": 0.1,
+    "ranking_margin": 1.0,
+    "hard_normal_top_k": 8
+  },
+  "promotion_rule": {
+    "pauc_01_gain_min": 0.005,
+    "recall_gain_min": 0.01,
+    "fpr_increase_max": 0.0025,
+    "ap_decrease_max": 0.003,
+    "pauc_fold_wins_min": 2
+  },
+  "dataset_md5": {
+    "dataset.csv": "5246fdc5e4630a4cecbf7fb6bc8b795e",
+    "segments.csv": "72f109630abb933a386106897a631188"
+  },
+  "source_sha256": {
+    "improvement_pilot.py": "11cb32846960f55baf5111ee38f8f4a144d3cbe586a8ba16ab13712d412c42cb",
+    "mstf.py": "6309074b04fee723610687b1336b53272a78290080e7592c2e81677d92603bbc",
+    "sequences.py": "2ab7666daeeadf01447c6202ba5cc2bc4316dacdbf842b4d07ee16b5b01d659d",
+    "preprocessing.py": "35431bc7418e4fec1f62f01611d1ebbf360eecd2de47be6041f25fc7648717dd",
+    "baselines.py": "9c03b5447686f6bdbbfd4c1e0ad0f19f655af9f430c768b4180c2c204f4faf55"
+  },
+  "created_utc": "2026-11-21T09:55:37.826412+00:00"
+}

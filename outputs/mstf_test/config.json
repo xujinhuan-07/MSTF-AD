@@ -1,0 +1,29 @@
+{
+  "data": "D:\\\u667a\u80fd\u7b97\u6cd5\u8bbe\u8ba1\\MSTF-AD\\data\\opssat",
+  "out": "D:\\\u667a\u80fd\u7b97\u6cd5\u8bbe\u8ba1\\MSTF-AD\\outputs\\mstf_test",
+  "split_seed": 42,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 30,
+  "length": 128,
+  "device": "cuda",
+  "variants": [
+    "statistics",
+    "temporal",
+    "concat",
+    "mstf"
+  ],
+  "official_test": true,
+  "budgets": [
+    0.01,
+    0.05,
+    0.1
+  ],
+  "n_fit": 956,
+  "n_calibration": 319,
+  "n_evaluation": 529,
+  "evaluation": "Official test"
+}

@@ -1,0 +1,1256 @@
+ID,Channel,StartTime,EndTime,Class,Subclass,Category,Dimensionality,Locality,Length,split,crosses_split
+id_1,channel_41,2004-12-02 03:07:17.646000+00:00,2004-12-08 23:35:55.146000+00:00,class_6,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_1,channel_42,2004-12-02 03:07:17.646000+00:00,2004-12-08 23:35:55.146000+00:00,class_6,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_1,channel_43,2004-12-02 03:07:17.646000+00:00,2004-12-08 23:35:55.146000+00:00,class_6,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_1,channel_44,2004-12-02 03:07:17.646000+00:00,2004-12-08 23:35:55.146000+00:00,class_6,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_1,channel_45,2004-12-02 03:07:17.646000+00:00,2004-12-08 23:35:55.146000+00:00,class_6,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_1,channel_46,2004-12-02 03:07:17.646000+00:00,2004-12-08 23:27:55.146000+00:00,class_6,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_10,channel_41,2005-03-31 08:15:25.131000+00:00,2005-04-01 04:30:07.131000+00:00,class_9,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_10,channel_42,2005-03-31 08:15:25.131000+00:00,2005-04-01 04:30:07.131000+00:00,class_9,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_10,channel_43,2005-03-31 08:15:25.131000+00:00,2005-04-01 04:30:07.131000+00:00,class_9,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_10,channel_44,2005-03-31 08:15:25.131000+00:00,2005-04-01 04:30:07.131000+00:00,class_9,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_10,channel_45,2005-03-31 08:15:25.131000+00:00,2005-04-01 04:30:07.131000+00:00,class_9,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_10,channel_46,2005-03-31 08:15:25.131000+00:00,2005-04-01 04:30:07.131000+00:00,class_9,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_12,channel_41,2003-12-30 20:31:55.191000+00:00,2003-12-30 20:31:55.191000+00:00,class_11,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_12,channel_42,2003-12-30 20:31:55.191000+00:00,2003-12-30 20:31:55.191000+00:00,class_11,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_12,channel_43,2003-12-30 20:31:55.191000+00:00,2003-12-30 20:31:55.191000+00:00,class_11,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_12,channel_44,2003-12-30 20:31:55.191000+00:00,2003-12-30 20:31:55.191000+00:00,class_11,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_12,channel_45,2003-12-30 20:31:55.191000+00:00,2003-12-30 20:31:55.191000+00:00,class_11,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_12,channel_46,2003-12-30 20:31:55.191000+00:00,2003-12-30 20:31:55.191000+00:00,class_11,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_14,channel_41,2013-06-30 19:36:39.687000+00:00,2013-07-20 16:49:09.684000+00:00,class_4,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_14,channel_42,2013-06-30 19:36:39.687000+00:00,2013-07-20 16:49:09.684000+00:00,class_4,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_14,channel_43,2013-06-30 19:36:39.687000+00:00,2013-07-20 16:49:09.684000+00:00,class_4,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_14,channel_44,2013-06-30 19:36:39.687000+00:00,2013-07-20 16:49:09.684000+00:00,class_4,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_14,channel_45,2013-06-30 19:36:39.687000+00:00,2013-07-20 16:49:09.684000+00:00,class_4,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_14,channel_46,2013-06-30 19:36:39.687000+00:00,2013-07-20 16:49:09.684000+00:00,class_4,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_41,2007-04-25 15:00:25.035000+00:00,2007-04-25 15:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_41,2007-04-25 18:00:25.035000+00:00,2007-04-25 18:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_41,2007-04-25 21:00:25.035000+00:00,2007-04-25 21:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_41,2007-04-26 00:00:25.035000+00:00,2007-04-26 00:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_42,2007-04-25 15:00:25.035000+00:00,2007-04-25 15:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_42,2007-04-25 18:00:25.035000+00:00,2007-04-25 18:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_42,2007-04-25 21:00:25.035000+00:00,2007-04-25 21:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_42,2007-04-26 00:00:25.035000+00:00,2007-04-26 00:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_43,2007-04-25 15:00:25.035000+00:00,2007-04-25 15:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_43,2007-04-25 18:00:25.035000+00:00,2007-04-25 18:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_43,2007-04-25 21:00:25.035000+00:00,2007-04-25 21:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_43,2007-04-26 00:00:25.035000+00:00,2007-04-26 00:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_44,2007-04-25 15:00:25.035000+00:00,2007-04-25 15:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_44,2007-04-25 18:00:25.035000+00:00,2007-04-25 18:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_44,2007-04-25 21:00:25.035000+00:00,2007-04-25 21:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_44,2007-04-26 00:00:25.035000+00:00,2007-04-26 00:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_45,2007-04-25 15:00:25.035000+00:00,2007-04-25 15:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_45,2007-04-25 18:00:25.035000+00:00,2007-04-25 18:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_45,2007-04-25 21:00:25.035000+00:00,2007-04-25 21:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_45,2007-04-26 00:00:25.035000+00:00,2007-04-26 00:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_46,2007-04-25 15:00:25.035000+00:00,2007-04-25 15:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_46,2007-04-25 18:00:25.035000+00:00,2007-04-25 18:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_46,2007-04-25 21:00:25.035000+00:00,2007-04-25 21:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_15,channel_46,2007-04-26 00:00:25.035000+00:00,2007-04-26 00:02:55.035000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_16,channel_41,2005-07-07 22:55:07.119000+00:00,2005-07-07 23:42:07.119000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_16,channel_42,2005-07-07 22:56:07.119000+00:00,2005-07-07 23:42:07.119000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_16,channel_43,2005-07-07 22:55:07.119000+00:00,2005-07-07 23:42:07.119000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_16,channel_44,2005-07-07 22:55:07.119000+00:00,2005-07-07 23:42:07.119000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_16,channel_45,2005-07-07 22:54:37.119000+00:00,2005-07-07 23:42:07.119000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_16,channel_46,2005-07-07 22:55:07.119000+00:00,2005-07-07 23:42:07.119000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_17,channel_41,2005-01-16 22:30:25.140000+00:00,2005-01-16 22:35:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_41,2005-01-17 03:00:25.140000+00:00,2005-01-17 03:29:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_41,2005-01-17 16:30:25.140000+00:00,2005-01-17 16:59:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_41,2005-01-18 06:00:25.140000+00:00,2005-01-18 06:29:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_41,2005-01-18 19:30:25.140000+00:00,2005-01-18 19:59:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_41,2005-01-19 04:30:25.140000+00:00,2005-01-19 04:32:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_41,2005-01-19 13:30:25.140000+00:00,2005-01-19 13:32:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_42,2005-01-16 22:30:25.140000+00:00,2005-01-16 22:35:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_42,2005-01-17 03:00:25.140000+00:00,2005-01-17 03:29:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_42,2005-01-17 16:30:25.140000+00:00,2005-01-17 16:59:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_42,2005-01-18 06:00:25.140000+00:00,2005-01-18 06:29:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_42,2005-01-18 19:30:25.140000+00:00,2005-01-18 19:59:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_42,2005-01-19 04:30:25.140000+00:00,2005-01-19 04:32:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_42,2005-01-19 12:54:25.140000+00:00,2005-01-19 12:54:25.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_42,2005-01-19 13:30:25.140000+00:00,2005-01-19 13:32:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_43,2005-01-16 22:29:55.140000+00:00,2005-01-16 22:35:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_43,2005-01-17 03:00:25.140000+00:00,2005-01-17 03:29:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_43,2005-01-17 16:30:25.140000+00:00,2005-01-17 16:59:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_43,2005-01-18 06:00:25.140000+00:00,2005-01-18 06:29:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_43,2005-01-18 19:30:25.140000+00:00,2005-01-18 19:59:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_43,2005-01-19 04:30:25.140000+00:00,2005-01-19 04:32:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_43,2005-01-19 13:30:25.140000+00:00,2005-01-19 13:32:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_44,2005-01-16 22:30:25.140000+00:00,2005-01-16 22:35:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_44,2005-01-17 03:00:25.140000+00:00,2005-01-17 03:29:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_44,2005-01-17 16:30:25.140000+00:00,2005-01-17 16:59:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_44,2005-01-18 06:00:25.140000+00:00,2005-01-18 06:29:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_44,2005-01-18 19:30:25.140000+00:00,2005-01-18 19:59:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_44,2005-01-19 04:30:25.140000+00:00,2005-01-19 04:32:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_44,2005-01-19 13:30:55.140000+00:00,2005-01-19 13:32:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_45,2005-01-16 22:30:25.140000+00:00,2005-01-16 22:35:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_45,2005-01-17 03:00:25.140000+00:00,2005-01-17 03:29:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_45,2005-01-17 16:30:25.140000+00:00,2005-01-17 16:59:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_45,2005-01-18 06:00:25.140000+00:00,2005-01-18 06:29:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_45,2005-01-18 19:30:25.140000+00:00,2005-01-18 19:59:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_45,2005-01-19 04:30:25.140000+00:00,2005-01-19 04:32:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_45,2005-01-19 13:30:25.140000+00:00,2005-01-19 13:32:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_46,2005-01-16 22:30:25.140000+00:00,2005-01-16 22:35:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_46,2005-01-17 03:00:25.140000+00:00,2005-01-17 03:29:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_46,2005-01-17 16:30:25.140000+00:00,2005-01-17 16:59:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_46,2005-01-18 06:00:25.140000+00:00,2005-01-18 06:29:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_46,2005-01-18 19:30:25.140000+00:00,2005-01-18 19:59:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_46,2005-01-19 04:30:25.140000+00:00,2005-01-19 04:32:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_17,channel_46,2005-01-19 13:30:25.140000+00:00,2005-01-19 13:32:55.140000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_18,channel_41,2008-09-08 13:46:47.460000+00:00,2008-09-08 16:13:24.963000+00:00,class_9,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_18,channel_42,2008-09-08 13:46:47.460000+00:00,2008-09-08 16:13:24.963000+00:00,class_9,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_18,channel_43,2008-09-08 13:46:47.460000+00:00,2008-09-08 16:13:24.963000+00:00,class_9,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_18,channel_44,2008-09-08 13:46:47.460000+00:00,2008-09-08 16:13:24.963000+00:00,class_9,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_18,channel_45,2008-09-08 13:49:24.963000+00:00,2008-09-08 16:13:24.963000+00:00,class_9,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_18,channel_46,2008-09-08 13:46:47.460000+00:00,2008-09-08 16:13:24.963000+00:00,class_9,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_19,channel_41,2003-06-18 18:25:25.212000+00:00,2003-06-18 21:28:55.212000+00:00,class_16,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_19,channel_42,2003-06-18 18:45:25.212000+00:00,2003-06-18 21:26:55.212000+00:00,class_16,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_19,channel_43,2003-06-18 18:25:25.212000+00:00,2003-06-18 21:28:55.212000+00:00,class_16,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_19,channel_44,2003-06-18 18:33:55.212000+00:00,2003-06-18 21:28:55.212000+00:00,class_16,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_19,channel_45,2003-06-18 18:25:25.212000+00:00,2003-06-18 21:33:55.212000+00:00,class_16,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_19,channel_46,2003-06-18 18:27:17.712000+00:00,2003-06-18 21:35:55.212000+00:00,class_16,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_41,2001-03-21 21:18:28.305000+00:00,2001-03-21 22:00:28.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_41,2001-03-30 09:03:28.305000+00:00,2001-03-30 09:17:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_41,2001-03-30 09:48:28.305000+00:00,2001-03-30 10:02:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_41,2001-03-30 10:33:28.305000+00:00,2001-03-30 10:47:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_41,2001-03-30 11:18:28.305000+00:00,2001-03-30 11:32:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_41,2001-03-30 12:03:28.305000+00:00,2001-03-30 12:32:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_41,2001-03-30 15:03:28.302000+00:00,2001-03-30 15:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_41,2001-03-30 18:03:28.302000+00:00,2001-03-30 18:17:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_41,2001-03-30 18:48:28.302000+00:00,2001-03-30 19:02:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_41,2001-03-30 19:33:28.302000+00:00,2001-03-30 19:47:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_41,2001-03-30 20:18:28.302000+00:00,2001-03-30 20:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_41,2001-03-30 21:03:28.302000+00:00,2001-03-30 21:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_41,2001-03-31 00:03:28.302000+00:00,2001-03-31 00:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_41,2001-03-31 09:03:28.302000+00:00,2001-03-31 09:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_41,2001-03-31 12:03:28.302000+00:00,2001-03-31 12:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_41,2001-03-31 15:03:28.302000+00:00,2001-03-31 15:17:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_41,2001-04-01 00:07:58.302000+00:00,2001-04-01 00:47:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_41,2001-04-01 06:00:28.302000+00:00,2001-04-01 06:25:28.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_42,2001-03-21 21:18:28.305000+00:00,2001-03-21 22:00:28.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_42,2001-03-30 09:03:28.305000+00:00,2001-03-30 09:17:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_42,2001-03-30 09:48:28.305000+00:00,2001-03-30 10:02:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_42,2001-03-30 10:33:28.305000+00:00,2001-03-30 10:47:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_42,2001-03-30 11:18:28.305000+00:00,2001-03-30 11:32:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_42,2001-03-30 12:03:28.305000+00:00,2001-03-30 12:32:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_42,2001-03-30 15:03:28.302000+00:00,2001-03-30 15:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_42,2001-03-30 18:03:28.302000+00:00,2001-03-30 18:17:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_42,2001-03-30 18:48:28.302000+00:00,2001-03-30 19:02:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_42,2001-03-30 19:33:28.302000+00:00,2001-03-30 19:47:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_42,2001-03-30 20:18:28.302000+00:00,2001-03-30 20:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_42,2001-03-30 21:03:28.302000+00:00,2001-03-30 21:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_42,2001-03-31 00:03:28.302000+00:00,2001-03-31 00:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_42,2001-03-31 09:03:28.302000+00:00,2001-03-31 09:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_42,2001-03-31 12:03:28.302000+00:00,2001-03-31 12:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_42,2001-03-31 15:03:28.302000+00:00,2001-03-31 15:17:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_42,2001-04-01 00:07:58.302000+00:00,2001-04-01 00:47:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_42,2001-04-01 06:00:28.302000+00:00,2001-04-01 06:25:28.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_43,2001-03-21 21:18:28.305000+00:00,2001-03-21 22:00:28.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_43,2001-03-30 09:03:28.305000+00:00,2001-03-30 09:17:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_43,2001-03-30 09:48:28.305000+00:00,2001-03-30 10:02:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_43,2001-03-30 10:33:28.305000+00:00,2001-03-30 10:47:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_43,2001-03-30 11:18:28.305000+00:00,2001-03-30 11:32:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_43,2001-03-30 12:03:28.305000+00:00,2001-03-30 12:32:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_43,2001-03-30 15:03:28.302000+00:00,2001-03-30 15:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_43,2001-03-30 18:03:28.302000+00:00,2001-03-30 18:17:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_43,2001-03-30 18:48:28.302000+00:00,2001-03-30 19:02:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_43,2001-03-30 19:33:28.302000+00:00,2001-03-30 19:47:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_43,2001-03-30 20:18:28.302000+00:00,2001-03-30 20:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_43,2001-03-30 21:03:28.302000+00:00,2001-03-30 21:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_43,2001-03-31 00:03:28.302000+00:00,2001-03-31 00:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_43,2001-03-31 09:03:28.302000+00:00,2001-03-31 09:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_43,2001-03-31 12:03:28.302000+00:00,2001-03-31 12:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_43,2001-03-31 15:03:28.302000+00:00,2001-03-31 15:17:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_43,2001-04-01 00:07:58.302000+00:00,2001-04-01 00:47:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_43,2001-04-01 06:00:28.302000+00:00,2001-04-01 06:25:28.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_44,2001-03-21 21:18:28.305000+00:00,2001-03-21 22:00:28.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_44,2001-03-30 09:03:28.305000+00:00,2001-03-30 09:17:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_44,2001-03-30 09:48:28.305000+00:00,2001-03-30 10:02:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_44,2001-03-30 10:33:28.305000+00:00,2001-03-30 10:47:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_44,2001-03-30 11:18:28.305000+00:00,2001-03-30 11:32:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_44,2001-03-30 12:03:28.305000+00:00,2001-03-30 12:32:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_44,2001-03-30 15:03:28.302000+00:00,2001-03-30 15:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_44,2001-03-30 18:03:28.302000+00:00,2001-03-30 18:17:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_44,2001-03-30 18:48:28.302000+00:00,2001-03-30 19:02:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_44,2001-03-30 19:33:28.302000+00:00,2001-03-30 19:47:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_44,2001-03-30 20:18:28.302000+00:00,2001-03-30 20:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_44,2001-03-30 21:03:28.302000+00:00,2001-03-30 21:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_44,2001-03-31 00:03:28.302000+00:00,2001-03-31 00:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_44,2001-03-31 09:03:28.302000+00:00,2001-03-31 09:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_44,2001-03-31 12:03:28.302000+00:00,2001-03-31 12:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_44,2001-03-31 15:03:28.302000+00:00,2001-03-31 15:17:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_44,2001-04-01 00:07:58.302000+00:00,2001-04-01 00:47:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_44,2001-04-01 06:00:28.302000+00:00,2001-04-01 06:25:28.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_45,2001-03-21 21:18:28.305000+00:00,2001-03-21 22:00:28.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_45,2001-03-30 09:03:28.305000+00:00,2001-03-30 09:17:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_45,2001-03-30 09:48:28.305000+00:00,2001-03-30 10:02:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_45,2001-03-30 10:33:28.305000+00:00,2001-03-30 10:47:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_45,2001-03-30 11:18:28.305000+00:00,2001-03-30 11:32:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_45,2001-03-30 12:03:28.305000+00:00,2001-03-30 12:32:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_45,2001-03-30 15:03:28.302000+00:00,2001-03-30 15:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_45,2001-03-30 18:03:28.302000+00:00,2001-03-30 18:17:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_45,2001-03-30 18:48:28.302000+00:00,2001-03-30 19:02:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_45,2001-03-30 19:33:28.302000+00:00,2001-03-30 19:47:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_45,2001-03-30 20:18:28.302000+00:00,2001-03-30 20:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_45,2001-03-30 21:03:28.302000+00:00,2001-03-30 21:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_45,2001-03-31 00:03:28.302000+00:00,2001-03-31 00:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_45,2001-03-31 09:03:28.302000+00:00,2001-03-31 09:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_45,2001-03-31 12:03:28.302000+00:00,2001-03-31 12:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_45,2001-03-31 15:03:28.302000+00:00,2001-03-31 15:17:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_45,2001-04-01 00:07:58.302000+00:00,2001-04-01 00:47:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_45,2001-04-01 06:00:28.302000+00:00,2001-04-01 06:25:28.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_46,2001-03-21 21:18:28.305000+00:00,2001-03-21 22:00:28.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_46,2001-03-30 09:03:28.305000+00:00,2001-03-30 09:17:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_46,2001-03-30 09:48:28.305000+00:00,2001-03-30 10:02:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_46,2001-03-30 10:33:28.305000+00:00,2001-03-30 10:47:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_46,2001-03-30 11:18:28.305000+00:00,2001-03-30 11:32:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_46,2001-03-30 12:03:28.305000+00:00,2001-03-30 12:32:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_46,2001-03-30 15:03:28.302000+00:00,2001-03-30 15:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_46,2001-03-30 18:03:28.302000+00:00,2001-03-30 18:17:58.305000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_46,2001-03-30 18:48:28.302000+00:00,2001-03-30 19:02:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_46,2001-03-30 19:33:28.302000+00:00,2001-03-30 19:47:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_46,2001-03-30 20:18:28.302000+00:00,2001-03-30 20:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_46,2001-03-30 21:03:28.302000+00:00,2001-03-30 21:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_46,2001-03-31 00:03:28.302000+00:00,2001-03-31 00:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_46,2001-03-31 09:03:28.302000+00:00,2001-03-31 09:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_46,2001-03-31 12:03:28.302000+00:00,2001-03-31 12:32:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_46,2001-03-31 15:03:28.302000+00:00,2001-03-31 15:17:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_46,2001-04-01 00:07:58.302000+00:00,2001-04-01 00:47:58.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_21,channel_46,2001-04-01 06:00:28.302000+00:00,2001-04-01 06:25:28.302000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_22,channel_41,2000-07-27 19:48:58.329000+00:00,2000-07-28 06:55:58.329000+00:00,class_16,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_22,channel_42,2000-07-27 19:48:58.329000+00:00,2000-07-28 06:55:58.329000+00:00,class_16,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_22,channel_43,2000-07-27 19:48:58.329000+00:00,2000-07-28 06:55:58.329000+00:00,class_16,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_22,channel_44,2000-07-27 19:48:58.329000+00:00,2000-07-28 06:55:58.329000+00:00,class_16,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_22,channel_45,2000-07-27 19:49:28.329000+00:00,2000-07-28 06:55:58.329000+00:00,class_16,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_22,channel_46,2000-07-27 19:48:58.329000+00:00,2000-07-28 06:55:58.329000+00:00,class_16,unknown,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_23,channel_41,2000-07-31 03:33:28.329000+00:00,2000-07-31 04:16:58.329000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_23,channel_42,2000-07-31 03:33:28.329000+00:00,2000-07-31 04:16:58.329000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_23,channel_43,2000-07-31 03:33:28.329000+00:00,2000-07-31 04:16:58.329000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_23,channel_44,2000-07-31 03:33:28.329000+00:00,2000-07-31 04:16:58.329000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_23,channel_45,2000-07-31 03:33:28.329000+00:00,2000-07-31 04:16:58.329000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_23,channel_46,2000-07-31 03:33:28.329000+00:00,2000-07-31 04:16:58.329000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_24,channel_41,2012-12-18 06:32:09.723000+00:00,2012-12-18 06:47:39.723000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_24,channel_41,2012-12-19 00:30:09.723000+00:00,2012-12-19 00:38:39.723000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_24,channel_42,2012-12-18 06:32:09.723000+00:00,2012-12-18 06:46:39.723000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_24,channel_42,2012-12-18 11:55:39.723000+00:00,2012-12-18 12:03:09.723000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_24,channel_42,2012-12-19 00:29:09.723000+00:00,2012-12-19 00:36:39.723000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_24,channel_42,2012-12-19 05:49:09.723000+00:00,2012-12-19 06:01:39.723000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_24,channel_43,2012-12-18 11:50:09.723000+00:00,2012-12-18 12:02:09.723000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_24,channel_43,2012-12-19 00:28:09.723000+00:00,2012-12-19 00:39:09.723000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_24,channel_43,2012-12-19 05:47:09.723000+00:00,2012-12-19 06:01:39.723000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_24,channel_44,2012-12-18 06:32:09.723000+00:00,2012-12-18 06:47:02.223000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_24,channel_44,2012-12-18 11:56:09.723000+00:00,2012-12-18 12:03:09.723000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_24,channel_44,2012-12-19 00:28:39.723000+00:00,2012-12-19 00:38:39.723000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_24,channel_45,2012-12-18 11:52:39.723000+00:00,2012-12-18 12:02:39.723000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_24,channel_45,2012-12-19 00:28:09.723000+00:00,2012-12-19 00:38:39.723000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_24,channel_46,2012-12-18 11:55:39.723000+00:00,2012-12-18 12:02:39.723000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_24,channel_46,2012-12-19 00:28:09.723000+00:00,2012-12-19 00:38:39.723000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_26,channel_41,2007-10-09 21:20:55.008000+00:00,2007-10-10 00:42:55.008000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_26,channel_42,2007-10-09 21:20:55.008000+00:00,2007-10-10 00:42:55.008000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_26,channel_43,2007-10-09 21:20:55.008000+00:00,2007-10-10 00:42:55.008000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_26,channel_44,2007-10-09 21:20:55.008000+00:00,2007-10-10 00:42:55.008000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_26,channel_45,2007-10-09 21:20:55.008000+00:00,2007-10-10 00:42:55.008000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_26,channel_46,2007-10-09 21:20:55.008000+00:00,2007-10-10 00:42:55.008000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_27,channel_41,2007-10-26 12:26:47.505000+00:00,2007-10-26 16:30:25.008000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_27,channel_42,2007-10-26 12:26:47.505000+00:00,2007-10-26 16:30:25.008000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_27,channel_43,2007-10-26 12:26:47.505000+00:00,2007-10-26 16:30:25.008000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_27,channel_44,2007-10-26 12:26:47.505000+00:00,2007-10-26 16:30:25.008000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_27,channel_45,2007-10-26 12:26:47.505000+00:00,2007-10-26 16:30:25.008000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_27,channel_46,2007-10-26 12:26:47.505000+00:00,2007-10-26 16:30:25.008000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_28,channel_41,2007-12-24 02:34:24.999000+00:00,2007-12-24 05:16:24.999000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_28,channel_42,2007-12-24 02:34:24.999000+00:00,2007-12-24 05:16:24.999000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_28,channel_43,2007-12-24 02:34:24.999000+00:00,2007-12-24 05:16:24.999000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_28,channel_44,2007-12-24 02:34:24.999000+00:00,2007-12-24 05:16:24.999000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_28,channel_45,2007-12-24 02:34:24.999000+00:00,2007-12-24 05:16:24.999000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_28,channel_46,2007-12-24 02:34:24.999000+00:00,2007-12-24 05:16:24.999000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_29,channel_41,2008-06-07 15:36:47.475000+00:00,2008-06-07 16:42:54.975000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_29,channel_42,2008-06-07 15:36:47.475000+00:00,2008-06-07 16:42:54.975000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_29,channel_43,2008-06-07 15:36:47.475000+00:00,2008-06-07 16:42:54.975000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_29,channel_44,2008-06-07 15:36:47.475000+00:00,2008-06-07 16:42:54.975000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_29,channel_45,2008-06-07 15:36:47.475000+00:00,2008-06-07 16:42:54.975000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_29,channel_46,2008-06-07 15:36:47.475000+00:00,2008-06-07 16:42:54.975000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_31,channel_41,2008-06-10 16:20:54.975000+00:00,2008-06-10 19:42:54.975000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_31,channel_42,2008-06-10 16:20:54.975000+00:00,2008-06-10 19:42:54.975000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_31,channel_43,2008-06-10 16:20:54.975000+00:00,2008-06-10 19:42:54.975000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_31,channel_44,2008-06-10 16:20:54.975000+00:00,2008-06-10 19:42:54.975000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_31,channel_45,2008-06-10 16:20:54.975000+00:00,2008-06-10 19:42:54.975000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_31,channel_46,2008-06-10 16:20:54.975000+00:00,2008-06-10 19:42:54.975000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_32,channel_41,2008-10-15 20:23:54.957000+00:00,2008-10-15 23:36:47.457000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_32,channel_42,2008-10-15 20:23:54.957000+00:00,2008-10-15 23:36:47.457000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_32,channel_43,2008-10-15 20:23:54.957000+00:00,2008-10-15 23:36:47.457000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_32,channel_44,2008-10-15 20:23:54.957000+00:00,2008-10-15 23:36:47.457000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_32,channel_45,2008-10-15 20:23:54.957000+00:00,2008-10-15 23:36:47.457000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_32,channel_46,2008-10-15 20:23:54.957000+00:00,2008-10-15 23:36:47.457000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_33,channel_41,2009-03-08 10:32:54.936000+00:00,2009-03-08 13:51:54.936000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_33,channel_42,2009-03-08 10:32:54.936000+00:00,2009-03-08 13:51:54.936000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_33,channel_43,2009-03-08 10:32:54.936000+00:00,2009-03-08 13:51:54.936000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_33,channel_44,2009-03-08 10:32:54.936000+00:00,2009-03-08 13:51:54.936000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_33,channel_45,2009-03-08 10:32:54.936000+00:00,2009-03-08 13:51:54.936000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_33,channel_46,2009-03-08 10:32:54.936000+00:00,2009-03-08 13:51:54.936000+00:00,class_8,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_34,channel_41,2009-06-10 20:07:39.921000+00:00,2009-06-10 23:34:39.921000+00:00,class_8,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_34,channel_42,2009-06-10 20:07:39.921000+00:00,2009-06-10 23:34:39.921000+00:00,class_8,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_34,channel_43,2009-06-10 20:07:39.921000+00:00,2009-06-10 23:34:39.921000+00:00,class_8,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_34,channel_44,2009-06-10 20:07:39.921000+00:00,2009-06-10 23:34:39.921000+00:00,class_8,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_34,channel_45,2009-06-10 20:07:39.921000+00:00,2009-06-10 23:34:39.921000+00:00,class_8,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_34,channel_46,2009-06-10 20:07:39.921000+00:00,2009-06-10 23:34:39.921000+00:00,class_8,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_35,channel_41,2000-10-22 22:57:58.320000+00:00,2000-10-22 23:06:28.320000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_35,channel_42,2000-10-22 22:57:58.320000+00:00,2000-10-22 23:05:58.320000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_35,channel_43,2000-10-22 22:57:58.320000+00:00,2000-10-22 23:06:28.320000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_35,channel_44,2000-10-22 22:57:58.320000+00:00,2000-10-22 23:06:28.320000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_35,channel_45,2000-10-22 22:57:58.320000+00:00,2000-10-22 23:06:28.320000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_35,channel_46,2000-10-22 22:58:28.320000+00:00,2000-10-22 23:06:28.320000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_37,channel_41,2001-07-25 23:38:25.290000+00:00,2001-07-25 23:57:55.290000+00:00,class_10,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_37,channel_42,2001-07-25 23:26:55.290000+00:00,2001-07-25 23:49:25.290000+00:00,class_10,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_37,channel_43,2001-07-25 23:26:55.290000+00:00,2001-07-25 23:53:25.290000+00:00,class_10,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_37,channel_44,2001-07-25 23:34:25.290000+00:00,2001-07-25 23:57:25.290000+00:00,class_10,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_37,channel_45,2001-07-25 23:19:55.290000+00:00,2001-07-25 23:40:55.290000+00:00,class_10,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_37,channel_46,2001-07-25 23:21:55.290000+00:00,2001-07-25 23:49:25.290000+00:00,class_10,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_38,channel_41,2001-10-05 12:11:55.281000+00:00,2001-10-05 13:44:55.281000+00:00,class_12,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_38,channel_42,2001-10-05 12:05:55.281000+00:00,2001-10-05 13:23:55.281000+00:00,class_12,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_38,channel_43,2001-10-05 11:39:55.281000+00:00,2001-10-05 13:23:25.281000+00:00,class_12,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_38,channel_44,2001-10-05 11:58:25.281000+00:00,2001-10-05 13:43:25.281000+00:00,class_12,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_38,channel_45,2001-10-05 12:09:25.281000+00:00,2001-10-05 13:35:55.281000+00:00,class_12,unknown,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_39,channel_41,2004-08-23 00:12:25.161000+00:00,2004-08-23 01:24:25.161000+00:00,class_16,subclass_2,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_39,channel_42,2004-08-23 00:12:25.161000+00:00,2004-08-23 01:24:25.161000+00:00,class_16,subclass_2,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_39,channel_43,2004-08-23 00:12:25.161000+00:00,2004-08-23 01:24:25.161000+00:00,class_16,subclass_2,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_39,channel_44,2004-08-23 00:12:25.161000+00:00,2004-08-23 01:24:25.161000+00:00,class_16,subclass_2,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_39,channel_45,2004-08-23 00:12:25.161000+00:00,2004-08-23 01:23:55.161000+00:00,class_16,subclass_2,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_39,channel_46,2004-08-23 00:12:25.161000+00:00,2004-08-23 01:24:25.161000+00:00,class_16,subclass_2,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_40,channel_41,2009-09-20 14:33:09.906000+00:00,2009-09-20 14:39:39.906000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_40,channel_42,2009-09-20 14:39:09.906000+00:00,2009-09-20 14:39:39.906000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_40,channel_43,2009-09-20 14:33:09.906000+00:00,2009-09-20 14:40:09.906000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_40,channel_44,2009-09-20 14:33:09.906000+00:00,2009-09-20 14:39:39.906000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_40,channel_45,2009-09-20 14:33:09.906000+00:00,2009-09-20 14:39:39.906000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_40,channel_46,2009-09-20 14:33:09.906000+00:00,2009-09-20 14:43:09.906000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_41,channel_41,2004-09-15 17:42:25.158000+00:00,2004-09-15 17:47:25.158000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_41,channel_42,2004-09-15 17:42:25.158000+00:00,2004-09-15 17:48:55.158000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_41,channel_45,2004-09-15 17:42:25.158000+00:00,2004-09-15 17:47:25.158000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_41,channel_46,2004-09-15 17:41:55.158000+00:00,2004-09-15 17:47:55.158000+00:00,class_10,subclass_1,Rare Event,Multivariate,Local,Subsequence,fit,False
+id_42,channel_41,2012-12-06 18:34:09.723000+00:00,2012-12-06 18:34:09.723000+00:00,class_1,unknown,Anomaly,Univariate,Local,Point,test,False
+id_44,channel_41,2010-05-22 18:03:09.870000+00:00,2010-05-22 18:18:09.870000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_44,channel_42,2010-05-22 18:03:09.870000+00:00,2010-05-22 18:18:09.870000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_44,channel_43,2010-05-22 18:03:09.870000+00:00,2010-05-22 18:18:09.870000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_44,channel_44,2010-05-22 18:03:09.870000+00:00,2010-05-22 18:18:09.870000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_44,channel_45,2010-05-22 18:03:09.870000+00:00,2010-05-22 18:18:09.870000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_44,channel_46,2010-05-22 18:03:09.870000+00:00,2010-05-22 18:18:09.870000+00:00,class_4,unknown,Rare Event,Multivariate,Global,Subsequence,test,False
+id_47,channel_41,2010-03-07 11:29:09.882000+00:00,2010-03-07 13:35:39.882000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_47,channel_42,2010-03-07 11:29:09.882000+00:00,2010-03-07 13:35:39.882000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_47,channel_43,2010-03-07 11:29:09.882000+00:00,2010-03-07 13:35:39.882000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_47,channel_44,2010-03-07 11:29:09.882000+00:00,2010-03-07 13:35:39.882000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_47,channel_45,2010-03-07 11:29:09.882000+00:00,2010-03-07 13:35:39.882000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_47,channel_46,2010-03-07 11:29:09.882000+00:00,2010-03-07 13:35:39.882000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_48,channel_41,2009-11-22 12:45:09.897000+00:00,2009-11-22 13:51:39.897000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_48,channel_42,2009-11-22 12:45:09.897000+00:00,2009-11-22 13:51:39.897000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_48,channel_43,2009-11-22 12:45:09.897000+00:00,2009-11-22 13:51:39.897000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_48,channel_44,2009-11-22 12:45:09.897000+00:00,2009-11-22 13:51:39.897000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_48,channel_45,2009-11-22 12:45:09.897000+00:00,2009-11-22 13:51:39.897000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_48,channel_46,2009-11-22 12:45:09.897000+00:00,2009-11-22 13:51:39.897000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_49,channel_41,2011-10-08 07:15:06.792000+00:00,2011-10-08 08:47:09.792000+00:00,class_12,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_49,channel_42,2011-10-08 07:15:06.792000+00:00,2011-10-08 08:47:09.792000+00:00,class_12,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_49,channel_43,2011-10-08 07:15:06.792000+00:00,2011-10-08 08:47:09.792000+00:00,class_12,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_49,channel_44,2011-10-08 07:15:06.792000+00:00,2011-10-08 08:47:09.792000+00:00,class_12,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_49,channel_45,2011-10-08 07:15:06.792000+00:00,2011-10-08 08:47:09.792000+00:00,class_12,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_49,channel_46,2011-10-08 07:15:06.792000+00:00,2011-10-08 08:47:09.792000+00:00,class_12,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_50,channel_41,2007-07-30 04:27:55.020000+00:00,2007-07-30 05:46:47.520000+00:00,class_12,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_50,channel_42,2007-07-30 04:27:55.020000+00:00,2007-07-30 05:46:47.520000+00:00,class_12,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_50,channel_43,2007-07-30 04:27:55.020000+00:00,2007-07-30 05:46:47.520000+00:00,class_12,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_50,channel_44,2007-07-30 04:27:55.020000+00:00,2007-07-30 05:46:47.520000+00:00,class_12,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_50,channel_45,2007-07-30 04:27:55.020000+00:00,2007-07-30 05:46:47.520000+00:00,class_12,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_50,channel_46,2007-07-30 04:27:55.020000+00:00,2007-07-30 05:46:47.520000+00:00,class_12,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_51,channel_41,2011-08-14 19:12:39.801000+00:00,2011-08-14 20:31:09.801000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_51,channel_42,2011-08-14 19:12:39.801000+00:00,2011-08-14 20:31:39.801000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_51,channel_43,2011-08-14 19:12:39.801000+00:00,2011-08-14 20:31:39.801000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_51,channel_44,2011-08-14 19:12:39.801000+00:00,2011-08-14 20:31:39.801000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_51,channel_45,2011-08-14 19:12:39.801000+00:00,2011-08-14 20:31:39.801000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_51,channel_46,2011-08-14 19:12:39.801000+00:00,2011-08-14 20:31:39.801000+00:00,class_16,unknown,Rare Event,Multivariate,Local,Subsequence,test,False
+id_52,channel_41,2001-05-27 18:45:58.296000+00:00,2001-05-28 14:30:28.296000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_52,channel_42,2001-05-27 18:45:58.296000+00:00,2001-05-28 14:30:28.296000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_52,channel_43,2001-05-27 18:45:58.296000+00:00,2001-05-28 14:30:28.296000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_52,channel_44,2001-05-27 18:45:58.296000+00:00,2001-05-28 14:30:28.296000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_52,channel_45,2001-05-27 18:45:58.296000+00:00,2001-05-28 14:30:28.296000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_52,channel_46,2001-05-27 18:45:58.296000+00:00,2001-05-28 14:30:28.296000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_53,channel_41,2001-06-27 08:13:55.296000+00:00,2001-06-27 09:02:25.296000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_53,channel_42,2001-06-27 08:13:55.296000+00:00,2001-06-27 09:02:25.296000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_53,channel_43,2001-06-27 08:13:55.296000+00:00,2001-06-27 09:02:25.296000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_53,channel_44,2001-06-27 08:13:55.296000+00:00,2001-06-27 09:02:25.296000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_53,channel_45,2001-06-27 08:13:55.296000+00:00,2001-06-27 09:02:25.296000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_53,channel_46,2001-06-27 08:13:55.296000+00:00,2001-06-27 09:02:25.296000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_54,channel_41,2002-10-16 05:59:55.242000+00:00,2002-10-16 11:54:25.242000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_54,channel_42,2002-10-16 05:59:55.242000+00:00,2002-10-16 11:54:25.242000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_54,channel_43,2002-10-16 05:59:55.242000+00:00,2002-10-16 11:54:25.242000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_54,channel_44,2002-10-16 05:59:55.242000+00:00,2002-10-16 11:54:25.242000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_54,channel_45,2002-10-16 05:59:55.242000+00:00,2002-10-16 11:54:25.242000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_54,channel_46,2002-10-16 05:59:55.242000+00:00,2002-10-16 11:54:25.242000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_55,channel_41,2011-04-23 08:19:39.819000+00:00,2011-04-23 08:19:39.819000+00:00,class_16,subclass_3,Rare Event,Multivariate,Local,Point,test,False
+id_55,channel_43,2011-04-23 08:19:39.819000+00:00,2011-04-23 08:19:39.819000+00:00,class_16,subclass_3,Rare Event,Multivariate,Local,Point,test,False
+id_55,channel_45,2011-04-23 08:19:39.819000+00:00,2011-04-23 08:19:39.819000+00:00,class_16,subclass_3,Rare Event,Multivariate,Local,Point,test,False
+id_57,channel_41,2001-05-30 22:24:28.296000+00:00,2001-05-31 11:27:58.296000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_57,channel_42,2001-05-30 22:24:28.296000+00:00,2001-05-31 11:27:58.296000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_57,channel_43,2001-05-30 22:24:28.296000+00:00,2001-05-31 11:27:58.296000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_57,channel_44,2001-05-30 22:24:28.296000+00:00,2001-05-31 11:27:58.296000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_57,channel_45,2001-05-30 22:24:28.296000+00:00,2001-05-31 11:27:58.296000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_57,channel_46,2001-05-30 22:24:28.296000+00:00,2001-05-31 11:27:58.296000+00:00,class_5,unknown,Communication Gap,,,,fit,False
+id_59,channel_41,2000-10-13 22:41:28.323000+00:00,2000-10-13 22:49:28.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_41,2000-10-13 23:19:28.323000+00:00,2000-10-13 23:25:28.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_41,2000-10-13 23:39:28.323000+00:00,2000-10-13 23:40:28.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_41,2000-10-13 23:46:58.323000+00:00,2000-10-13 23:46:58.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_42,2000-10-13 22:41:28.323000+00:00,2000-10-13 22:49:28.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_42,2000-10-13 23:19:28.323000+00:00,2000-10-13 23:24:58.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_42,2000-10-13 23:39:28.323000+00:00,2000-10-13 23:40:28.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_42,2000-10-13 23:46:58.323000+00:00,2000-10-13 23:46:58.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_42,2000-10-14 00:17:28.323000+00:00,2000-10-14 00:18:28.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_43,2000-10-13 22:41:58.323000+00:00,2000-10-13 22:49:28.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_43,2000-10-13 23:19:28.323000+00:00,2000-10-13 23:21:28.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_43,2000-10-13 23:39:58.323000+00:00,2000-10-13 23:40:28.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_43,2000-10-13 23:46:58.323000+00:00,2000-10-13 23:46:58.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_44,2000-10-13 22:41:58.323000+00:00,2000-10-13 22:48:58.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_44,2000-10-13 23:19:28.323000+00:00,2000-10-13 23:24:58.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_44,2000-10-13 23:39:28.323000+00:00,2000-10-13 23:40:28.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_44,2000-10-13 23:46:58.323000+00:00,2000-10-13 23:46:58.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_45,2000-10-13 22:41:28.323000+00:00,2000-10-13 22:49:58.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_45,2000-10-13 23:19:28.323000+00:00,2000-10-13 23:24:58.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_45,2000-10-13 23:39:28.323000+00:00,2000-10-13 23:40:28.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_45,2000-10-13 23:46:58.323000+00:00,2000-10-13 23:46:58.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_46,2000-10-13 22:42:58.323000+00:00,2000-10-13 22:54:58.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_46,2000-10-13 23:19:28.323000+00:00,2000-10-13 23:21:28.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_46,2000-10-13 23:39:28.323000+00:00,2000-10-13 23:40:28.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_46,2000-10-13 23:46:58.323000+00:00,2000-10-13 23:46:58.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_59,channel_46,2000-10-14 00:17:28.323000+00:00,2000-10-14 00:18:28.323000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_73,channel_41,2000-12-22 17:37:58.314000+00:00,2000-12-24 20:48:58.314000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_73,channel_42,2000-12-22 17:13:28.314000+00:00,2000-12-24 21:52:58.314000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_73,channel_43,2000-12-22 16:58:58.314000+00:00,2000-12-24 20:29:28.314000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_73,channel_44,2000-12-22 17:23:28.314000+00:00,2000-12-24 21:23:28.314000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_73,channel_45,2000-12-22 17:23:28.314000+00:00,2000-12-24 20:09:58.314000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_73,channel_46,2000-12-22 17:03:58.314000+00:00,2000-12-24 21:03:58.314000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_77,channel_41,2001-02-01 12:21:58.311000+00:00,2001-02-01 12:29:28.311000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_77,channel_41,2001-02-01 12:58:28.311000+00:00,2001-02-01 13:06:28.311000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_77,channel_41,2001-02-01 13:19:28.311000+00:00,2001-02-01 13:19:28.311000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_77,channel_42,2001-02-01 12:21:28.311000+00:00,2001-02-01 12:26:28.311000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_77,channel_42,2001-02-01 12:57:58.311000+00:00,2001-02-01 13:06:28.311000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_77,channel_42,2001-02-01 13:19:28.311000+00:00,2001-02-01 13:19:28.311000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_77,channel_43,2001-02-01 12:21:58.311000+00:00,2001-02-01 12:26:28.311000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_77,channel_43,2001-02-01 12:58:28.311000+00:00,2001-02-01 12:59:58.311000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_77,channel_43,2001-02-01 13:18:58.311000+00:00,2001-02-01 13:19:28.311000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_77,channel_44,2001-02-01 12:23:28.311000+00:00,2001-02-01 12:24:28.311000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_77,channel_44,2001-02-01 12:58:28.311000+00:00,2001-02-01 13:06:28.311000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_77,channel_44,2001-02-01 13:19:28.311000+00:00,2001-02-01 13:19:28.311000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_77,channel_45,2001-02-01 12:21:58.311000+00:00,2001-02-01 12:26:28.311000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_77,channel_45,2001-02-01 12:58:28.311000+00:00,2001-02-01 13:06:28.311000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_77,channel_45,2001-02-01 13:19:28.311000+00:00,2001-02-01 13:19:28.311000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_77,channel_46,2001-02-01 12:22:58.311000+00:00,2001-02-01 12:25:58.311000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_77,channel_46,2001-02-01 12:57:58.311000+00:00,2001-02-01 13:06:28.311000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_41,2001-04-04 00:00:28.302000+00:00,2001-04-04 00:03:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_41,2001-04-04 03:00:28.302000+00:00,2001-04-04 03:03:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_41,2001-04-04 09:00:28.302000+00:00,2001-04-04 09:04:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_41,2001-04-04 12:00:28.302000+00:00,2001-04-04 12:01:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_41,2001-04-04 21:00:28.302000+00:00,2001-04-04 21:01:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_41,2001-04-05 00:00:28.302000+00:00,2001-04-05 00:04:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_41,2001-04-05 03:00:28.302000+00:00,2001-04-05 03:01:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_41,2001-04-05 06:00:28.302000+00:00,2001-04-05 06:07:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_41,2001-04-05 15:10:58.302000+00:00,2001-04-11 23:16:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_42,2001-04-04 00:00:28.302000+00:00,2001-04-04 00:03:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_42,2001-04-04 03:00:28.302000+00:00,2001-04-04 03:03:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_42,2001-04-04 09:00:28.302000+00:00,2001-04-04 09:04:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_42,2001-04-04 12:00:28.302000+00:00,2001-04-04 12:01:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_42,2001-04-04 21:00:28.302000+00:00,2001-04-04 21:01:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_42,2001-04-05 00:00:28.302000+00:00,2001-04-05 00:04:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_42,2001-04-05 02:59:28.302000+00:00,2001-04-05 03:03:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_42,2001-04-05 06:00:28.302000+00:00,2001-04-05 06:07:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_42,2001-04-05 15:10:58.302000+00:00,2001-04-11 23:17:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_42,2001-04-12 00:45:58.302000+00:00,2001-04-12 00:45:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_42,2001-04-12 01:26:28.302000+00:00,2001-04-12 01:26:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_43,2001-04-04 00:00:28.302000+00:00,2001-04-04 00:03:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_43,2001-04-04 03:00:28.302000+00:00,2001-04-04 03:03:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_43,2001-04-04 09:00:28.302000+00:00,2001-04-04 09:04:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_43,2001-04-04 12:00:28.302000+00:00,2001-04-04 12:01:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_43,2001-04-04 21:00:28.302000+00:00,2001-04-04 21:01:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_43,2001-04-05 00:00:28.302000+00:00,2001-04-05 00:04:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_43,2001-04-05 03:00:28.302000+00:00,2001-04-05 03:01:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_43,2001-04-05 06:00:28.302000+00:00,2001-04-05 06:07:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_43,2001-04-05 15:10:58.302000+00:00,2001-04-11 23:17:20.802000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_44,2001-04-04 00:00:28.302000+00:00,2001-04-04 00:03:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_44,2001-04-04 03:00:28.302000+00:00,2001-04-04 03:03:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_44,2001-04-04 09:00:28.302000+00:00,2001-04-04 09:04:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_44,2001-04-04 12:00:28.302000+00:00,2001-04-04 12:01:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_44,2001-04-04 21:00:28.302000+00:00,2001-04-04 21:01:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_44,2001-04-05 00:00:28.302000+00:00,2001-04-05 00:04:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_44,2001-04-05 03:00:28.302000+00:00,2001-04-05 03:02:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_44,2001-04-05 06:00:28.302000+00:00,2001-04-05 06:07:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_44,2001-04-05 15:10:58.302000+00:00,2001-04-11 23:16:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_45,2001-04-04 00:00:28.302000+00:00,2001-04-04 00:03:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_45,2001-04-04 03:00:28.302000+00:00,2001-04-04 03:03:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_45,2001-04-04 09:00:28.302000+00:00,2001-04-04 09:04:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_45,2001-04-04 12:00:28.302000+00:00,2001-04-04 12:01:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_45,2001-04-04 21:00:28.302000+00:00,2001-04-04 21:01:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_45,2001-04-05 00:00:28.302000+00:00,2001-04-05 00:04:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_45,2001-04-05 03:00:28.302000+00:00,2001-04-05 03:01:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_45,2001-04-05 06:00:28.302000+00:00,2001-04-05 06:07:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_45,2001-04-05 15:10:58.302000+00:00,2001-04-11 23:16:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_46,2001-04-04 00:00:28.302000+00:00,2001-04-04 00:03:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_46,2001-04-04 03:00:28.302000+00:00,2001-04-04 03:03:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_46,2001-04-04 09:00:28.302000+00:00,2001-04-04 09:04:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_46,2001-04-04 12:00:28.302000+00:00,2001-04-04 12:01:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_46,2001-04-04 21:00:28.302000+00:00,2001-04-04 21:01:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_46,2001-04-05 00:00:28.302000+00:00,2001-04-05 00:04:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_46,2001-04-05 03:00:28.302000+00:00,2001-04-05 03:01:58.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_46,2001-04-05 06:00:28.302000+00:00,2001-04-05 06:07:28.302000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_78,channel_46,2001-04-05 15:10:58.302000+00:00,2001-04-11 23:17:20.802000+00:00,class_6,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_79,channel_41,2001-04-23 12:41:28.302000+00:00,2001-04-23 22:45:58.302000+00:00,class_2,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_79,channel_42,2001-04-23 13:02:58.302000+00:00,2001-04-23 22:43:58.302000+00:00,class_2,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_79,channel_43,2001-04-23 12:45:28.302000+00:00,2001-04-23 22:42:28.302000+00:00,class_2,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_79,channel_44,2001-04-23 12:42:28.302000+00:00,2001-04-23 22:52:28.302000+00:00,class_2,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_79,channel_45,2001-04-23 12:35:58.302000+00:00,2001-04-23 22:42:28.302000+00:00,class_2,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_79,channel_46,2001-04-23 12:48:58.302000+00:00,2001-04-23 22:39:28.302000+00:00,class_2,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_80,channel_41,2001-08-10 04:10:25.290000+00:00,2001-08-10 04:11:55.290000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_80,channel_41,2001-08-10 04:30:55.290000+00:00,2001-08-10 04:31:55.290000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_80,channel_41,2001-08-10 04:39:55.290000+00:00,2001-08-10 04:39:55.290000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_80,channel_42,2001-08-10 04:10:25.290000+00:00,2001-08-10 04:11:55.290000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_80,channel_42,2001-08-10 04:30:55.290000+00:00,2001-08-10 04:31:55.290000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_80,channel_42,2001-08-10 04:39:55.290000+00:00,2001-08-10 04:39:55.290000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_80,channel_43,2001-08-10 04:09:25.290000+00:00,2001-08-10 04:12:25.290000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_80,channel_43,2001-08-10 04:30:55.290000+00:00,2001-08-10 04:31:55.290000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_80,channel_43,2001-08-10 04:39:55.290000+00:00,2001-08-10 04:39:55.290000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_80,channel_44,2001-08-10 04:10:25.290000+00:00,2001-08-10 04:11:55.290000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_80,channel_44,2001-08-10 04:30:55.290000+00:00,2001-08-10 04:31:55.290000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_80,channel_44,2001-08-10 04:39:55.290000+00:00,2001-08-10 04:39:55.290000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_80,channel_45,2001-08-10 04:10:25.290000+00:00,2001-08-10 04:11:55.290000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_80,channel_45,2001-08-10 04:30:55.290000+00:00,2001-08-10 04:31:55.290000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_80,channel_45,2001-08-10 04:39:55.290000+00:00,2001-08-10 04:39:55.290000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_80,channel_46,2001-08-10 04:10:55.290000+00:00,2001-08-10 04:13:25.290000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_80,channel_46,2001-08-10 04:30:55.290000+00:00,2001-08-10 04:31:55.290000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_81,channel_41,2002-02-15 01:23:25.269000+00:00,2002-02-15 01:28:25.269000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_81,channel_41,2002-02-15 01:44:55.269000+00:00,2002-02-15 01:44:55.269000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_81,channel_41,2002-02-15 01:58:55.269000+00:00,2002-02-15 01:58:55.269000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_81,channel_42,2002-02-15 01:22:55.269000+00:00,2002-02-15 01:28:25.269000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_81,channel_42,2002-02-15 01:44:55.269000+00:00,2002-02-15 01:44:55.269000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_81,channel_42,2002-02-15 01:58:55.269000+00:00,2002-02-15 01:58:55.269000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_81,channel_43,2002-02-15 01:22:55.269000+00:00,2002-02-15 01:28:25.269000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_81,channel_43,2002-02-15 01:44:55.269000+00:00,2002-02-15 01:44:55.269000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_81,channel_43,2002-02-15 01:58:55.269000+00:00,2002-02-15 01:58:55.269000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_81,channel_44,2002-02-15 01:21:55.269000+00:00,2002-02-15 01:28:55.269000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_81,channel_44,2002-02-15 01:44:55.269000+00:00,2002-02-15 01:44:55.269000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_81,channel_44,2002-02-15 01:58:55.269000+00:00,2002-02-15 01:58:55.269000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_81,channel_45,2002-02-15 01:22:55.269000+00:00,2002-02-15 01:28:25.269000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_81,channel_45,2002-02-15 01:44:55.269000+00:00,2002-02-15 01:44:55.269000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_81,channel_45,2002-02-15 01:58:55.269000+00:00,2002-02-15 01:58:55.269000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_81,channel_46,2002-02-15 01:21:25.269000+00:00,2002-02-15 01:28:25.269000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_81,channel_46,2002-02-15 01:44:55.269000+00:00,2002-02-15 01:44:55.269000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_81,channel_46,2002-02-15 01:58:55.269000+00:00,2002-02-15 01:58:55.269000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_83,channel_41,2002-05-20 22:22:25.260000+00:00,2002-05-21 15:43:55.260000+00:00,class_3,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_83,channel_42,2002-05-20 22:22:25.260000+00:00,2002-05-21 15:43:55.260000+00:00,class_3,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_83,channel_43,2002-05-20 22:22:25.260000+00:00,2002-05-21 15:43:55.260000+00:00,class_3,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_83,channel_44,2002-05-20 22:22:25.260000+00:00,2002-05-21 15:43:55.260000+00:00,class_3,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_83,channel_45,2002-05-20 22:22:25.260000+00:00,2002-05-21 15:43:55.260000+00:00,class_3,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_83,channel_46,2002-05-20 22:22:25.260000+00:00,2002-05-21 15:43:55.260000+00:00,class_3,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_84,channel_41,2002-06-23 15:23:55.254000+00:00,2002-06-23 19:52:55.254000+00:00,class_17,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_84,channel_42,2002-06-23 15:14:25.254000+00:00,2002-06-23 19:51:55.254000+00:00,class_17,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_84,channel_43,2002-06-23 15:06:25.254000+00:00,2002-06-23 19:53:55.254000+00:00,class_17,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_84,channel_44,2002-06-23 14:40:25.254000+00:00,2002-06-23 19:57:55.254000+00:00,class_17,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_84,channel_45,2002-06-23 15:10:25.254000+00:00,2002-06-23 19:50:25.254000+00:00,class_17,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_84,channel_46,2002-06-23 14:54:55.254000+00:00,2002-06-23 20:14:25.254000+00:00,class_17,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_85,channel_41,2002-06-23 02:45:55.254000+00:00,2002-06-23 02:46:55.254000+00:00,class_21,unknown,Anomaly,Multivariate,Local,Subsequence,fit,False
+id_85,channel_42,2002-06-23 02:44:55.254000+00:00,2002-06-23 02:46:25.254000+00:00,class_21,unknown,Anomaly,Multivariate,Local,Subsequence,fit,False
+id_85,channel_43,2002-06-23 02:45:55.254000+00:00,2002-06-23 02:47:17.754000+00:00,class_21,unknown,Anomaly,Multivariate,Local,Subsequence,fit,False
+id_85,channel_44,2002-06-23 02:46:25.254000+00:00,2002-06-23 02:47:17.754000+00:00,class_21,unknown,Anomaly,Multivariate,Local,Subsequence,fit,False
+id_85,channel_45,2002-06-23 02:45:55.254000+00:00,2002-06-23 02:46:55.254000+00:00,class_21,unknown,Anomaly,Multivariate,Local,Subsequence,fit,False
+id_85,channel_46,2002-06-23 02:46:25.254000+00:00,2002-06-23 02:47:17.754000+00:00,class_21,unknown,Anomaly,Multivariate,Local,Subsequence,fit,False
+id_86,channel_41,2002-09-23 09:02:25.245000+00:00,2002-09-25 12:50:55.245000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_86,channel_42,2002-09-23 09:02:25.245000+00:00,2002-09-25 13:01:25.245000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_86,channel_43,2002-09-23 08:51:55.245000+00:00,2002-09-25 12:47:55.245000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_86,channel_44,2002-09-23 08:54:25.245000+00:00,2002-09-25 12:34:55.245000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_86,channel_45,2002-09-23 09:12:55.245000+00:00,2002-09-25 12:31:55.245000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_86,channel_46,2002-09-23 09:15:55.245000+00:00,2002-09-25 12:42:55.245000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_87,channel_41,2003-02-27 02:52:25.224000+00:00,2003-02-27 02:53:25.224000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_87,channel_41,2003-02-27 03:12:55.224000+00:00,2003-02-27 03:12:55.224000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_87,channel_42,2003-02-27 02:52:25.224000+00:00,2003-02-27 02:53:55.224000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_87,channel_42,2003-02-27 03:12:55.224000+00:00,2003-02-27 03:12:55.224000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_87,channel_43,2003-02-27 02:52:25.224000+00:00,2003-02-27 02:53:55.224000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_87,channel_43,2003-02-27 03:12:55.224000+00:00,2003-02-27 03:12:55.224000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_87,channel_44,2003-02-27 02:53:55.224000+00:00,2003-02-27 02:55:25.224000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_87,channel_44,2003-02-27 03:12:55.224000+00:00,2003-02-27 03:12:55.224000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_87,channel_45,2003-02-27 02:52:25.224000+00:00,2003-02-27 02:53:25.224000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_87,channel_45,2003-02-27 03:12:55.224000+00:00,2003-02-27 03:12:55.224000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_87,channel_46,2003-02-27 02:52:25.224000+00:00,2003-02-27 02:53:25.224000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_87,channel_46,2003-02-27 03:12:55.224000+00:00,2003-02-27 03:12:55.224000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_88,channel_41,2003-10-01 03:18:55.200000+00:00,2003-10-01 03:24:55.200000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_88,channel_41,2003-10-01 03:43:55.200000+00:00,2003-10-01 03:43:55.200000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_88,channel_42,2003-10-01 03:18:25.200000+00:00,2003-10-01 03:25:25.200000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_88,channel_42,2003-10-01 03:43:55.200000+00:00,2003-10-01 03:43:55.200000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_88,channel_43,2003-10-01 03:18:55.200000+00:00,2003-10-01 03:24:55.200000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_88,channel_43,2003-10-01 03:43:55.200000+00:00,2003-10-01 03:43:55.200000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_88,channel_44,2003-10-01 03:17:55.200000+00:00,2003-10-01 03:25:25.200000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_88,channel_44,2003-10-01 03:43:55.200000+00:00,2003-10-01 03:43:55.200000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_88,channel_45,2003-10-01 03:18:55.200000+00:00,2003-10-01 03:24:55.200000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_88,channel_45,2003-10-01 03:43:55.200000+00:00,2003-10-01 03:43:55.200000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_88,channel_46,2003-10-01 03:18:55.200000+00:00,2003-10-01 03:24:55.200000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_88,channel_46,2003-10-01 04:00:55.200000+00:00,2003-10-01 04:01:25.200000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_89,channel_41,2003-11-15 23:11:25.194000+00:00,2003-11-17 08:04:55.194000+00:00,class_2,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_89,channel_42,2003-11-15 23:11:25.194000+00:00,2003-11-17 07:51:55.194000+00:00,class_2,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_89,channel_43,2003-11-15 23:11:25.194000+00:00,2003-11-17 08:08:55.194000+00:00,class_2,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_89,channel_44,2003-11-15 23:11:25.194000+00:00,2003-11-17 08:06:25.194000+00:00,class_2,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_89,channel_44,2003-11-17 09:29:25.194000+00:00,2003-11-17 09:29:25.194000+00:00,class_2,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_89,channel_45,2003-11-15 23:11:25.194000+00:00,2003-11-17 07:51:55.194000+00:00,class_2,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_89,channel_46,2003-11-15 23:11:25.194000+00:00,2003-11-17 08:24:25.194000+00:00,class_2,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_90,channel_41,2003-12-30 20:31:55.191000+00:00,2003-12-30 20:31:55.191000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_90,channel_42,2003-12-30 20:31:55.191000+00:00,2003-12-30 20:31:55.191000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_90,channel_43,2003-12-30 20:31:55.191000+00:00,2003-12-30 20:31:55.191000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_90,channel_44,2003-12-30 20:31:55.191000+00:00,2003-12-30 20:31:55.191000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_90,channel_45,2003-12-30 20:31:55.191000+00:00,2003-12-30 20:31:55.191000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_90,channel_46,2003-12-30 20:31:55.191000+00:00,2003-12-30 20:31:55.191000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_93,channel_41,2004-05-15 02:22:12.261000+00:00,2004-05-15 02:22:25.173000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_93,channel_42,2004-05-15 02:22:12.261000+00:00,2004-05-15 02:22:25.173000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_93,channel_43,2004-05-15 02:22:12.261000+00:00,2004-05-15 02:22:25.173000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_93,channel_44,2004-05-15 02:22:12.261000+00:00,2004-05-15 02:22:25.173000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_93,channel_45,2004-05-15 02:22:12.261000+00:00,2004-05-15 02:22:25.173000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_93,channel_46,2004-05-15 02:22:12.261000+00:00,2004-05-15 02:22:25.173000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_95,channel_41,2004-09-15 19:10:25.158000+00:00,2004-09-15 19:14:25.158000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_95,channel_41,2004-09-15 20:53:25.158000+00:00,2004-09-16 01:41:25.158000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_95,channel_42,2004-09-15 19:10:25.158000+00:00,2004-09-15 19:14:55.158000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_95,channel_42,2004-09-15 20:54:25.158000+00:00,2004-09-16 01:41:25.158000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_95,channel_43,2004-09-15 19:10:25.158000+00:00,2004-09-15 19:14:55.158000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_95,channel_43,2004-09-15 20:54:55.158000+00:00,2004-09-16 01:40:25.158000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_95,channel_44,2004-09-15 19:10:25.158000+00:00,2004-09-15 19:14:25.158000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_95,channel_44,2004-09-15 20:54:55.158000+00:00,2004-09-16 01:50:25.158000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_95,channel_45,2004-09-15 19:10:25.158000+00:00,2004-09-15 19:14:25.158000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_95,channel_45,2004-09-15 20:54:55.158000+00:00,2004-09-16 01:40:25.158000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_95,channel_46,2004-09-15 19:10:25.158000+00:00,2004-09-15 19:14:25.158000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_95,channel_46,2004-09-15 20:54:55.158000+00:00,2004-09-16 01:40:25.158000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_96,channel_41,2004-11-03 14:38:55.152000+00:00,2004-11-04 11:43:25.152000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_96,channel_42,2004-11-03 14:35:25.152000+00:00,2004-11-04 11:58:55.152000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_96,channel_43,2004-11-03 14:36:25.152000+00:00,2004-11-04 11:56:55.152000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_96,channel_44,2004-11-03 14:35:25.152000+00:00,2004-11-04 12:02:25.152000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_96,channel_45,2004-11-03 14:35:55.152000+00:00,2004-11-04 11:55:25.152000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_96,channel_46,2004-11-03 14:38:55.152000+00:00,2004-11-04 11:55:55.152000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_98,channel_41,2005-03-25 04:36:55.134000+00:00,2005-03-25 04:37:25.134000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_98,channel_41,2005-03-25 04:56:55.134000+00:00,2005-03-25 04:59:55.134000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_98,channel_42,2005-03-25 03:59:55.134000+00:00,2005-03-25 04:04:55.134000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_98,channel_42,2005-03-25 04:36:55.134000+00:00,2005-03-25 04:37:25.134000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_98,channel_42,2005-03-25 04:56:55.134000+00:00,2005-03-25 04:59:55.134000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_98,channel_43,2005-03-25 04:36:55.134000+00:00,2005-03-25 04:37:25.134000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_98,channel_43,2005-03-25 04:56:55.134000+00:00,2005-03-25 04:59:55.134000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_98,channel_44,2005-03-25 04:36:55.134000+00:00,2005-03-25 04:37:25.134000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_98,channel_44,2005-03-25 04:56:55.134000+00:00,2005-03-25 04:59:55.134000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_98,channel_45,2005-03-25 03:59:55.134000+00:00,2005-03-25 04:04:55.134000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_98,channel_45,2005-03-25 04:36:55.134000+00:00,2005-03-25 04:37:25.134000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_98,channel_45,2005-03-25 04:56:55.134000+00:00,2005-03-25 04:59:55.134000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_98,channel_46,2005-03-25 04:36:55.134000+00:00,2005-03-25 04:37:25.134000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_98,channel_46,2005-03-25 04:56:55.134000+00:00,2005-03-25 05:00:25.134000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_100,channel_41,2005-07-04 20:14:07.119000+00:00,2005-07-04 20:22:37.119000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_100,channel_41,2005-07-04 20:39:07.119000+00:00,2005-07-04 20:42:37.119000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_100,channel_42,2005-07-04 20:14:07.119000+00:00,2005-07-04 20:22:37.119000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_100,channel_42,2005-07-04 20:39:07.119000+00:00,2005-07-04 20:42:37.119000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_100,channel_43,2005-07-04 20:14:07.119000+00:00,2005-07-04 20:22:37.119000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_100,channel_43,2005-07-04 20:39:07.119000+00:00,2005-07-04 20:42:37.119000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_100,channel_44,2005-07-04 20:14:07.119000+00:00,2005-07-04 20:22:37.119000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_100,channel_44,2005-07-04 20:39:07.119000+00:00,2005-07-04 20:42:37.119000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_100,channel_45,2005-07-04 20:14:07.119000+00:00,2005-07-04 20:22:37.119000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_100,channel_45,2005-07-04 20:39:07.119000+00:00,2005-07-04 20:42:37.119000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_100,channel_46,2005-07-04 20:14:07.119000+00:00,2005-07-04 20:22:37.119000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_100,channel_46,2005-07-04 20:39:07.119000+00:00,2005-07-04 20:42:37.119000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_101,channel_41,2005-09-01 14:43:22.113000+00:00,2005-09-02 17:31:22.113000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_101,channel_42,2005-09-01 14:43:22.113000+00:00,2005-09-02 17:31:22.113000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_101,channel_43,2005-09-01 14:43:22.113000+00:00,2005-09-02 17:31:22.113000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_101,channel_44,2005-09-01 14:43:22.113000+00:00,2005-09-02 17:31:22.113000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_101,channel_45,2005-09-01 14:43:22.113000+00:00,2005-09-02 17:31:22.113000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_101,channel_46,2005-09-01 14:43:22.113000+00:00,2005-09-02 17:31:22.113000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_102,channel_41,2005-09-27 21:40:31.110000+00:00,2005-09-28 08:31:31.110000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_102,channel_42,2005-09-27 21:40:31.110000+00:00,2005-09-28 08:31:31.110000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_102,channel_43,2005-09-27 21:40:31.110000+00:00,2005-09-28 08:31:31.110000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_102,channel_44,2005-09-27 21:40:31.110000+00:00,2005-09-28 08:31:31.110000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_102,channel_45,2005-09-27 21:40:31.110000+00:00,2005-09-28 08:31:31.110000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_102,channel_46,2005-09-27 21:40:31.110000+00:00,2005-09-28 08:31:31.110000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_103,channel_41,2005-10-22 09:13:22.107000+00:00,2005-10-22 19:31:22.107000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_103,channel_42,2005-10-22 09:13:22.107000+00:00,2005-10-22 19:31:22.107000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_103,channel_43,2005-10-22 09:13:22.107000+00:00,2005-10-22 19:31:22.107000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_103,channel_44,2005-10-22 09:13:22.107000+00:00,2005-10-22 19:31:22.107000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_103,channel_45,2005-10-22 09:13:22.107000+00:00,2005-10-22 19:31:22.107000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_103,channel_46,2005-10-22 09:13:22.107000+00:00,2005-10-22 19:31:22.107000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_104,channel_41,2005-12-22 16:41:52.098000+00:00,2005-12-22 16:45:52.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_41,2005-12-22 17:03:22.098000+00:00,2005-12-22 17:03:22.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_41,2005-12-22 17:04:22.098000+00:00,2005-12-22 17:04:22.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_42,2005-12-22 16:41:52.098000+00:00,2005-12-22 16:45:52.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_42,2005-12-22 17:03:22.098000+00:00,2005-12-22 17:03:22.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_42,2005-12-22 17:04:22.098000+00:00,2005-12-22 17:04:22.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_43,2005-12-22 16:41:52.098000+00:00,2005-12-22 16:45:52.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_43,2005-12-22 17:03:22.098000+00:00,2005-12-22 17:03:22.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_43,2005-12-22 17:04:22.098000+00:00,2005-12-22 17:04:22.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_44,2005-12-22 16:41:52.098000+00:00,2005-12-22 16:45:52.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_44,2005-12-22 17:03:22.098000+00:00,2005-12-22 17:03:22.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_44,2005-12-22 17:04:22.098000+00:00,2005-12-22 17:04:22.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_45,2005-12-22 16:41:52.098000+00:00,2005-12-22 16:45:52.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_45,2005-12-22 17:03:22.098000+00:00,2005-12-22 17:03:22.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_45,2005-12-22 17:04:22.098000+00:00,2005-12-22 17:04:22.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_46,2005-12-22 16:21:22.098000+00:00,2005-12-22 16:22:22.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_46,2005-12-22 16:41:52.098000+00:00,2005-12-22 16:45:52.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_46,2005-12-22 17:03:22.098000+00:00,2005-12-22 17:03:22.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_46,2005-12-22 17:04:22.098000+00:00,2005-12-22 17:04:22.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_104,channel_46,2005-12-22 23:41:52.098000+00:00,2005-12-22 23:52:52.098000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_106,channel_41,2006-04-28 02:28:19.083000+00:00,2006-04-28 02:31:19.083000+00:00,class_14,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_106,channel_41,2006-04-28 05:40:49.083000+00:00,2006-04-28 05:46:19.083000+00:00,class_14,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_106,channel_41,2006-04-28 06:31:49.083000+00:00,2006-04-28 06:33:49.083000+00:00,class_14,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_106,channel_42,2006-04-28 02:28:19.083000+00:00,2006-04-28 02:31:19.083000+00:00,class_14,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_106,channel_42,2006-04-28 05:40:49.083000+00:00,2006-04-28 05:45:19.083000+00:00,class_14,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_106,channel_42,2006-04-28 06:31:49.083000+00:00,2006-04-28 06:33:49.083000+00:00,class_14,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_106,channel_43,2006-04-28 02:28:19.083000+00:00,2006-04-28 02:31:19.083000+00:00,class_14,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_106,channel_43,2006-04-28 05:40:49.083000+00:00,2006-04-28 05:47:19.083000+00:00,class_14,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_106,channel_43,2006-04-28 06:31:49.083000+00:00,2006-04-28 06:33:49.083000+00:00,class_14,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_106,channel_44,2006-04-28 02:28:19.083000+00:00,2006-04-28 02:31:19.083000+00:00,class_14,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_106,channel_44,2006-04-28 05:40:19.083000+00:00,2006-04-28 05:46:19.083000+00:00,class_14,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_106,channel_44,2006-04-28 06:31:49.083000+00:00,2006-04-28 06:33:49.083000+00:00,class_14,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_106,channel_45,2006-04-28 02:28:19.083000+00:00,2006-04-28 02:31:19.083000+00:00,class_14,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_106,channel_45,2006-04-28 05:40:49.083000+00:00,2006-04-28 05:46:19.083000+00:00,class_14,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_106,channel_45,2006-04-28 06:31:49.083000+00:00,2006-04-28 06:33:49.083000+00:00,class_14,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_106,channel_46,2006-04-28 02:29:19.083000+00:00,2006-04-28 02:32:19.083000+00:00,class_14,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_106,channel_46,2006-04-28 05:40:49.083000+00:00,2006-04-28 05:46:19.083000+00:00,class_14,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_106,channel_46,2006-04-28 06:31:49.083000+00:00,2006-04-28 06:33:49.083000+00:00,class_14,subclass_2,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_107,channel_41,2006-04-22 06:45:39.171000+00:00,2006-04-22 06:45:49.083000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_107,channel_42,2006-04-22 06:45:39.171000+00:00,2006-04-22 06:45:49.083000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_107,channel_43,2006-04-22 06:45:39.171000+00:00,2006-04-22 06:45:49.083000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_107,channel_44,2006-04-22 06:45:39.171000+00:00,2006-04-22 06:45:49.083000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_107,channel_45,2006-04-22 06:45:39.171000+00:00,2006-04-22 06:45:49.083000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_107,channel_46,2006-04-22 06:45:39.171000+00:00,2006-04-22 06:45:49.083000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_109,channel_41,2006-09-25 19:55:42.150000+00:00,2006-09-25 19:55:49.062000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,fit,False
+id_109,channel_42,2006-09-25 19:55:42.150000+00:00,2006-09-25 19:55:49.062000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,fit,False
+id_109,channel_43,2006-09-25 19:55:42.150000+00:00,2006-09-25 19:55:49.062000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,fit,False
+id_109,channel_44,2006-09-25 19:55:42.150000+00:00,2006-09-25 19:55:49.062000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,fit,False
+id_109,channel_45,2006-09-25 19:55:42.150000+00:00,2006-09-25 19:55:49.062000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,fit,False
+id_109,channel_46,2006-09-25 19:55:42.150000+00:00,2006-09-25 19:55:49.062000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,fit,False
+id_110,channel_41,2006-11-08 18:01:45.144000+00:00,2006-11-08 18:01:49.056000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,calibration,False
+id_110,channel_42,2006-11-08 18:01:45.144000+00:00,2006-11-08 18:01:49.056000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,calibration,False
+id_110,channel_43,2006-11-08 18:01:45.144000+00:00,2006-11-08 18:01:49.056000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,calibration,False
+id_110,channel_44,2006-11-08 18:01:45.144000+00:00,2006-11-08 18:01:49.056000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,calibration,False
+id_110,channel_45,2006-11-08 18:01:45.144000+00:00,2006-11-08 18:01:49.056000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,calibration,False
+id_110,channel_46,2006-11-08 18:01:45.144000+00:00,2006-11-08 18:01:49.056000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,calibration,False
+id_112,channel_41,2006-11-26 12:24:19.053000+00:00,2006-11-26 12:42:49.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_41,2006-11-26 12:59:19.053000+00:00,2006-11-26 12:59:19.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_41,2006-11-26 13:00:49.053000+00:00,2006-11-26 13:01:19.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_41,2006-11-26 14:01:19.053000+00:00,2006-11-27 02:35:19.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_42,2006-11-26 12:35:19.053000+00:00,2006-11-26 12:42:49.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_42,2006-11-26 12:59:19.053000+00:00,2006-11-26 12:59:19.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_42,2006-11-26 13:00:49.053000+00:00,2006-11-26 13:01:19.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_42,2006-11-26 13:57:49.053000+00:00,2006-11-27 02:27:49.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_43,2006-11-26 12:35:19.053000+00:00,2006-11-26 12:42:49.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_43,2006-11-26 12:59:19.053000+00:00,2006-11-26 12:59:19.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_43,2006-11-26 13:00:49.053000+00:00,2006-11-26 13:01:19.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_43,2006-11-26 14:07:49.053000+00:00,2006-11-27 02:37:19.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_44,2006-11-26 12:23:49.053000+00:00,2006-11-26 12:42:49.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_44,2006-11-26 12:59:19.053000+00:00,2006-11-26 12:59:19.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_44,2006-11-26 13:00:49.053000+00:00,2006-11-26 13:01:19.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_44,2006-11-26 14:15:19.053000+00:00,2006-11-27 02:33:19.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_45,2006-11-26 12:24:49.053000+00:00,2006-11-26 12:42:49.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_45,2006-11-26 12:59:19.053000+00:00,2006-11-26 12:59:19.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_45,2006-11-26 13:00:49.053000+00:00,2006-11-26 13:01:19.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_45,2006-11-26 14:06:49.053000+00:00,2006-11-27 02:33:49.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_112,channel_46,2006-11-26 14:05:49.053000+00:00,2006-11-27 02:34:19.053000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,calibration,False
+id_114,channel_41,2006-12-10 15:10:39.141000+00:00,2006-12-10 15:10:49.053000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,calibration,False
+id_114,channel_42,2006-12-10 15:10:39.141000+00:00,2006-12-10 15:10:49.053000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,calibration,False
+id_114,channel_43,2006-12-10 15:10:39.141000+00:00,2006-12-10 15:10:49.053000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,calibration,False
+id_114,channel_44,2006-12-10 15:10:39.141000+00:00,2006-12-10 15:10:49.053000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,calibration,False
+id_114,channel_45,2006-12-10 15:10:39.141000+00:00,2006-12-10 15:10:49.053000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,calibration,False
+id_114,channel_46,2006-12-10 15:10:39.141000+00:00,2006-12-10 15:10:49.053000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,calibration,False
+id_116,channel_41,2007-04-14 08:14:16.035000+00:00,2007-04-20 07:02:25.035000+00:00,class_14,subclass_3,Anomaly,Multivariate,Global,Subsequence,test,False
+id_116,channel_42,2007-04-14 08:14:16.035000+00:00,2007-04-20 07:02:25.035000+00:00,class_14,subclass_3,Anomaly,Multivariate,Global,Subsequence,test,False
+id_116,channel_43,2007-04-14 08:14:16.035000+00:00,2007-04-20 07:02:25.035000+00:00,class_14,subclass_3,Anomaly,Multivariate,Global,Subsequence,test,False
+id_116,channel_44,2007-04-14 08:14:16.035000+00:00,2007-04-20 07:02:25.035000+00:00,class_14,subclass_3,Anomaly,Multivariate,Global,Subsequence,test,False
+id_116,channel_45,2007-04-14 08:14:16.035000+00:00,2007-04-20 07:02:25.035000+00:00,class_14,subclass_3,Anomaly,Multivariate,Global,Subsequence,test,False
+id_116,channel_46,2007-04-14 08:14:16.035000+00:00,2007-04-20 07:02:25.035000+00:00,class_14,subclass_3,Anomaly,Multivariate,Global,Subsequence,test,False
+id_117,channel_41,2007-05-10 07:12:55.032000+00:00,2007-05-10 07:19:55.032000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_117,channel_41,2007-05-10 07:37:25.032000+00:00,2007-05-10 07:37:25.032000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_117,channel_41,2007-05-10 12:13:55.032000+00:00,2007-05-10 13:45:55.032000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_117,channel_42,2007-05-10 07:12:55.032000+00:00,2007-05-10 07:19:25.032000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_117,channel_42,2007-05-10 07:37:25.032000+00:00,2007-05-10 07:37:25.032000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_117,channel_42,2007-05-10 12:13:55.032000+00:00,2007-05-10 13:45:55.032000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_117,channel_43,2007-05-10 07:12:25.032000+00:00,2007-05-10 07:19:55.032000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_117,channel_43,2007-05-10 07:37:25.032000+00:00,2007-05-10 07:37:25.032000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_117,channel_43,2007-05-10 12:13:55.032000+00:00,2007-05-10 13:45:55.032000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_117,channel_44,2007-05-10 07:11:55.032000+00:00,2007-05-10 07:19:55.032000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_117,channel_44,2007-05-10 07:37:25.032000+00:00,2007-05-10 07:37:25.032000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_117,channel_44,2007-05-10 12:13:55.032000+00:00,2007-05-10 13:45:55.032000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_117,channel_45,2007-05-10 07:12:55.032000+00:00,2007-05-10 07:19:55.032000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_117,channel_45,2007-05-10 07:37:25.032000+00:00,2007-05-10 07:37:25.032000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_117,channel_45,2007-05-10 12:13:55.032000+00:00,2007-05-10 13:45:55.032000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_117,channel_46,2007-05-10 07:12:25.032000+00:00,2007-05-10 07:19:55.032000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_117,channel_46,2007-05-10 07:37:25.032000+00:00,2007-05-10 07:37:25.032000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_117,channel_46,2007-05-10 12:13:55.032000+00:00,2007-05-10 13:45:55.032000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_118,channel_41,2007-05-22 05:30:06.120000+00:00,2007-05-22 05:30:06.120000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_118,channel_42,2007-05-22 05:30:06.120000+00:00,2007-05-22 05:30:06.120000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_118,channel_43,2007-05-22 05:30:06.120000+00:00,2007-05-22 05:30:06.120000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_118,channel_44,2007-05-22 05:30:06.120000+00:00,2007-05-22 05:30:06.120000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_118,channel_45,2007-05-22 05:30:06.120000+00:00,2007-05-22 05:30:06.120000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_118,channel_46,2007-05-22 05:30:06.120000+00:00,2007-05-22 05:30:06.120000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_121,channel_41,2007-09-25 22:59:09.099000+00:00,2007-09-25 22:59:09.099000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_121,channel_42,2007-09-25 22:59:09.099000+00:00,2007-09-25 22:59:09.099000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_121,channel_43,2007-09-25 22:59:09.099000+00:00,2007-09-25 22:59:09.099000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_121,channel_44,2007-09-25 22:59:09.099000+00:00,2007-09-25 22:59:09.099000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_121,channel_45,2007-09-25 22:59:09.099000+00:00,2007-09-25 22:59:09.099000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_121,channel_46,2007-09-25 22:59:09.099000+00:00,2007-09-25 22:59:09.099000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_122,channel_41,2007-09-29 11:58:42.099000+00:00,2007-09-29 11:58:55.011000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_122,channel_42,2007-09-29 11:58:42.099000+00:00,2007-09-29 11:58:55.011000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_122,channel_43,2007-09-29 11:58:42.099000+00:00,2007-09-29 11:58:55.011000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_122,channel_44,2007-09-29 11:58:42.099000+00:00,2007-09-29 11:58:55.011000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_122,channel_45,2007-09-29 11:58:42.099000+00:00,2007-09-29 11:58:55.011000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_122,channel_46,2007-09-29 11:58:42.099000+00:00,2007-09-29 11:58:55.011000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_123,channel_41,2007-10-07 00:31:55.011000+00:00,2007-10-07 03:35:55.011000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_123,channel_42,2007-10-07 00:31:55.011000+00:00,2007-10-07 03:35:55.011000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_123,channel_43,2007-10-07 00:31:55.011000+00:00,2007-10-07 03:35:55.011000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_123,channel_44,2007-10-07 00:31:55.011000+00:00,2007-10-07 03:35:55.011000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_123,channel_45,2007-10-07 00:31:55.011000+00:00,2007-10-07 03:35:55.011000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_123,channel_46,2007-10-07 00:31:55.011000+00:00,2007-10-07 03:35:55.011000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_124,channel_41,2007-10-26 18:59:42.093000+00:00,2007-10-26 18:59:55.008000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_124,channel_42,2007-10-26 18:59:42.093000+00:00,2007-10-26 18:59:55.008000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_124,channel_43,2007-10-26 18:59:42.093000+00:00,2007-10-26 18:59:55.008000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_124,channel_44,2007-10-26 18:59:42.093000+00:00,2007-10-26 18:59:55.008000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_124,channel_45,2007-10-26 18:59:42.093000+00:00,2007-10-26 18:59:55.008000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_124,channel_46,2007-10-26 18:59:42.093000+00:00,2007-10-26 18:59:55.008000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_125,channel_41,2007-12-27 07:27:54.999000+00:00,2007-12-28 05:03:24.999000+00:00,class_2,subclass_3,Rare Event,Multivariate,Global,Subsequence,test,False
+id_125,channel_42,2007-12-27 07:27:54.999000+00:00,2007-12-28 05:03:24.999000+00:00,class_2,subclass_3,Rare Event,Multivariate,Global,Subsequence,test,False
+id_125,channel_43,2007-12-27 07:27:54.999000+00:00,2007-12-28 05:03:24.999000+00:00,class_2,subclass_3,Rare Event,Multivariate,Global,Subsequence,test,False
+id_125,channel_44,2007-12-27 07:27:54.999000+00:00,2007-12-28 05:03:24.999000+00:00,class_2,subclass_3,Rare Event,Multivariate,Global,Subsequence,test,False
+id_125,channel_45,2007-12-27 07:27:54.999000+00:00,2007-12-28 05:03:24.999000+00:00,class_2,subclass_3,Rare Event,Multivariate,Global,Subsequence,test,False
+id_125,channel_46,2007-12-27 07:27:54.999000+00:00,2007-12-28 05:03:24.999000+00:00,class_2,subclass_3,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_41,2008-05-25 19:31:54.978000+00:00,2008-05-25 19:35:54.978000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_41,2008-05-25 20:03:54.978000+00:00,2008-05-25 20:04:24.978000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_41,2008-05-25 20:08:24.978000+00:00,2008-05-25 20:14:54.978000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_41,2008-05-25 20:26:24.978000+00:00,2008-05-25 20:26:24.978000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_41,2008-05-25 20:27:54.978000+00:00,2008-05-25 20:27:54.978000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_42,2008-05-25 20:04:24.978000+00:00,2008-05-25 20:04:54.978000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_42,2008-05-25 20:26:24.978000+00:00,2008-05-25 20:26:24.978000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_43,2008-05-25 20:03:54.978000+00:00,2008-05-25 20:04:24.978000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_43,2008-05-25 20:08:24.978000+00:00,2008-05-25 20:14:54.978000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_43,2008-05-25 20:26:24.978000+00:00,2008-05-25 20:26:47.478000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_43,2008-05-25 20:27:54.978000+00:00,2008-05-25 20:27:54.978000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_44,2008-05-25 20:03:54.978000+00:00,2008-05-25 20:04:24.978000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_44,2008-05-25 20:09:24.978000+00:00,2008-05-25 20:15:24.978000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_44,2008-05-25 20:26:24.978000+00:00,2008-05-25 20:26:24.978000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_44,2008-05-25 20:27:54.978000+00:00,2008-05-25 20:27:54.978000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_45,2008-05-25 20:03:54.978000+00:00,2008-05-25 20:04:24.978000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_45,2008-05-25 20:26:24.978000+00:00,2008-05-25 20:26:24.978000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_46,2008-05-25 20:03:54.978000+00:00,2008-05-25 20:04:24.978000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_128,channel_46,2008-05-25 20:26:24.978000+00:00,2008-05-25 20:26:47.478000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_129,channel_41,2008-07-24 21:43:18.057000+00:00,2008-07-24 21:43:24.969000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_129,channel_42,2008-07-24 21:43:18.057000+00:00,2008-07-24 21:43:24.969000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_129,channel_43,2008-07-24 21:43:18.057000+00:00,2008-07-24 21:43:24.969000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_129,channel_44,2008-07-24 21:43:18.057000+00:00,2008-07-24 21:43:24.969000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_129,channel_45,2008-07-24 21:43:18.057000+00:00,2008-07-24 21:43:24.969000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_129,channel_46,2008-07-24 21:43:18.057000+00:00,2008-07-24 21:43:24.969000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_130,channel_41,2008-08-16 09:05:54.051000+00:00,2008-08-16 09:05:54.966000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_130,channel_42,2008-08-16 09:05:54.051000+00:00,2008-08-16 09:05:54.966000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_130,channel_43,2008-08-16 09:05:54.051000+00:00,2008-08-16 09:05:54.966000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_130,channel_44,2008-08-16 09:05:54.051000+00:00,2008-08-16 09:05:54.966000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_130,channel_45,2008-08-16 09:05:54.051000+00:00,2008-08-16 09:05:54.966000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_130,channel_46,2008-08-16 09:05:54.051000+00:00,2008-08-16 09:05:54.966000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_132,channel_41,2009-01-23 19:26:24.942000+00:00,2009-01-23 19:26:27.030000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_132,channel_42,2009-01-23 19:26:24.942000+00:00,2009-01-23 19:26:27.030000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_132,channel_43,2009-01-23 19:26:24.942000+00:00,2009-01-23 19:26:27.030000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_132,channel_44,2009-01-23 19:26:24.942000+00:00,2009-01-23 19:26:27.030000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_132,channel_45,2009-01-23 19:26:24.942000+00:00,2009-01-23 19:26:27.030000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_132,channel_46,2009-01-23 19:26:24.942000+00:00,2009-01-23 19:26:27.030000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_133,channel_41,2009-03-13 03:10:54.936000+00:00,2009-03-13 03:11:24.936000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_133,channel_41,2009-03-13 03:30:54.936000+00:00,2009-03-13 03:34:54.936000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_133,channel_42,2009-03-13 03:10:54.936000+00:00,2009-03-13 03:11:24.936000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_133,channel_42,2009-03-13 03:30:54.936000+00:00,2009-03-13 03:34:54.936000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_133,channel_43,2009-03-13 03:10:54.936000+00:00,2009-03-13 03:11:24.936000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_133,channel_43,2009-03-13 03:30:54.936000+00:00,2009-03-13 03:34:54.936000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_133,channel_44,2009-03-13 03:10:54.936000+00:00,2009-03-13 03:11:24.936000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_133,channel_44,2009-03-13 03:30:54.936000+00:00,2009-03-13 03:34:54.936000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_133,channel_45,2009-03-13 03:10:54.936000+00:00,2009-03-13 03:11:24.936000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_133,channel_45,2009-03-13 03:30:54.936000+00:00,2009-03-13 03:34:54.936000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_133,channel_46,2009-03-13 03:10:54.936000+00:00,2009-03-13 03:11:24.936000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_133,channel_46,2009-03-13 03:30:54.936000+00:00,2009-03-13 03:34:54.936000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_134,channel_41,2009-05-25 13:15:57.924000+00:00,2009-06-08 07:13:39.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_41,2009-06-10 11:46:39.921000+00:00,2009-06-10 23:27:02.421000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_41,2009-06-19 15:19:39.921000+00:00,2009-06-19 17:25:39.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_41,2009-06-22 21:47:09.921000+00:00,2009-06-22 21:57:09.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_42,2009-05-25 13:15:57.924000+00:00,2009-06-08 07:13:39.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_42,2009-06-10 11:46:39.921000+00:00,2009-06-10 23:27:02.421000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_42,2009-06-19 15:19:39.921000+00:00,2009-06-19 17:25:39.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_42,2009-06-22 21:47:09.921000+00:00,2009-06-22 21:57:09.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_43,2009-05-25 13:15:57.924000+00:00,2009-06-08 07:13:39.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_43,2009-06-10 11:46:39.921000+00:00,2009-06-10 23:27:02.421000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_43,2009-06-19 15:19:39.921000+00:00,2009-06-19 17:25:39.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_43,2009-06-22 21:47:09.921000+00:00,2009-06-22 21:57:09.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_44,2009-05-25 13:15:57.924000+00:00,2009-06-08 07:13:39.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_44,2009-06-10 11:46:39.921000+00:00,2009-06-10 23:27:02.421000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_44,2009-06-19 15:19:39.921000+00:00,2009-06-19 17:25:39.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_44,2009-06-22 21:47:09.921000+00:00,2009-06-22 21:57:09.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_44,2009-06-22 22:09:09.921000+00:00,2009-06-22 22:14:39.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_45,2009-05-25 13:15:57.924000+00:00,2009-06-08 07:13:39.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_45,2009-06-10 11:46:39.921000+00:00,2009-06-10 23:27:02.421000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_45,2009-06-19 15:19:39.921000+00:00,2009-06-19 17:25:39.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_45,2009-06-22 21:47:09.921000+00:00,2009-06-22 21:57:09.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_46,2009-05-25 13:15:57.924000+00:00,2009-06-08 07:13:39.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_46,2009-06-10 11:46:39.921000+00:00,2009-06-10 23:27:02.421000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_46,2009-06-19 15:19:39.921000+00:00,2009-06-19 17:25:39.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_134,channel_46,2009-06-22 21:47:09.921000+00:00,2009-06-22 21:57:09.921000+00:00,class_14,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_136,channel_41,2009-07-16 20:01:09.915000+00:00,2009-07-16 20:14:39.915000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_136,channel_41,2009-07-16 20:28:39.915000+00:00,2009-07-16 20:30:09.915000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_136,channel_42,2009-07-16 20:01:09.915000+00:00,2009-07-16 20:14:39.915000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_136,channel_42,2009-07-16 20:28:39.915000+00:00,2009-07-16 20:30:09.915000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_136,channel_43,2009-07-16 20:01:09.915000+00:00,2009-07-16 20:14:39.915000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_136,channel_43,2009-07-16 20:28:39.915000+00:00,2009-07-16 20:30:09.915000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_136,channel_44,2009-07-16 20:01:09.915000+00:00,2009-07-16 20:14:39.915000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_136,channel_44,2009-07-16 20:28:39.915000+00:00,2009-07-16 20:30:09.915000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_136,channel_45,2009-07-16 20:01:09.915000+00:00,2009-07-16 20:14:39.915000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_136,channel_45,2009-07-16 20:28:39.915000+00:00,2009-07-16 20:30:09.915000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_136,channel_46,2009-07-16 20:01:09.915000+00:00,2009-07-16 20:14:39.915000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_136,channel_46,2009-07-16 20:28:39.915000+00:00,2009-07-16 20:30:09.915000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_138,channel_41,2009-10-13 06:40:09.903000+00:00,2009-10-13 21:33:09.903000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_138,channel_42,2009-10-13 06:40:09.903000+00:00,2009-10-13 21:33:09.903000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_138,channel_43,2009-10-13 06:40:09.903000+00:00,2009-10-13 21:33:09.903000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_138,channel_44,2009-10-13 06:40:09.903000+00:00,2009-10-13 21:33:09.903000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_138,channel_45,2009-10-13 06:40:09.903000+00:00,2009-10-13 21:33:09.903000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_138,channel_46,2009-10-13 06:40:09.903000+00:00,2009-10-13 21:33:09.903000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_139,channel_41,2009-12-10 13:11:39.894000+00:00,2009-12-10 13:30:39.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_41,2009-12-10 13:37:02.394000+00:00,2009-12-10 13:37:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_41,2009-12-10 13:39:09.894000+00:00,2009-12-10 13:39:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_41,2009-12-10 13:44:09.894000+00:00,2009-12-10 13:44:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_42,2009-12-10 13:14:39.894000+00:00,2009-12-10 13:30:39.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_42,2009-12-10 13:37:09.894000+00:00,2009-12-10 13:37:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_42,2009-12-10 13:39:09.894000+00:00,2009-12-10 13:39:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_42,2009-12-10 13:44:09.894000+00:00,2009-12-10 13:44:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_43,2009-12-10 13:16:09.894000+00:00,2009-12-10 13:19:39.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_43,2009-12-10 13:37:09.894000+00:00,2009-12-10 13:37:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_43,2009-12-10 13:39:09.894000+00:00,2009-12-10 13:39:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_43,2009-12-10 13:44:09.894000+00:00,2009-12-10 13:44:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_44,2009-12-10 13:17:09.894000+00:00,2009-12-10 13:17:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_44,2009-12-10 13:37:02.394000+00:00,2009-12-10 13:37:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_44,2009-12-10 13:39:09.894000+00:00,2009-12-10 13:39:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_44,2009-12-10 13:44:09.894000+00:00,2009-12-10 13:44:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_45,2009-12-10 13:16:09.894000+00:00,2009-12-10 13:31:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_45,2009-12-10 13:37:09.894000+00:00,2009-12-10 13:37:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_45,2009-12-10 13:39:09.894000+00:00,2009-12-10 13:39:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_45,2009-12-10 13:44:09.894000+00:00,2009-12-10 13:44:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_46,2009-12-10 13:11:39.894000+00:00,2009-12-10 13:30:39.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_46,2009-12-10 13:37:09.894000+00:00,2009-12-10 13:37:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_46,2009-12-10 13:39:09.894000+00:00,2009-12-10 13:39:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_139,channel_46,2009-12-10 13:44:09.894000+00:00,2009-12-10 13:44:09.894000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_140,channel_41,2010-03-22 01:06:59.967000+00:00,2010-03-22 01:07:09.879000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_140,channel_42,2010-03-22 01:06:59.967000+00:00,2010-03-22 01:07:09.879000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_140,channel_43,2010-03-22 01:06:59.967000+00:00,2010-03-22 01:07:09.879000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_140,channel_44,2010-03-22 01:06:59.967000+00:00,2010-03-22 01:07:09.879000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_140,channel_45,2010-03-22 01:06:59.967000+00:00,2010-03-22 01:07:09.879000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_140,channel_46,2010-03-22 01:06:59.967000+00:00,2010-03-22 01:07:09.879000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_142,channel_41,2010-04-22 01:18:53.964000+00:00,2010-04-22 01:18:53.964000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_142,channel_42,2010-04-22 01:18:53.964000+00:00,2010-04-22 01:18:53.964000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_142,channel_43,2010-04-22 01:18:53.964000+00:00,2010-04-22 01:18:53.964000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_142,channel_44,2010-04-22 01:18:53.964000+00:00,2010-04-22 01:18:53.964000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_142,channel_45,2010-04-22 01:18:53.964000+00:00,2010-04-22 01:18:53.964000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_142,channel_46,2010-04-22 01:18:53.964000+00:00,2010-04-22 01:18:53.964000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_145,channel_41,2010-05-19 00:47:09.873000+00:00,2010-05-21 05:17:27.870000+00:00,class_22,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_145,channel_42,2010-05-19 00:47:09.873000+00:00,2010-05-21 05:17:27.870000+00:00,class_22,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_145,channel_43,2010-05-19 00:47:09.873000+00:00,2010-05-21 05:17:27.870000+00:00,class_22,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_145,channel_44,2010-05-19 00:47:09.873000+00:00,2010-05-21 05:17:27.870000+00:00,class_22,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_145,channel_45,2010-05-19 00:47:39.873000+00:00,2010-05-21 05:17:27.870000+00:00,class_22,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_145,channel_46,2010-05-19 00:47:09.873000+00:00,2010-05-21 05:17:27.870000+00:00,class_22,subclass_4,Anomaly,Multivariate,Global,Subsequence,test,False
+id_147,channel_41,2010-08-18 22:31:39.858000+00:00,2010-08-18 22:34:09.858000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_147,channel_42,2010-08-18 22:31:39.858000+00:00,2010-08-18 22:34:09.858000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_147,channel_43,2010-08-18 22:31:39.858000+00:00,2010-08-18 22:34:09.858000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_147,channel_44,2010-08-18 22:31:39.858000+00:00,2010-08-18 22:34:09.858000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_147,channel_45,2010-08-18 22:31:39.858000+00:00,2010-08-18 22:34:09.858000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_147,channel_46,2010-08-18 22:31:39.858000+00:00,2010-08-18 22:34:09.858000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_149,channel_41,2010-09-07 02:23:09.855000+00:00,2010-09-07 02:23:11.943000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_149,channel_42,2010-09-07 02:23:09.855000+00:00,2010-09-07 02:23:11.943000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_149,channel_43,2010-09-07 02:23:09.855000+00:00,2010-09-07 02:23:11.943000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_149,channel_44,2010-09-07 02:23:09.855000+00:00,2010-09-07 02:23:11.943000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_149,channel_45,2010-09-07 02:23:09.855000+00:00,2010-09-07 02:23:11.943000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_149,channel_46,2010-09-07 02:23:09.855000+00:00,2010-09-07 02:23:11.943000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_150,channel_41,2010-10-26 17:25:39.846000+00:00,2010-10-26 17:25:44.934000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_150,channel_42,2010-10-26 17:25:39.846000+00:00,2010-10-26 17:25:44.934000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_150,channel_43,2010-10-26 17:25:39.846000+00:00,2010-10-26 17:25:44.934000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_150,channel_44,2010-10-26 17:25:39.846000+00:00,2010-10-26 17:25:44.934000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_150,channel_45,2010-10-26 17:25:39.846000+00:00,2010-10-26 17:25:44.934000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_150,channel_46,2010-10-26 17:25:39.846000+00:00,2010-10-26 17:25:44.934000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_151,channel_41,2000-02-10 01:31:46.347000+00:00,2000-02-10 01:35:16.347000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_151,channel_41,2000-02-10 15:58:16.347000+00:00,2000-02-10 20:25:16.347000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_151,channel_42,2000-02-10 01:31:46.347000+00:00,2000-02-10 01:35:16.347000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_151,channel_42,2000-02-10 15:42:46.347000+00:00,2000-02-10 20:23:46.347000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_151,channel_43,2000-02-10 01:31:46.347000+00:00,2000-02-10 01:35:16.347000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_151,channel_43,2000-02-10 01:52:46.347000+00:00,2000-02-10 01:52:46.347000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_151,channel_43,2000-02-10 01:54:46.347000+00:00,2000-02-10 01:54:46.347000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_151,channel_43,2000-02-10 15:41:16.347000+00:00,2000-02-10 20:25:16.347000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_151,channel_44,2000-02-10 01:31:16.347000+00:00,2000-02-10 01:35:16.347000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_151,channel_44,2000-02-10 15:10:46.347000+00:00,2000-02-10 20:33:16.347000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_151,channel_45,2000-02-10 01:31:46.347000+00:00,2000-02-10 01:35:16.347000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_151,channel_45,2000-02-10 15:41:08.847000+00:00,2000-02-10 20:25:16.347000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_151,channel_46,2000-02-10 01:31:46.347000+00:00,2000-02-10 01:35:16.347000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_151,channel_46,2000-02-10 15:41:08.847000+00:00,2000-02-10 20:11:46.347000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,fit,False
+id_153,channel_41,2011-01-28 22:30:09.831000+00:00,2011-01-28 22:35:09.831000+00:00,class_17,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_153,channel_42,2011-01-28 22:30:09.831000+00:00,2011-01-28 22:35:09.831000+00:00,class_17,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_153,channel_43,2011-01-28 22:30:09.831000+00:00,2011-01-28 22:34:39.831000+00:00,class_17,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_153,channel_44,2011-01-28 22:30:09.831000+00:00,2011-01-28 22:35:09.831000+00:00,class_17,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_153,channel_45,2011-01-28 22:30:09.831000+00:00,2011-01-28 22:35:09.831000+00:00,class_17,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_153,channel_46,2011-01-28 22:30:09.831000+00:00,2011-01-28 22:34:39.831000+00:00,class_17,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_154,channel_41,2011-02-23 19:41:39.828000+00:00,2011-02-24 02:13:39.828000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_154,channel_42,2011-02-23 19:41:39.828000+00:00,2011-02-24 02:13:39.828000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_154,channel_43,2011-02-23 19:41:39.828000+00:00,2011-02-24 02:13:39.828000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_154,channel_44,2011-02-23 19:41:39.828000+00:00,2011-02-24 02:13:39.828000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_154,channel_45,2011-02-23 19:41:39.828000+00:00,2011-02-24 02:13:39.828000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_154,channel_46,2011-02-23 19:41:09.828000+00:00,2011-02-24 02:13:39.828000+00:00,class_14,subclass_1,Rare Event,Multivariate,Global,Subsequence,test,False
+id_155,channel_41,2011-04-21 23:58:39.819000+00:00,2011-04-21 23:59:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_41,2011-04-22 00:17:39.819000+00:00,2011-04-22 00:19:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_41,2011-04-22 01:37:09.819000+00:00,2011-04-22 01:38:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_41,2011-04-24 03:55:09.819000+00:00,2011-04-24 03:57:09.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_41,2011-04-24 05:14:39.819000+00:00,2011-04-24 05:17:02.319000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_41,2011-04-24 06:03:09.819000+00:00,2011-04-24 06:05:09.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_42,2011-04-21 23:58:39.819000+00:00,2011-04-21 23:59:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_42,2011-04-22 00:17:39.819000+00:00,2011-04-22 00:19:09.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_42,2011-04-22 01:37:09.819000+00:00,2011-04-22 01:38:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_42,2011-04-24 03:55:09.819000+00:00,2011-04-24 03:57:09.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_42,2011-04-24 06:01:39.819000+00:00,2011-04-24 06:05:09.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_43,2011-04-21 23:58:39.819000+00:00,2011-04-21 23:59:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_43,2011-04-22 00:17:39.819000+00:00,2011-04-22 00:19:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_43,2011-04-22 01:37:09.819000+00:00,2011-04-22 01:38:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_43,2011-04-24 03:55:09.819000+00:00,2011-04-24 03:57:09.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_43,2011-04-24 05:14:39.819000+00:00,2011-04-24 05:16:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_43,2011-04-24 06:03:09.819000+00:00,2011-04-24 06:05:09.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_44,2011-04-21 23:58:39.819000+00:00,2011-04-21 23:59:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_44,2011-04-22 00:17:39.819000+00:00,2011-04-22 00:19:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_44,2011-04-22 01:37:09.819000+00:00,2011-04-22 01:38:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_44,2011-04-24 03:55:09.819000+00:00,2011-04-24 03:56:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_44,2011-04-24 05:14:39.819000+00:00,2011-04-24 05:16:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_44,2011-04-24 06:03:09.819000+00:00,2011-04-24 06:05:09.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_45,2011-04-21 23:58:39.819000+00:00,2011-04-21 23:59:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_45,2011-04-22 00:17:39.819000+00:00,2011-04-22 00:19:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_45,2011-04-22 01:37:09.819000+00:00,2011-04-22 01:38:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_45,2011-04-24 03:55:09.819000+00:00,2011-04-24 03:57:09.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_45,2011-04-24 05:14:39.819000+00:00,2011-04-24 05:16:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_45,2011-04-24 06:03:09.819000+00:00,2011-04-24 06:05:09.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_46,2011-04-21 23:58:39.819000+00:00,2011-04-21 23:59:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_46,2011-04-22 00:17:39.819000+00:00,2011-04-22 00:19:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_46,2011-04-22 01:37:09.819000+00:00,2011-04-22 01:38:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_46,2011-04-24 03:54:39.819000+00:00,2011-04-24 03:57:09.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_46,2011-04-24 05:14:39.819000+00:00,2011-04-24 05:16:39.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_155,channel_46,2011-04-24 06:03:09.819000+00:00,2011-04-24 06:05:09.819000+00:00,class_14,subclass_5,Rare Event,Multivariate,Local,Subsequence,test,False
+id_157,channel_41,2011-04-19 07:22:09.819000+00:00,2011-04-19 07:34:09.819000+00:00,class_17,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_157,channel_42,2011-04-19 07:09:39.819000+00:00,2011-04-19 07:34:39.819000+00:00,class_17,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_157,channel_43,2011-04-19 07:09:39.819000+00:00,2011-04-19 07:34:39.819000+00:00,class_17,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_157,channel_44,2011-04-19 07:22:09.819000+00:00,2011-04-19 07:35:09.819000+00:00,class_17,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_157,channel_45,2011-04-19 07:10:09.819000+00:00,2011-04-19 07:34:09.819000+00:00,class_17,subclass_1,Anomaly,Multivariate,Global,Subsequence,test,False
+id_159,channel_41,2011-06-09 03:00:39.813000+00:00,2011-06-09 03:13:39.813000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_159,channel_41,2011-06-09 03:24:09.813000+00:00,2011-06-09 03:24:09.813000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_159,channel_41,2011-06-09 03:25:39.813000+00:00,2011-06-09 03:25:39.813000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_159,channel_42,2011-06-09 03:00:39.813000+00:00,2011-06-09 03:14:39.813000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_159,channel_42,2011-06-09 03:24:09.813000+00:00,2011-06-09 03:24:09.813000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_159,channel_42,2011-06-09 03:25:39.813000+00:00,2011-06-09 03:25:39.813000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_159,channel_43,2011-06-09 02:57:09.813000+00:00,2011-06-09 03:08:09.813000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_159,channel_43,2011-06-09 03:24:09.813000+00:00,2011-06-09 03:24:09.813000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_159,channel_43,2011-06-09 03:25:39.813000+00:00,2011-06-09 03:25:39.813000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_159,channel_44,2011-06-09 03:00:39.813000+00:00,2011-06-09 03:12:09.813000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_159,channel_44,2011-06-09 03:24:09.813000+00:00,2011-06-09 03:24:09.813000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_159,channel_44,2011-06-09 03:25:39.813000+00:00,2011-06-09 03:25:39.813000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_159,channel_45,2011-06-09 03:00:39.813000+00:00,2011-06-09 03:16:39.813000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_159,channel_45,2011-06-09 03:24:09.813000+00:00,2011-06-09 03:24:09.813000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_159,channel_45,2011-06-09 03:25:39.813000+00:00,2011-06-09 03:25:39.813000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_159,channel_46,2011-06-09 03:00:39.813000+00:00,2011-06-09 03:14:09.813000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_159,channel_46,2011-06-09 03:24:09.813000+00:00,2011-06-09 03:24:09.813000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_159,channel_46,2011-06-09 03:25:39.813000+00:00,2011-06-09 03:25:39.813000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_160,channel_41,2011-08-12 19:57:32.889000+00:00,2011-08-12 19:57:39.801000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_160,channel_42,2011-08-12 19:57:32.889000+00:00,2011-08-12 19:57:39.801000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_160,channel_43,2011-08-12 19:57:32.889000+00:00,2011-08-12 19:57:39.801000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_160,channel_44,2011-08-12 19:57:32.889000+00:00,2011-08-12 19:57:39.801000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_160,channel_45,2011-08-12 19:57:32.889000+00:00,2011-08-12 19:57:39.801000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_160,channel_46,2011-08-12 19:57:32.889000+00:00,2011-08-12 19:57:39.801000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_164,channel_41,2011-11-24 17:17:39.786000+00:00,2011-11-24 17:21:09.786000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_164,channel_41,2011-11-24 17:39:09.786000+00:00,2011-11-24 17:39:39.786000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_164,channel_41,2011-11-24 17:40:39.786000+00:00,2011-11-24 17:41:09.786000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_164,channel_42,2011-11-24 17:17:39.786000+00:00,2011-11-24 17:21:09.786000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_164,channel_42,2011-11-24 17:39:09.786000+00:00,2011-11-24 17:41:09.786000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_164,channel_43,2011-11-24 17:17:39.786000+00:00,2011-11-24 17:21:09.786000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_164,channel_43,2011-11-24 17:39:09.786000+00:00,2011-11-24 17:41:09.786000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_164,channel_44,2011-11-24 17:17:39.786000+00:00,2011-11-24 17:21:09.786000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_164,channel_44,2011-11-24 17:39:09.786000+00:00,2011-11-24 17:41:09.786000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_164,channel_45,2011-11-24 17:17:39.786000+00:00,2011-11-24 17:21:09.786000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_164,channel_45,2011-11-24 17:39:09.786000+00:00,2011-11-24 17:41:09.786000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_164,channel_46,2011-11-24 17:17:39.786000+00:00,2011-11-24 17:21:09.786000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_164,channel_46,2011-11-24 17:39:09.786000+00:00,2011-11-24 17:41:09.786000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_165,channel_41,2011-12-28 04:02:39.780000+00:00,2011-12-28 04:02:47.868000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_165,channel_42,2011-12-28 04:02:39.780000+00:00,2011-12-28 04:02:47.868000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_165,channel_43,2011-12-28 04:02:39.780000+00:00,2011-12-28 04:02:47.868000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_165,channel_44,2011-12-28 04:02:39.780000+00:00,2011-12-28 04:02:47.868000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_165,channel_45,2011-12-28 04:02:39.780000+00:00,2011-12-28 04:02:47.868000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_165,channel_46,2011-12-28 04:02:39.780000+00:00,2011-12-28 04:02:47.868000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_166,channel_41,2012-01-07 03:42:26.865000+00:00,2012-01-07 03:42:39.777000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_166,channel_42,2012-01-07 03:42:26.865000+00:00,2012-01-07 03:42:39.777000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_166,channel_43,2012-01-07 03:42:26.865000+00:00,2012-01-07 03:42:39.777000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_166,channel_44,2012-01-07 03:42:26.865000+00:00,2012-01-07 03:42:39.777000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_166,channel_45,2012-01-07 03:42:26.865000+00:00,2012-01-07 03:42:39.777000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_166,channel_46,2012-01-07 03:42:26.865000+00:00,2012-01-07 03:42:39.777000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_167,channel_41,2000-03-19 06:01:28.344000+00:00,2000-03-20 23:13:58.344000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_167,channel_42,2000-03-19 06:01:28.344000+00:00,2000-03-20 23:13:58.344000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_167,channel_43,2000-03-19 06:01:28.344000+00:00,2000-03-20 23:13:58.344000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_167,channel_44,2000-03-19 06:01:28.344000+00:00,2000-03-20 23:13:58.344000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_167,channel_45,2000-03-19 06:01:28.344000+00:00,2000-03-20 23:13:58.344000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_167,channel_46,2000-03-19 06:01:28.344000+00:00,2000-03-20 23:13:58.344000+00:00,class_20,unknown,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_169,channel_41,2012-06-20 22:45:09.750000+00:00,2012-06-20 22:53:09.750000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_169,channel_42,2012-06-20 22:45:09.750000+00:00,2012-06-20 22:53:09.750000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_169,channel_43,2012-06-20 22:45:09.750000+00:00,2012-06-20 22:53:09.750000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_169,channel_44,2012-06-20 22:45:09.750000+00:00,2012-06-20 22:53:09.750000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_169,channel_45,2012-06-20 22:45:09.750000+00:00,2012-06-20 22:53:09.750000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_169,channel_46,2012-06-20 22:45:09.750000+00:00,2012-06-20 22:53:09.750000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_172,channel_41,2012-09-19 13:42:51+00:00,2012-09-19 13:43:09+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_172,channel_42,2012-09-19 13:42:51+00:00,2012-09-19 13:43:09+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_172,channel_43,2012-09-19 13:42:51+00:00,2012-09-19 13:43:09+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_172,channel_44,2012-09-19 13:42:51+00:00,2012-09-19 13:43:09+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_172,channel_45,2012-09-19 13:42:51+00:00,2012-09-19 13:43:09+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_172,channel_46,2012-09-19 13:42:51+00:00,2012-09-19 13:43:09+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Point,test,False
+id_174,channel_41,2012-10-04 15:18:09.735000+00:00,2012-10-04 16:12:39.735000+00:00,class_15,subclass_2,Rare Event,Multivariate,Local,Subsequence,test,False
+id_174,channel_42,2012-10-04 15:24:39.735000+00:00,2012-10-04 16:30:09.735000+00:00,class_15,subclass_2,Rare Event,Multivariate,Local,Subsequence,test,False
+id_174,channel_43,2012-10-04 15:43:39.735000+00:00,2012-10-04 16:32:09.735000+00:00,class_15,subclass_2,Rare Event,Multivariate,Local,Subsequence,test,False
+id_174,channel_44,2012-10-04 15:42:39.735000+00:00,2012-10-04 16:43:39.735000+00:00,class_15,subclass_2,Rare Event,Multivariate,Local,Subsequence,test,False
+id_174,channel_45,2012-10-04 15:28:09.735000+00:00,2012-10-04 16:28:39.735000+00:00,class_15,subclass_2,Rare Event,Multivariate,Local,Subsequence,test,False
+id_174,channel_46,2012-10-04 15:39:09.735000+00:00,2012-10-04 16:38:09.735000+00:00,class_15,subclass_2,Rare Event,Multivariate,Local,Subsequence,test,False
+id_175,channel_41,2012-12-06 12:45:09.723000+00:00,2012-12-06 12:47:09.723000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_175,channel_41,2012-12-06 13:05:39.723000+00:00,2012-12-06 13:09:09.723000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_175,channel_42,2012-12-06 12:45:09.723000+00:00,2012-12-06 12:47:09.723000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_175,channel_42,2012-12-06 13:05:39.723000+00:00,2012-12-06 13:09:09.723000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_175,channel_43,2012-12-06 12:45:09.723000+00:00,2012-12-06 12:47:09.723000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_175,channel_43,2012-12-06 13:05:39.723000+00:00,2012-12-06 13:09:09.723000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_175,channel_44,2012-12-06 12:45:09.723000+00:00,2012-12-06 12:47:09.723000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_175,channel_44,2012-12-06 13:05:39.723000+00:00,2012-12-06 13:09:09.723000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_175,channel_45,2012-12-06 12:45:09.723000+00:00,2012-12-06 12:47:09.723000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_175,channel_45,2012-12-06 13:05:39.723000+00:00,2012-12-06 13:09:09.723000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_175,channel_46,2012-12-06 12:45:09.723000+00:00,2012-12-06 12:47:09.723000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_175,channel_46,2012-12-06 13:05:39.723000+00:00,2012-12-06 13:09:09.723000+00:00,class_14,subclass_1,Rare Event,Multivariate,Local,Subsequence,test,False
+id_176,channel_41,2013-02-09 23:44:53.799000+00:00,2013-02-09 23:44:53.799000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_176,channel_42,2013-02-09 23:44:53.799000+00:00,2013-02-09 23:44:53.799000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_176,channel_43,2013-02-09 23:44:53.799000+00:00,2013-02-09 23:44:53.799000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_176,channel_44,2013-02-09 23:44:53.799000+00:00,2013-02-09 23:44:53.799000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_176,channel_45,2013-02-09 23:44:53.799000+00:00,2013-02-09 23:44:53.799000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_176,channel_46,2013-02-09 23:44:53.799000+00:00,2013-02-09 23:44:53.799000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_177,channel_41,2013-03-24 16:57:39.705000+00:00,2013-03-24 16:57:41.793000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_177,channel_42,2013-03-24 16:57:39.705000+00:00,2013-03-24 16:57:41.793000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_177,channel_43,2013-03-24 16:57:39.705000+00:00,2013-03-24 16:57:41.793000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_177,channel_44,2013-03-24 16:57:39.705000+00:00,2013-03-24 16:57:41.793000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_177,channel_45,2013-03-24 16:57:39.705000+00:00,2013-03-24 16:57:41.793000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_177,channel_46,2013-03-24 16:57:39.705000+00:00,2013-03-24 16:57:41.793000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_180,channel_41,2013-08-12 02:55:39.681000+00:00,2013-08-12 03:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_41,2013-08-12 05:55:39.681000+00:00,2013-08-12 06:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_41,2013-08-12 08:55:09.681000+00:00,2013-08-12 09:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_41,2013-08-12 11:55:09.681000+00:00,2013-08-12 12:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_41,2013-08-12 14:55:09.681000+00:00,2013-08-12 15:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_41,2013-08-12 17:55:09.681000+00:00,2013-08-12 18:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_41,2013-08-12 20:55:09.681000+00:00,2013-08-12 21:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_41,2013-08-12 23:55:09.681000+00:00,2013-08-13 00:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_41,2013-08-13 02:55:39.681000+00:00,2013-08-13 03:08:09.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_41,2013-08-13 21:05:09.681000+00:00,2013-08-13 21:07:02.181000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_41,2013-08-13 21:52:09.681000+00:00,2013-08-13 21:56:09.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_41,2013-08-14 18:59:39.681000+00:00,2013-08-15 02:04:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_42,2013-08-12 02:55:39.681000+00:00,2013-08-12 03:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_42,2013-08-12 05:55:39.681000+00:00,2013-08-12 06:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_42,2013-08-12 08:55:09.681000+00:00,2013-08-12 09:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_42,2013-08-12 11:55:09.681000+00:00,2013-08-12 12:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_42,2013-08-12 14:55:09.681000+00:00,2013-08-12 15:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_42,2013-08-12 17:55:09.681000+00:00,2013-08-12 18:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_42,2013-08-12 20:55:09.681000+00:00,2013-08-12 21:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_42,2013-08-12 23:55:09.681000+00:00,2013-08-13 00:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_42,2013-08-13 02:55:39.681000+00:00,2013-08-13 03:08:09.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_42,2013-08-13 21:05:09.681000+00:00,2013-08-13 21:07:02.181000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_42,2013-08-13 21:52:09.681000+00:00,2013-08-13 21:56:09.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_42,2013-08-14 18:50:39.681000+00:00,2013-08-15 02:04:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_43,2013-08-12 02:55:39.681000+00:00,2013-08-12 03:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_43,2013-08-12 05:55:39.681000+00:00,2013-08-12 06:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_43,2013-08-12 08:55:09.681000+00:00,2013-08-12 09:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_43,2013-08-12 11:55:09.681000+00:00,2013-08-12 12:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_43,2013-08-12 14:55:09.681000+00:00,2013-08-12 15:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_43,2013-08-12 17:55:09.681000+00:00,2013-08-12 18:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_43,2013-08-12 20:55:09.681000+00:00,2013-08-12 21:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_43,2013-08-12 23:55:09.681000+00:00,2013-08-13 00:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_43,2013-08-13 02:55:39.681000+00:00,2013-08-13 03:08:09.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_43,2013-08-13 21:05:09.681000+00:00,2013-08-13 21:07:02.181000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_43,2013-08-13 21:52:09.681000+00:00,2013-08-13 21:56:09.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_43,2013-08-14 18:59:39.681000+00:00,2013-08-15 02:04:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_44,2013-08-12 02:55:39.681000+00:00,2013-08-12 03:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_44,2013-08-12 05:55:39.681000+00:00,2013-08-12 06:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_44,2013-08-12 08:55:09.681000+00:00,2013-08-12 09:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_44,2013-08-12 11:55:09.681000+00:00,2013-08-12 12:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_44,2013-08-12 14:55:09.681000+00:00,2013-08-12 15:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_44,2013-08-12 17:55:09.681000+00:00,2013-08-12 18:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_44,2013-08-12 20:55:09.681000+00:00,2013-08-12 21:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_44,2013-08-12 23:55:09.681000+00:00,2013-08-13 00:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_44,2013-08-13 02:55:39.681000+00:00,2013-08-13 03:08:09.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_44,2013-08-13 21:05:09.681000+00:00,2013-08-13 21:07:02.181000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_44,2013-08-13 21:52:09.681000+00:00,2013-08-13 21:56:09.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_44,2013-08-14 19:07:02.181000+00:00,2013-08-15 02:04:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_45,2013-08-12 02:55:39.681000+00:00,2013-08-12 03:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_45,2013-08-12 05:55:39.681000+00:00,2013-08-12 06:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_45,2013-08-12 08:55:09.681000+00:00,2013-08-12 09:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_45,2013-08-12 11:55:09.681000+00:00,2013-08-12 12:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_45,2013-08-12 14:55:09.681000+00:00,2013-08-12 15:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_45,2013-08-12 17:55:09.681000+00:00,2013-08-12 18:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_45,2013-08-12 20:55:09.681000+00:00,2013-08-12 21:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_45,2013-08-12 23:55:09.681000+00:00,2013-08-13 00:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_45,2013-08-13 02:55:39.681000+00:00,2013-08-13 03:08:09.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_45,2013-08-13 21:05:09.681000+00:00,2013-08-13 21:07:02.181000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_45,2013-08-13 21:52:09.681000+00:00,2013-08-13 21:56:09.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_45,2013-08-14 18:59:39.681000+00:00,2013-08-15 02:04:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_46,2013-08-12 02:55:39.681000+00:00,2013-08-12 03:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_46,2013-08-12 05:55:39.681000+00:00,2013-08-12 06:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_46,2013-08-12 07:56:09.681000+00:00,2013-08-12 07:56:09.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_46,2013-08-12 08:55:09.681000+00:00,2013-08-12 09:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_46,2013-08-12 11:55:09.681000+00:00,2013-08-12 12:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_46,2013-08-12 14:55:09.681000+00:00,2013-08-12 15:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_46,2013-08-12 17:55:09.681000+00:00,2013-08-12 18:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_46,2013-08-12 20:15:09.681000+00:00,2013-08-12 20:15:09.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_46,2013-08-12 20:55:09.681000+00:00,2013-08-12 21:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_46,2013-08-12 23:55:09.681000+00:00,2013-08-13 00:11:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_46,2013-08-13 02:55:39.681000+00:00,2013-08-13 03:08:09.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_46,2013-08-13 21:05:09.681000+00:00,2013-08-13 21:07:02.181000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_46,2013-08-13 21:52:09.681000+00:00,2013-08-13 21:56:09.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_180,channel_46,2013-08-14 18:56:39.681000+00:00,2013-08-15 02:04:39.681000+00:00,class_2,subclass_4,Rare Event,Multivariate,Global,Subsequence,test,False
+id_182,channel_41,2013-09-12 02:00:39.675000+00:00,2013-09-12 02:02:09.675000+00:00,class_14,subclass_6,Rare Event,Multivariate,Local,Subsequence,test,False
+id_182,channel_41,2013-09-12 02:21:09.675000+00:00,2013-09-12 02:21:09.675000+00:00,class_14,subclass_6,Rare Event,Multivariate,Local,Subsequence,test,False
+id_182,channel_41,2013-09-12 02:22:09.675000+00:00,2013-09-12 02:22:39.675000+00:00,class_14,subclass_6,Rare Event,Multivariate,Local,Subsequence,test,False
+id_182,channel_42,2013-09-12 02:00:39.675000+00:00,2013-09-12 02:02:09.675000+00:00,class_14,subclass_6,Rare Event,Multivariate,Local,Subsequence,test,False
+id_182,channel_42,2013-09-12 02:22:09.675000+00:00,2013-09-12 02:22:39.675000+00:00,class_14,subclass_6,Rare Event,Multivariate,Local,Subsequence,test,False
+id_182,channel_43,2013-09-12 02:00:39.675000+00:00,2013-09-12 02:02:09.675000+00:00,class_14,subclass_6,Rare Event,Multivariate,Local,Subsequence,test,False
+id_182,channel_43,2013-09-12 02:21:09.675000+00:00,2013-09-12 02:21:09.675000+00:00,class_14,subclass_6,Rare Event,Multivariate,Local,Subsequence,test,False
+id_182,channel_43,2013-09-12 02:22:09.675000+00:00,2013-09-12 02:22:39.675000+00:00,class_14,subclass_6,Rare Event,Multivariate,Local,Subsequence,test,False
+id_182,channel_44,2013-09-12 02:00:39.675000+00:00,2013-09-12 02:02:09.675000+00:00,class_14,subclass_6,Rare Event,Multivariate,Local,Subsequence,test,False
+id_182,channel_44,2013-09-12 02:21:09.675000+00:00,2013-09-12 02:21:09.675000+00:00,class_14,subclass_6,Rare Event,Multivariate,Local,Subsequence,test,False
+id_182,channel_44,2013-09-12 02:22:09.675000+00:00,2013-09-12 02:22:39.675000+00:00,class_14,subclass_6,Rare Event,Multivariate,Local,Subsequence,test,False
+id_182,channel_45,2013-09-12 02:00:39.675000+00:00,2013-09-12 02:02:09.675000+00:00,class_14,subclass_6,Rare Event,Multivariate,Local,Subsequence,test,False
+id_182,channel_45,2013-09-12 02:21:09.675000+00:00,2013-09-12 02:21:09.675000+00:00,class_14,subclass_6,Rare Event,Multivariate,Local,Subsequence,test,False
+id_182,channel_45,2013-09-12 02:22:09.675000+00:00,2013-09-12 02:22:39.675000+00:00,class_14,subclass_6,Rare Event,Multivariate,Local,Subsequence,test,False
+id_182,channel_46,2013-09-12 02:00:39.675000+00:00,2013-09-12 02:02:09.675000+00:00,class_14,subclass_6,Rare Event,Multivariate,Local,Subsequence,test,False
+id_182,channel_46,2013-09-12 02:22:09.675000+00:00,2013-09-12 02:22:09.675000+00:00,class_14,subclass_6,Rare Event,Multivariate,Local,Subsequence,test,False
+id_183,channel_41,2013-09-05 18:32:23.763000+00:00,2013-09-05 18:32:23.763000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_183,channel_42,2013-09-05 18:32:23.763000+00:00,2013-09-05 18:32:23.763000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_183,channel_43,2013-09-05 18:32:23.763000+00:00,2013-09-05 18:32:23.763000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_183,channel_44,2013-09-05 18:32:23.763000+00:00,2013-09-05 18:32:23.763000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_183,channel_45,2013-09-05 18:32:23.763000+00:00,2013-09-05 18:32:23.763000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_183,channel_46,2013-09-05 18:32:23.763000+00:00,2013-09-05 18:32:23.763000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_184,channel_41,2013-10-01 01:13:39.672000+00:00,2013-10-01 01:13:44.760000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_184,channel_42,2013-10-01 01:13:39.672000+00:00,2013-10-01 01:13:44.760000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_184,channel_43,2013-10-01 01:13:39.672000+00:00,2013-10-01 01:13:44.760000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_184,channel_44,2013-10-01 01:13:39.672000+00:00,2013-10-01 01:13:44.760000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_184,channel_45,2013-10-01 01:13:39.672000+00:00,2013-10-01 01:13:44.760000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_184,channel_46,2013-10-01 01:13:39.672000+00:00,2013-10-01 01:13:44.760000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_185,channel_41,2000-04-23 15:15:58.341000+00:00,2000-04-25 14:18:28.341000+00:00,class_3,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_185,channel_42,2000-04-23 15:15:58.341000+00:00,2000-04-25 14:18:28.341000+00:00,class_3,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_185,channel_43,2000-04-23 15:15:58.341000+00:00,2000-04-25 14:18:28.341000+00:00,class_3,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_185,channel_44,2000-04-23 15:15:58.341000+00:00,2000-04-25 14:18:28.341000+00:00,class_3,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_185,channel_45,2000-04-23 15:15:58.341000+00:00,2000-04-25 14:18:28.341000+00:00,class_3,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_185,channel_46,2000-04-23 15:15:58.341000+00:00,2000-04-25 14:18:28.341000+00:00,class_3,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_186,channel_41,2013-11-11 05:27:23.754000+00:00,2013-11-11 05:27:23.754000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_186,channel_42,2013-11-11 05:27:23.754000+00:00,2013-11-11 05:27:23.754000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_186,channel_43,2013-11-11 05:27:23.754000+00:00,2013-11-11 05:27:23.754000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_186,channel_44,2013-11-11 05:27:23.754000+00:00,2013-11-11 05:27:23.754000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_186,channel_45,2013-11-11 05:27:23.754000+00:00,2013-11-11 05:27:23.754000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_186,channel_46,2013-11-11 05:27:23.754000+00:00,2013-11-11 05:27:23.754000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_187,channel_41,2013-11-19 14:57:17.751000+00:00,2013-11-19 14:57:17.751000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_187,channel_42,2013-11-19 14:57:17.751000+00:00,2013-11-19 14:57:17.751000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_187,channel_43,2013-11-19 14:57:17.751000+00:00,2013-11-19 14:57:17.751000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_187,channel_44,2013-11-19 14:57:17.751000+00:00,2013-11-19 14:57:17.751000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_187,channel_45,2013-11-19 14:57:17.751000+00:00,2013-11-19 14:57:17.751000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_187,channel_46,2013-11-19 14:57:17.751000+00:00,2013-11-19 14:57:17.751000+00:00,class_3,subclass_2,Anomaly,Multivariate,Global,Subsequence,test,False
+id_193,channel_41,2000-06-25 00:51:28.332000+00:00,2000-06-25 03:07:28.332000+00:00,class_22,subclass_3,Anomaly,Multivariate,Local,Subsequence,fit,False
+id_193,channel_42,2000-06-25 00:50:58.332000+00:00,2000-06-25 03:06:28.332000+00:00,class_22,subclass_3,Anomaly,Multivariate,Local,Subsequence,fit,False
+id_193,channel_43,2000-06-25 00:46:58.332000+00:00,2000-06-25 03:07:28.332000+00:00,class_22,subclass_3,Anomaly,Multivariate,Local,Subsequence,fit,False
+id_193,channel_44,2000-06-25 00:44:28.332000+00:00,2000-06-25 03:07:28.332000+00:00,class_22,subclass_3,Anomaly,Multivariate,Local,Subsequence,fit,False
+id_193,channel_45,2000-06-25 00:48:58.332000+00:00,2000-06-25 03:09:28.332000+00:00,class_22,subclass_3,Anomaly,Multivariate,Local,Subsequence,fit,False
+id_193,channel_46,2000-06-25 00:51:58.332000+00:00,2000-06-25 03:05:28.332000+00:00,class_22,subclass_3,Anomaly,Multivariate,Local,Subsequence,fit,False
+id_200,channel_41,2000-10-10 00:34:58.323000+00:00,2000-10-11 01:10:28.323000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_200,channel_42,2000-10-10 01:09:58.323000+00:00,2000-10-11 00:11:58.323000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_200,channel_43,2000-10-10 00:23:28.323000+00:00,2000-10-11 04:46:58.323000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_200,channel_44,2000-10-10 00:40:58.323000+00:00,2000-10-11 03:24:58.323000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_200,channel_45,2000-10-10 00:46:58.323000+00:00,2000-10-11 01:15:58.323000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False
+id_200,channel_46,2000-10-10 00:58:28.323000+00:00,2000-10-11 01:21:58.323000+00:00,class_15,subclass_1,Anomaly,Multivariate,Global,Subsequence,fit,False

@@ -1,0 +1,7 @@
+{
+  "parameters": 32338,
+  "training_seconds": 26.927466500000264,
+  "calibration_inference_seconds": 0.18441659999962212,
+  "evaluation_inference_seconds": 7.232789499999853,
+  "device": "cuda"
+}

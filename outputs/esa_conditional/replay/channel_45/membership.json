@@ -1,0 +1,11 @@
+{
+  "source": "outputs\\esa_input_adaptation\\replay\\channel_45",
+  "source_manifest_sha256": "096b1c9bfe3bc10cf86c69113b864cc4971a8f8cc09819316c4f9db24a601d40",
+  "fit_count": 16601,
+  "ordinary_normal_fit_count": 16000,
+  "calibration_count": 26484,
+  "evaluation_count": 736326,
+  "context_preparation_seconds": 5.5476554999999905,
+  "target_current_excluded": true,
+  "context_computed_once": true
+}

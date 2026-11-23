@@ -1,0 +1,82 @@
+{
+  "scope": "OPSSAT official training only, repeated exploratory development",
+  "completed_cells": 72,
+  "newly_trained": 54,
+  "reused_controls": 18,
+  "primary_policy": "normal_rank",
+  "primary_budget": 0.01,
+  "decisions": [
+    {
+      "mode": "dynamics",
+      "pauc_gain": 0.0018808103465733916,
+      "recall_gain": -0.011422637590861928,
+      "fpr_change": -0.0013096559378468434,
+      "full_recall_change": -0.05607476635514019,
+      "full_fpr_change": -0.004713898137871509,
+      "pauc_fold_wins": 1,
+      "eligible_for_followup": false
+    },
+    {
+      "mode": "gaps",
+      "pauc_gain": 0.007472854781165106,
+      "recall_gain": -0.011422637590861928,
+      "fpr_change": -0.0018337649525218772,
+      "full_recall_change": -0.05607476635514019,
+      "full_fpr_change": -0.0052380071525465425,
+      "pauc_fold_wins": 3,
+      "eligible_for_followup": false
+    },
+    {
+      "mode": "gaps_dynamics",
+      "pauc_gain": 0.007466484060976497,
+      "recall_gain": 0.00519210799584624,
+      "fpr_change": -0.0018337649525218998,
+      "full_recall_change": -0.039460020768432025,
+      "full_fpr_change": -0.005238007152546565,
+      "pauc_fold_wins": 2,
+      "eligible_for_followup": false
+    },
+    {
+      "mode": "stability",
+      "pauc_gain": 0.009497875066551642,
+      "recall_gain": 0.0353063343717549,
+      "fpr_change": 0.006289924774941422,
+      "full_recall_change": -0.009345794392523366,
+      "full_fpr_change": 0.002885682574916757,
+      "pauc_fold_wins": 2,
+      "eligible_for_followup": false
+    },
+    {
+      "mode": "stability_dynamics",
+      "pauc_gain": -0.00316132510447098,
+      "recall_gain": 0.04672897196261683,
+      "fpr_change": 0.006284991984215081,
+      "full_recall_change": 0.0020768431983385627,
+      "full_fpr_change": 0.002880749784190416,
+      "pauc_fold_wins": 1,
+      "eligible_for_followup": false
+    },
+    {
+      "mode": "stability_gaps",
+      "pauc_gain": 0.017317354941611796,
+      "recall_gain": 0.04257528556593981,
+      "fpr_change": 0.001046984831668523,
+      "full_recall_change": -0.0020768431983384517,
+      "full_fpr_change": -0.0023572573683561422,
+      "pauc_fold_wins": 3,
+      "eligible_for_followup": true
+    },
+    {
+      "mode": "stability_gaps_dynamics",
+      "pauc_gain": 0.009761101641614922,
+      "recall_gain": 0.044652128764278265,
+      "fpr_change": 0.0034042422000246653,
+      "full_recall_change": 0.0,
+      "full_fpr_change": 0.0,
+      "pauc_fold_wins": 3,
+      "eligible_for_followup": false
+    }
+  ],
+  "deployed": false,
+  "caution": "Balanced descriptive group effects include interactions; nine fold-seed runs are not independent datasets. No significance claims."
+}

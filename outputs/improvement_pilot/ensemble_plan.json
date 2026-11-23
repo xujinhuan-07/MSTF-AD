@@ -1,0 +1,24 @@
+{
+  "modes": [
+    "gate",
+    "concat",
+    "residual",
+    "auxiliary",
+    "ranked"
+  ],
+  "members": [
+    42,
+    43,
+    44
+  ],
+  "folds": [
+    0,
+    1,
+    2
+  ],
+  "normalization": "Per member: median and IQR of calibration normal scores; fall back to SD, then 1.",
+  "combination": "Equal-weight mean of normalized logits; calibrate ensemble thresholds on the same calibration set.",
+  "scope": "Exploratory, all five families, equal three-model inference cost. No official test and no selected subset of members.",
+  "script_sha256": "c6145d39faf64a549ea30bc5cc91fd8e8e3156cc5c0464991dc3a9bba672f977",
+  "created_utc": "2026-11-21T10:00:32.114880+00:00"
+}

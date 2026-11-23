@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitHub 仓库与完整实验材料说明</title>
+<style>body{font:16px/1.8 "Microsoft YaHei",sans-serif;color:#203340;max-width:980px;margin:40px auto;padding:0 24px}h1{font-size:28px}h2{font-size:22px}code{background:#eff3f6;padding:2px 5px;overflow-wrap:anywhere}li{margin:8px 0}table{border-collapse:collapse;width:100%}th,td{border:1px solid #ccd5dc;padding:12px;text-align:left}th{background:#eaf1f5}</style>
+<h1>GitHub 仓库与完整实验材料说明</h1>
+<p>GitHub 版本保留项目源码、页面、测试、实验指标与图表、演示模型，以及 OPSSAT-AD 数据和使用许可。大体积的 ESA 原始归档、部分实验中间数组和重放表通过单独获取或重新运行实验恢复。</p>
+<h2>仓库包含内容</h2>
+<ul><li>全部核心 Python 源码、网页、依赖清单和启动入口。</li><li>测试代码、双人分工、公开研究对照和答辩辅助材料。</li><li>OPSSAT-AD 原始 CSV、CPU 演示模型及预处理，四模块页面所需的实验 CSV 和图表。</li><li>ESA 事件标注、通道来源清单、下载与校验脚本，以及已完成的策略汇总。</li></ul>
+<h2>不进入普通 Git 历史的内容</h2>
+<table><tr><th>内容</th><th>处理方式</th></tr><tr><td>dist 下的完整 ZIP 和独立解压验收副本</td><td>本地保留；适合作为单独交付包。</td></tr><tr><td>ESA 六个通道 ZIP</td><td>从固定官方版本下载，使用既有脚本校验。</td></tr><tr><td>outputs 下的大型 NPZ 和 Parquet 中间文件</td><td>完整交付包中保留，也可按 README 的实验流程重建。</td></tr><tr><td>虚拟环境、下载分片、临时文件和机器安装日志</td><td>在本机生成。</td></tr></table>
+<h2>运行和测试范围</h2>
+<p>安装依赖后，运行 <code>python -B launch_demo.py</code> 即可启动四模块系统。演示与归档结果查询不要求先下载全部 ESA 原始测点。可先运行 <code>python -B preflight.py</code> 检查演示资源。</p>
+<p>GitHub 轻量版本可运行诊断、导入和解释相关检查。完整的 122 项实验审计还依赖被排除的原始 ESA 归档、NPZ 和 Parquet 材料，应先恢复完整材料再执行。请区分完整交付包的既有验收结果与普通克隆后的可用文件范围。</p>
+<h2>恢复 ESA 原始数据</h2>
+<p>使用 PowerShell 7 运行 <code>./fetch_esa_channel.ps1 -Channel channel_41 -Python C:\path\to\python.exe</code>，对通道 41 至 46 分别执行。官方来源为 <a href="https://zenodo.org/records/15237121">ESA Anomaly Dataset v2</a>。预计算数组需要使用项目实验脚本重建，具体顺序见 README。</p>
+<p>说明日期：2026-11-23。原始数据、来源清单和第三方许可按项目现有说明保留。</p></html>

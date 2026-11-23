@@ -1,0 +1,145 @@
+{
+  "frozen_sources": [
+    {
+      "experiment": "extended",
+      "source": "extended_experiments.py",
+      "matches": true
+    },
+    {
+      "experiment": "extended",
+      "source": "comparison_models.py",
+      "matches": true
+    },
+    {
+      "experiment": "extended",
+      "source": "mstf.py",
+      "matches": true
+    },
+    {
+      "experiment": "extended",
+      "source": "preprocessing.py",
+      "matches": true
+    },
+    {
+      "experiment": "extended",
+      "source": "sequences.py",
+      "matches": true
+    },
+    {
+      "experiment": "extended",
+      "source": "baselines.py",
+      "matches": true
+    },
+    {
+      "experiment": "improvement_pilot",
+      "source": "improvement_pilot.py",
+      "matches": true
+    },
+    {
+      "experiment": "improvement_pilot",
+      "source": "mstf.py",
+      "matches": true
+    },
+    {
+      "experiment": "improvement_pilot",
+      "source": "sequences.py",
+      "matches": true
+    },
+    {
+      "experiment": "improvement_pilot",
+      "source": "preprocessing.py",
+      "matches": true
+    },
+    {
+      "experiment": "improvement_pilot",
+      "source": "baselines.py",
+      "matches": true
+    },
+    {
+      "experiment": "quality_pilot",
+      "source": "quality_pilot.py",
+      "matches": true
+    },
+    {
+      "experiment": "quality_pilot",
+      "source": "quality_features.py",
+      "matches": true
+    },
+    {
+      "experiment": "quality_pilot",
+      "source": "improvement_pilot.py",
+      "matches": true
+    },
+    {
+      "experiment": "quality_pilot",
+      "source": "mstf.py",
+      "matches": true
+    },
+    {
+      "experiment": "quality_pilot",
+      "source": "sequences.py",
+      "matches": true
+    },
+    {
+      "experiment": "quality_pilot",
+      "source": "preprocessing.py",
+      "matches": true
+    }
+  ],
+  "fits": 27,
+  "score_only_calibration_rows": 108,
+  "original_candidate_decision": {
+    "scope": "Official training only; same outer/inner folds as structural pilot",
+    "fits": 27,
+    "features": [
+      "zero_fraction",
+      "zero_run_fraction",
+      "flat_pair_fraction",
+      "flat_run_fraction",
+      "gap_time_fraction",
+      "log_max_gap_ratio",
+      "max_step_over_spread",
+      "mean_step_over_spread",
+      "normalized_slope",
+      "head_tail_shift",
+      "lag1_correlation",
+      "robust_outlier_fraction",
+      "peak_asymmetry",
+      "relative_variation"
+    ],
+    "criteria": [
+      {
+        "control": "original",
+        "pauc_gain": 0.006588772565909062,
+        "recall_gain": 0.039460020768431914,
+        "fpr_change": 0.0044493772351708,
+        "ap_change": 0.0038588824471857963,
+        "pauc_fold_wins": 3,
+        "eligible_for_followup": false
+      },
+      {
+        "control": "capacity_control",
+        "pauc_gain": 0.009761101641614922,
+        "recall_gain": 0.03219106957424711,
+        "fpr_change": 0.005760266370699232,
+        "ap_change": 0.0026959573193000574,
+        "pauc_fold_wins": 3,
+        "eligible_for_followup": false
+      }
+    ],
+    "nominated": false,
+    "deployed": false,
+    "note": "Observed zeros are features, not assumed gaps or faults. Exploratory CV; not a new external test."
+  },
+  "interpretation_cautions": [
+    "Exploratory repeated development evaluation; no new untouched official test.",
+    "AP and pAUC are ranking metrics, not accuracy or evidence of operational event detection.",
+    "The nominal calibration budget is not an upper bound on observed validation FPR.",
+    "Normal-rank calibration assumes exchangeability for marginal error interpretation; no guarantee under ESA drift.",
+    "Fold averages are descriptive; overlapping fits and repeated seeds do not supply independent replications.",
+    "All modes receive both fixed calibration rules; no threshold or budget chosen using validation labels.",
+    "Predeclared promotion failed and remains failed; this diagnostic cannot retroactively change it.",
+    "Signal descriptors may encode channel-specific patterns; temporal/channel transfer remains untested.",
+    "No production weights or existing evaluation artifacts were replaced."
+  ]
+}

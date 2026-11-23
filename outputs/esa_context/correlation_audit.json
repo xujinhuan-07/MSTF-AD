@@ -1,0 +1,10 @@
+{
+  "source_sha256": "e85929caba791d0eac462267e9bfc467825d931e0b102c44aa56e39c7b22bc73",
+  "first": "2000-01-01 01:00:00+00:00",
+  "last": "2004-12-31 23:55:00+00:00",
+  "grid_rows": 526164,
+  "ordinary_labels_used": false,
+  "fitting_period_only": true,
+  "note": "Raw and fit-period winsorized diagnostics both retained. No channels, features or trial parameters selected from correlations.",
+  "script_sha256": "c0adcd472eac2532ab29906750bf39c41fa6baeac9db1408817aaf605f878663"
+}

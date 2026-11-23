@@ -1,0 +1,163 @@
+event_id,category,has_valid_window,detected,delay_minutes,model,policy,budget
+id_100,Rare Event,True,False,,raw_matched,fixed,0.001
+id_101,Anomaly,True,True,21.631449999999997,raw_matched,fixed,0.001
+id_102,Anomaly,True,True,14.4815,raw_matched,fixed,0.001
+id_103,Anomaly,True,True,11.63155,raw_matched,fixed,0.001
+id_104,Rare Event,True,False,,raw_matched,fixed,0.001
+id_106,Rare Event,True,False,,raw_matched,fixed,0.001
+id_107,Anomaly,True,False,,raw_matched,fixed,0.001
+id_109,Anomaly,True,False,,raw_matched,fixed,0.001
+id_16,Rare Event,True,False,,raw_matched,fixed,0.001
+id_100,Rare Event,True,False,,raw_matched,rolling_quantile,0.001
+id_101,Anomaly,True,True,6.63145,raw_matched,rolling_quantile,0.001
+id_102,Anomaly,True,True,74.48150000000001,raw_matched,rolling_quantile,0.001
+id_103,Anomaly,True,True,101.63155,raw_matched,rolling_quantile,0.001
+id_104,Rare Event,True,False,,raw_matched,rolling_quantile,0.001
+id_106,Rare Event,True,False,,raw_matched,rolling_quantile,0.001
+id_107,Anomaly,True,False,,raw_matched,rolling_quantile,0.001
+id_109,Anomaly,True,False,,raw_matched,rolling_quantile,0.001
+id_16,Rare Event,True,True,39.88135,raw_matched,rolling_quantile,0.001
+id_100,Rare Event,True,False,,raw_matched,rolling_median_shift,0.001
+id_101,Anomaly,True,True,11.63145,raw_matched,rolling_median_shift,0.001
+id_102,Anomaly,True,True,9.4815,raw_matched,rolling_median_shift,0.001
+id_103,Anomaly,True,True,1.63155,raw_matched,rolling_median_shift,0.001
+id_104,Rare Event,True,False,,raw_matched,rolling_median_shift,0.001
+id_106,Rare Event,True,False,,raw_matched,rolling_median_shift,0.001
+id_107,Anomaly,True,False,,raw_matched,rolling_median_shift,0.001
+id_109,Anomaly,True,False,,raw_matched,rolling_median_shift,0.001
+id_16,Rare Event,True,False,,raw_matched,rolling_median_shift,0.001
+id_100,Rare Event,True,False,,raw_matched,fixed,0.005
+id_101,Anomaly,True,True,11.63145,raw_matched,fixed,0.005
+id_102,Anomaly,True,True,9.4815,raw_matched,fixed,0.005
+id_103,Anomaly,True,True,1.63155,raw_matched,fixed,0.005
+id_104,Rare Event,True,False,,raw_matched,fixed,0.005
+id_106,Rare Event,True,False,,raw_matched,fixed,0.005
+id_107,Anomaly,True,False,,raw_matched,fixed,0.005
+id_109,Anomaly,True,False,,raw_matched,fixed,0.005
+id_16,Rare Event,True,False,,raw_matched,fixed,0.005
+id_100,Rare Event,True,True,0.88135,raw_matched,rolling_quantile,0.005
+id_101,Anomaly,True,True,6.63145,raw_matched,rolling_quantile,0.005
+id_102,Anomaly,True,True,74.48150000000001,raw_matched,rolling_quantile,0.005
+id_103,Anomaly,True,True,41.63155,raw_matched,rolling_quantile,0.005
+id_104,Rare Event,True,False,,raw_matched,rolling_quantile,0.005
+id_106,Rare Event,True,False,,raw_matched,rolling_quantile,0.005
+id_107,Anomaly,True,False,,raw_matched,rolling_quantile,0.005
+id_109,Anomaly,True,False,,raw_matched,rolling_quantile,0.005
+id_16,Rare Event,True,True,39.88135,raw_matched,rolling_quantile,0.005
+id_100,Rare Event,True,False,,raw_matched,rolling_median_shift,0.005
+id_101,Anomaly,True,True,6.63145,raw_matched,rolling_median_shift,0.005
+id_102,Anomaly,True,True,9.4815,raw_matched,rolling_median_shift,0.005
+id_103,Anomaly,True,True,1.63155,raw_matched,rolling_median_shift,0.005
+id_104,Rare Event,True,False,,raw_matched,rolling_median_shift,0.005
+id_106,Rare Event,True,False,,raw_matched,rolling_median_shift,0.005
+id_107,Anomaly,True,False,,raw_matched,rolling_median_shift,0.005
+id_109,Anomaly,True,False,,raw_matched,rolling_median_shift,0.005
+id_16,Rare Event,True,False,,raw_matched,rolling_median_shift,0.005
+id_100,Rare Event,True,False,,raw_matched,fixed,0.01
+id_101,Anomaly,True,True,6.63145,raw_matched,fixed,0.01
+id_102,Anomaly,True,True,9.4815,raw_matched,fixed,0.01
+id_103,Anomaly,True,True,1.63155,raw_matched,fixed,0.01
+id_104,Rare Event,True,False,,raw_matched,fixed,0.01
+id_106,Rare Event,True,False,,raw_matched,fixed,0.01
+id_107,Anomaly,True,False,,raw_matched,fixed,0.01
+id_109,Anomaly,True,False,,raw_matched,fixed,0.01
+id_16,Rare Event,True,False,,raw_matched,fixed,0.01
+id_100,Rare Event,True,True,0.88135,raw_matched,rolling_quantile,0.01
+id_101,Anomaly,True,True,1.63145,raw_matched,rolling_quantile,0.01
+id_102,Anomaly,True,True,44.4815,raw_matched,rolling_quantile,0.01
+id_103,Anomaly,True,True,31.63155,raw_matched,rolling_quantile,0.01
+id_104,Rare Event,True,False,,raw_matched,rolling_quantile,0.01
+id_106,Rare Event,True,False,,raw_matched,rolling_quantile,0.01
+id_107,Anomaly,True,False,,raw_matched,rolling_quantile,0.01
+id_109,Anomaly,True,False,,raw_matched,rolling_quantile,0.01
+id_16,Rare Event,True,True,39.88135,raw_matched,rolling_quantile,0.01
+id_100,Rare Event,True,False,,raw_matched,rolling_median_shift,0.01
+id_101,Anomaly,True,True,6.63145,raw_matched,rolling_median_shift,0.01
+id_102,Anomaly,True,True,9.4815,raw_matched,rolling_median_shift,0.01
+id_103,Anomaly,True,True,1.63155,raw_matched,rolling_median_shift,0.01
+id_104,Rare Event,True,False,,raw_matched,rolling_median_shift,0.01
+id_106,Rare Event,True,False,,raw_matched,rolling_median_shift,0.01
+id_107,Anomaly,True,False,,raw_matched,rolling_median_shift,0.01
+id_109,Anomaly,True,False,,raw_matched,rolling_median_shift,0.01
+id_16,Rare Event,True,True,49.88135,raw_matched,rolling_median_shift,0.01
+id_100,Rare Event,True,False,,causal_normalized,fixed,0.001
+id_101,Anomaly,True,True,16.631449999999997,causal_normalized,fixed,0.001
+id_102,Anomaly,True,True,19.4815,causal_normalized,fixed,0.001
+id_103,Anomaly,True,True,16.63155,causal_normalized,fixed,0.001
+id_104,Rare Event,True,False,,causal_normalized,fixed,0.001
+id_106,Rare Event,True,False,,causal_normalized,fixed,0.001
+id_107,Anomaly,True,False,,causal_normalized,fixed,0.001
+id_109,Anomaly,True,False,,causal_normalized,fixed,0.001
+id_16,Rare Event,True,True,44.88135,causal_normalized,fixed,0.001
+id_100,Rare Event,True,False,,causal_normalized,rolling_quantile,0.001
+id_101,Anomaly,True,True,6.63145,causal_normalized,rolling_quantile,0.001
+id_102,Anomaly,True,True,149.48149999999998,causal_normalized,rolling_quantile,0.001
+id_103,Anomaly,True,True,176.63155,causal_normalized,rolling_quantile,0.001
+id_104,Rare Event,True,False,,causal_normalized,rolling_quantile,0.001
+id_106,Rare Event,True,False,,causal_normalized,rolling_quantile,0.001
+id_107,Anomaly,True,False,,causal_normalized,rolling_quantile,0.001
+id_109,Anomaly,True,False,,causal_normalized,rolling_quantile,0.001
+id_16,Rare Event,True,True,39.88135,causal_normalized,rolling_quantile,0.001
+id_100,Rare Event,True,False,,causal_normalized,rolling_median_shift,0.001
+id_101,Anomaly,True,True,66.63145,causal_normalized,rolling_median_shift,0.001
+id_102,Anomaly,True,True,49.4815,causal_normalized,rolling_median_shift,0.001
+id_103,Anomaly,True,True,16.63155,causal_normalized,rolling_median_shift,0.001
+id_104,Rare Event,True,False,,causal_normalized,rolling_median_shift,0.001
+id_106,Rare Event,True,False,,causal_normalized,rolling_median_shift,0.001
+id_107,Anomaly,True,False,,causal_normalized,rolling_median_shift,0.001
+id_109,Anomaly,True,False,,causal_normalized,rolling_median_shift,0.001
+id_16,Rare Event,True,False,,causal_normalized,rolling_median_shift,0.001
+id_100,Rare Event,True,False,,causal_normalized,fixed,0.005
+id_101,Anomaly,True,True,11.63145,causal_normalized,fixed,0.005
+id_102,Anomaly,True,True,9.4815,causal_normalized,fixed,0.005
+id_103,Anomaly,True,True,1.63155,causal_normalized,fixed,0.005
+id_104,Rare Event,True,False,,causal_normalized,fixed,0.005
+id_106,Rare Event,True,False,,causal_normalized,fixed,0.005
+id_107,Anomaly,True,False,,causal_normalized,fixed,0.005
+id_109,Anomaly,True,False,,causal_normalized,fixed,0.005
+id_16,Rare Event,True,True,39.88135,causal_normalized,fixed,0.005
+id_100,Rare Event,True,False,,causal_normalized,rolling_quantile,0.005
+id_101,Anomaly,True,True,6.63145,causal_normalized,rolling_quantile,0.005
+id_102,Anomaly,True,True,69.48150000000001,causal_normalized,rolling_quantile,0.005
+id_103,Anomaly,True,True,66.63155,causal_normalized,rolling_quantile,0.005
+id_104,Rare Event,True,True,0.6317,causal_normalized,rolling_quantile,0.005
+id_106,Rare Event,True,False,,causal_normalized,rolling_quantile,0.005
+id_107,Anomaly,True,False,,causal_normalized,rolling_quantile,0.005
+id_109,Anomaly,True,False,,causal_normalized,rolling_quantile,0.005
+id_16,Rare Event,True,True,29.88135,causal_normalized,rolling_quantile,0.005
+id_100,Rare Event,True,False,,causal_normalized,rolling_median_shift,0.005
+id_101,Anomaly,True,True,11.63145,causal_normalized,rolling_median_shift,0.005
+id_102,Anomaly,True,True,9.4815,causal_normalized,rolling_median_shift,0.005
+id_103,Anomaly,True,True,1.63155,causal_normalized,rolling_median_shift,0.005
+id_104,Rare Event,True,False,,causal_normalized,rolling_median_shift,0.005
+id_106,Rare Event,True,False,,causal_normalized,rolling_median_shift,0.005
+id_107,Anomaly,True,False,,causal_normalized,rolling_median_shift,0.005
+id_109,Anomaly,True,False,,causal_normalized,rolling_median_shift,0.005
+id_16,Rare Event,True,True,39.88135,causal_normalized,rolling_median_shift,0.005
+id_100,Rare Event,True,False,,causal_normalized,fixed,0.01
+id_101,Anomaly,True,True,6.63145,causal_normalized,fixed,0.01
+id_102,Anomaly,True,True,9.4815,causal_normalized,fixed,0.01
+id_103,Anomaly,True,True,1.63155,causal_normalized,fixed,0.01
+id_104,Rare Event,True,True,3.1317,causal_normalized,fixed,0.01
+id_106,Rare Event,True,False,,causal_normalized,fixed,0.01
+id_107,Anomaly,True,False,,causal_normalized,fixed,0.01
+id_109,Anomaly,True,False,,causal_normalized,fixed,0.01
+id_16,Rare Event,True,True,29.88135,causal_normalized,fixed,0.01
+id_100,Rare Event,True,True,0.88135,causal_normalized,rolling_quantile,0.01
+id_101,Anomaly,True,True,6.63145,causal_normalized,rolling_quantile,0.01
+id_102,Anomaly,True,True,69.48150000000001,causal_normalized,rolling_quantile,0.01
+id_103,Anomaly,True,True,26.63155,causal_normalized,rolling_quantile,0.01
+id_104,Rare Event,True,True,0.6317,causal_normalized,rolling_quantile,0.01
+id_106,Rare Event,True,False,,causal_normalized,rolling_quantile,0.01
+id_107,Anomaly,True,True,4.34715,causal_normalized,rolling_quantile,0.01
+id_109,Anomaly,True,False,,causal_normalized,rolling_quantile,0.01
+id_16,Rare Event,True,True,29.88135,causal_normalized,rolling_quantile,0.01
+id_100,Rare Event,True,False,,causal_normalized,rolling_median_shift,0.01
+id_101,Anomaly,True,True,11.63145,causal_normalized,rolling_median_shift,0.01
+id_102,Anomaly,True,True,9.4815,causal_normalized,rolling_median_shift,0.01
+id_103,Anomaly,True,True,1.63155,causal_normalized,rolling_median_shift,0.01
+id_104,Rare Event,True,False,,causal_normalized,rolling_median_shift,0.01
+id_106,Rare Event,True,False,,causal_normalized,rolling_median_shift,0.01
+id_107,Anomaly,True,False,,causal_normalized,rolling_median_shift,0.01
+id_109,Anomaly,True,False,,causal_normalized,rolling_median_shift,0.01
+id_16,Rare Event,True,True,39.88135,causal_normalized,rolling_median_shift,0.01

@@ -1,0 +1,76 @@
+{
+  "status": "completed",
+  "deployed": false,
+  "primary": "ridge_full fixed .001",
+  "scope": "Sequential exploratory normal-relation control after observing neural pilot behavior; deterministic single fit per channel, no seed SD or confirmatory claim.",
+  "completed_fits": 14,
+  "all_working_points": 126,
+  "primary_checks": [
+    {
+      "model": "ridge_full",
+      "policy": "fixed",
+      "budget": 0.001,
+      "control": "ridge_history_fixed",
+      "lost_count": 0,
+      "gained_count": 0,
+      "lost_events": "",
+      "gained_events": "",
+      "fpr_change": -0.0015812654646186431,
+      "false_episode_change": 0.2872857946072799,
+      "rare_hit_change": 9,
+      "joint_gate": false
+    },
+    {
+      "model": "ridge_full",
+      "policy": "fixed",
+      "budget": 0.001,
+      "control": "strong_std_rolling",
+      "lost_count": 1,
+      "gained_count": 0,
+      "lost_events": "id_42",
+      "gained_events": "",
+      "fpr_change": 0.002680590999965997,
+      "false_episode_change": 0.27359620602830814,
+      "rare_hit_change": 10,
+      "joint_gate": false
+    },
+    {
+      "model": "ridge_full",
+      "policy": "fixed",
+      "budget": 0.001,
+      "control": "historical_logistic_fixed",
+      "lost_count": 0,
+      "gained_count": 1,
+      "lost_events": "",
+      "gained_events": "id_138",
+      "fpr_change": -0.003169383155719803,
+      "false_episode_change": 0.359514671490617,
+      "rare_hit_change": -6,
+      "joint_gate": false
+    }
+  ],
+  "source_sha256": "cf679deba8f589c0926bde18958ef077c41bf657afa2f32b35ec0e4761a305f6",
+  "strong_reference": {
+    "model": "global_std",
+    "policy": "rolling_quantile",
+    "budget": 0.001,
+    "anomaly_hit": 27,
+    "rare_hit": 10,
+    "window_fpr": 0.0005182567296287,
+    "false_episodes_per_channel_day": 0.1299859029831895
+  },
+  "audit_coverage": "11/11 checked",
+  "interpretation_checks": [
+    "Simpson: per-channel metrics and task union are separately retained.",
+    "Ecological: event recall and window/episode workload remain distinct.",
+    "Berkson: selected channels from one mission do not imply general spacecraft transfer.",
+    "Collider: no causal adjustment or fault-causation claim.",
+    "Base rate: rare-normal triggers and ordinary burden retained; no operational precision extrapolation.",
+    "Regression to mean: fixed history/full pair retained, no worst-only selection.",
+    "Survivorship: both models on all seven stages required.",
+    "Look elsewhere: one alpha, both models and all policies/budgets retained.",
+    "Forking paths: sequence after neural observations is explicitly exploratory.",
+    "Correlation: conditional predictions model observed relations, not physical causes.",
+    "Reverse causality: target current/deviation excluded; past histories and peer current values only."
+  ]
+}

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#091c29">
+  <title>遥测实验室 · 航天遥测异常检测</title>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="explanations.css">
+  <link rel="stylesheet" href="workflow.css">
+  <script src="dashboard.js" defer></script>
+  <script src="workflow.js" defer></script>
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"><div class="haze one"></div><div class="haze two"></div><div class="orbit"></div></div>
+  <aside class="sidebar" aria-label="实验室导航">
+      <a class="identity" href="#overview"><span class="brand-orbit" aria-hidden="true"></span><span>遥测实验室<small>轨道流光 / MSTF-AD</small></span></a>
+      <div class="nav-caption">分析工作区</div>
+      <nav class="glass" aria-label="分析视图">
+        <span class="nav-lens" aria-hidden="true"></span>
+        <button class="active" aria-pressed="true" data-view="overview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><span>实验总览</span></button>
+        <button aria-pressed="false" data-view="diagnosis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><span>波形诊断</span></button>
+        <button aria-pressed="false" data-view="models"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10m7 10V4m7 16v-7"/></svg><span>模型实验</span></button>
+        <button aria-pressed="false" data-view="alerts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16h14l-2-4V9a5 5 0 0 0-10 0v3l-2 4ZM10 20h4"/></svg><span>连续告警</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="mission-mark" aria-hidden="true"><span></span><i></i></div>
+        <div class="mission-caption">从遥测信号<br>看见在轨状态</div>
+        <div class="data-status"><span class="status-dot"></span><span>OPSSAT-AD / ESA</span></div>
+      <button id="motion" class="glass motion" aria-pressed="true"><span class="breath-dot"></span><span id="motion-label">动态开启</span></button>
+      </div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div class="breadcrumb">分析工作区<span>/</span><b id="current-view">实验总览</b></div><span class="preview-status"><span class="soft-dot"></span><span id="system-status" role="status">正在连接实验数据…</span></span></header>
+    <div id="app-error" class="error-banner" role="alert" hidden><span id="app-error-text"></span><button id="retry" class="text-action">重新连接</button></div>
+    <main id="app-main" aria-busy="true">
+      <section id="overview" class="view active" aria-labelledby="overview-title">
+        <div class="intro"><div><div class="eyebrow"><span class="status-dot"></span>OPSSAT-AD / ESA Mission 1</div><h1 id="overview-title">从在轨信号，到异常发现</h1><p>真实航天遥测的片段诊断、模型比较与连续告警实验。</p></div><div class="source"><b>MSTF-AD</b><span>多尺度时序与统计特征融合</span></div></div>
+        <section class="overview-metrics" aria-label="实验数据概况">
+          <div><span>标注遥测片段</span><strong id="overview-segments"></strong><small>OPSSAT-AD / 9 个通道</small></div>
+          <div><span>连续遥测通道</span><strong id="overview-channels"></strong><small>ESA Mission 1 / 通道 41–46</small></div>
+          <div><span>有效测试窗口</span><strong id="overview-windows"></strong><small>按时间切分 / 5 分钟步长</small></div>
+          <div><span>唯一异常检出</span><strong id="overview-events"></strong><small>全局标准差 / 滚动分位数</small></div>
+        </section>
+        <div class="overview-main">
+          <section class="overview-signal signal-stage" aria-labelledby="overview-signal-title"><div class="signal-toolbar"><h2 id="overview-signal-title" class="chart-title"><span class="line-key"></span>在轨遥测切片</h2><button class="text-action" data-open="diagnosis">查看诊断 <span aria-hidden="true">↗</span></button></div><div class="overview-wave-meta">CADC0872 / 磁强计通道 / 异常片段 13</div><svg id="overview-wave" viewBox="0 0 700 220" role="img" aria-label="片段 13 的 230 个原始遥测采样点，121 至 170 秒出现零值平台"></svg><div class="chart-bottom"><span>230 个实测点 / 229 秒</span><span>保留原始波形与零值</span></div></section>
+          <section class="overview-benefit glass" aria-labelledby="overview-benefit-title"><h2 id="overview-benefit-title">滚动阈值的告警收益</h2><strong id="overview-reduction"></strong><p>每有效通道日误报告警下降</p><div class="benefit-comparison"><span>固定阈值</span><b id="overview-fixed"></b></div><div class="benefit-comparison"><span>滚动分位数</span><b id="overview-rolling"></b></div><small>保留原先检出的 27 个异常事件。<br>全局标准差模型 / 0.1% 校准预算</small><button class="text-action" data-open="alerts">查看连续告警 <span aria-hidden="true">↗</span></button></section>
+        </div>
+        <div class="overview-detail">
+          <section aria-labelledby="coverage-title"><div class="section-heading"><h2 id="coverage-title">遥测通道分布</h2><div class="coverage-legend"><span>正常</span><span>异常</span></div></div><div id="coverage-bars" class="coverage-bars"></div></section>
+          <section aria-labelledby="overview-policy-title"><div class="section-heading"><h2 id="overview-policy-title">告警策略比较</h2><button class="text-action" data-open="models">查看模型实验 <span aria-hidden="true">↗</span></button></div><p class="overview-policy-note">六通道汇总 / 每有效通道日误报告警</p><div id="overview-policies" class="overview-policies"></div><p class="foot-context">三种策略均检出 27 / 29 个唯一异常事件。</p></section>
+        </div>
+        <details class="overview-settings"><summary>数据来源与实验设置</summary><p>OPSSAT-AD 保留官方训练与测试划分；ESA Mission 1 使用通道 41–46，逐通道训练后按事件 ID 汇总。滚动阈值每天更新，使用滞后一天的 30 天未标注分数。</p><a href="https://zenodo.org/records/15108715" target="_blank" rel="noopener noreferrer">OPSSAT-AD 官方数据</a><a href="https://zenodo.org/records/15237121" target="_blank" rel="noopener noreferrer">ESA Mission 1 官方数据</a></details>
+      </section>
+      <section id="diagnosis" class="view" aria-labelledby="diagnosis-title" hidden>
+        <section class="import-stage glass" aria-labelledby="import-title">
+          <div class="section-heading"><div><h2 id="import-title">让新片段进入视野</h2><p class="foot-context">导入一个 CSV，使用当前 MSTF-AD 模型现场检测。</p></div><a class="text-action" href="/api/download?kind=import_example" download>下载格式示例</a></div>
+          <form id="import-form"><div class="import-fields"><label class="file-slot">选择遥测 CSV<input id="import-file" type="file" accept=".csv,text/csv" required><span>timestamp,value / UTF-8 / 最大 1 MB</span></label><label>对应通道<select id="import-channel" required aria-label="导入通道"><option>CADC0872</option><option>CADC0873</option><option>CADC0874</option><option>CADC0884</option><option>CADC0886</option><option>CADC0888</option><option>CADC0890</option><option>CADC0892</option><option>CADC0894</option></select></label><label>标称采样间隔 / 秒<input id="import-sampling" type="number" min="1" max="86399" step="1" value="1" required></label><label>校准误报预算<select id="import-budget"><option value="0.01">1%</option><option value="0.05" selected>5%</option><option value="0.1">10%</option></select></label></div><div class="import-actions"><button class="primary-action" id="import-run" type="submit">检测新片段</button><span id="import-status" role="status">支持 8–1040 个测点、整秒间隔、时长不足 24 小时的单通道片段。</span></div></form>
+          <p class="foot-context">时间戳需带 Z 或时区偏移，按时间递增；数值单位和物理含义须与所选通道一致。文件仅在本机处理，检测记录临时保留一小时；新文件没有人工标注。</p>
+          <div id="import-result" hidden><div class="import-result-head"><div><span id="import-meta"></span><h3 id="import-verdict"></h3></div><div><span>异常分数 / 阈值</span><strong id="import-score"></strong></div><a id="import-download" class="download-action" download>下载检测结果</a></div><svg id="import-wave" viewBox="0 0 900 230" role="img" aria-label="导入片段的原始时间轴波形"></svg><p id="import-notes" class="foot-context"></p></div>
+        </section>
+        <div class="intro"><div><div class="eyebrow"><span class="status-dot"></span>OPSSAT-AD 真实片段回放</div><h1 id="diagnosis-title">在轨遥测的异常剖面</h1><p>在轨信号、异常分数与人工标注，在同一个视野中对照。</p></div><div class="source"><b id="source-channel">—</b><span>官方测试集 / 单通道片段</span></div></div>
+        <fieldset class="filters" id="diagnosis-filters" disabled><legend class="sr-only">诊断筛选</legend>
+          <label>遥测通道<select id="channel"><option value="all">全部通道</option></select></label>
+          <label>样本类型<select id="category"><option value="all">全部片段</option><option value="normal">正常</option><option value="anomaly">异常</option><option value="fp">误报</option><option value="fn">漏报</option></select></label>
+          <label>校准误报预算<select id="diagnosis-budget"><option value="0.01">1%</option><option value="0.05" selected>5%</option><option value="0.1">10%</option></select></label>
+          <div class="filter-actions"><button id="rerun" class="primary-action" type="button">重新检测</button><a id="segment-download" class="download-action" download>下载片段 CSV</a></div>
+        </fieldset>
+        <div class="section-status"><span id="diagnosis-status" role="status">正在加载测试片段…</span><a id="catalog-download" class="text-action" download>下载筛选清单</a></div>
+        <p id="threshold-info" class="foot-context" hidden>当前演示模型在三档校准预算下选择了相同阈值，切换预算可能不改变判定。</p>
+        <div id="diagnosis-result" hidden>
+        <div class="signal-stage">
+          <div class="signal-toolbar"><div class="chart-title"><span class="line-key"></span><span>原始采样曲线</span></div><label class="sample-switch glass"><span>查看片段</span><select id="sample" aria-label="查看遥测片段"></select></label></div>
+          <div class="chart-main">
+            <div class="wave-zone">
+              <div class="chart-unit" id="chart-unit"></div>
+              <canvas id="wave" role="img" aria-label="所选片段的原始遥测曲线，可悬停或拖动读取采样点"></canvas>
+              <div class="reading" aria-live="polite"><span id="reading-time"></span><strong id="reading-value"></strong><span class="reading-hint">移动指针查看采样值</span></div>
+              <div class="axis-title">片段内经过时间 / 秒</div>
+            </div>
+            <aside class="diagnosis-dock glass" aria-label="模型检测结果">
+              <div class="dock-label">MSTF-AD 检测</div><div class="verdict"><span id="verdict-mark"></span><h2 id="verdict"></h2></div><div id="agreement" class="agreement"></div>
+              <dl><div><dt>异常分数</dt><dd id="score"></dd></div><div><dt>告警阈值</dt><dd id="threshold"></dd></div><div><dt>人工标注</dt><dd id="truth"></dd></div></dl>
+              <div class="score-track" aria-hidden="true"><span id="score-fill"></span><i id="threshold-mark"></i></div><p class="score-note">分数超过阈值时触发告警</p>
+            </aside>
+          </div>
+          <div class="chart-bottom"><span id="sample-note"></span><span id="inference-protocol"></span></div>
+        </div>
+        <div class="lower-row"><section class="sample-facts" aria-label="片段信息"><div><span>实测采样点</span><strong id="points"></strong></div><div><span>片段时长</span><strong id="duration"></strong></div><div><span>标称间隔</span><strong id="cadence"></strong></div><div><span>数据划分</span><strong>官方测试</strong></div></section><div class="protocol"><span class="soft-dot"></span><p>曲线按原始时间轴绘制<br><span>保留尖峰、零值与数据缺口</span></p></div></div>
+        <section class="explanation-stage" aria-labelledby="explanation-title">
+          <div class="section-heading"><div><h2 id="explanation-title">这次判定，来自哪些信号</h2><p class="foot-context">相对拟合集正常参考，查看哪些输入推动或降低了本次异常分数。</p></div><button id="explain" class="primary-action" type="button" disabled>查看判定依据</button></div>
+          <p id="explanation-status" class="explanation-status" role="status">点击查看统计特征与波形位置的贡献。</p>
+          <div id="explanation-result" hidden>
+            <div class="explanation-summary glass"><div><span>正常拟合参考</span><strong id="explanation-reference"></strong></div><div><span>时序输入贡献</span><strong id="explanation-temporal"></strong></div><div><span>统计输入贡献</span><strong id="explanation-statistical"></strong></div><div><span>数值核对</span><strong id="explanation-quality"></strong></div></div>
+            <div class="explanation-grid">
+              <section class="explanation-features" aria-label="统计特征贡献"><div class="signal-toolbar"><h3 class="chart-title">统计特征贡献</h3><span class="chart-context">按贡献幅度排序 / logit</span></div><div class="attribution-legend"><span class="contribution-negative">降低分数</span><span class="contribution-positive">推动异常分数</span></div><div id="attribution-bars"></div><button id="toggle-attributions" class="text-action" type="button" aria-expanded="false">展开全部 18 项</button></section>
+              <section class="explanation-time" aria-label="波形位置贡献"><div class="signal-toolbar"><h3 class="chart-title">波形位置贡献</h3><span class="chart-context">模型编码网格 / 非逐采样点因果解释</span></div><svg id="attribution-time" viewBox="0 0 620 250" role="img" aria-label="时序位置对异常分数的正负贡献"></svg><p class="foot-context">上方暖色推动异常分数，下方青色降低分数。数据缺口保持空白；不会把缺失掩码归因为故障。</p></section>
+            </div>
+            <div class="explanation-footer"><p>归因解释模型的数值判定，不代表物理故障原因。</p><div><a id="explanation-features-download" class="text-action" download>下载特征贡献</a><a id="explanation-time-download" class="text-action" download>下载位置贡献</a></div></div>
+            <details class="data-details"><summary>参考与计算核对</summary><p id="explanation-method"></p><p>参考来自同通道拟合集正常片段，按相对进度对齐，并保持当前片段的观测掩码不变。贡献以模型输入空间为基础；相关特征之间可能分摊贡献。积分完整性核对只检查计算误差，不证明归因就是故障原因。</p><a href="https://proceedings.mlr.press/v70/sundararajan17a.html" target="_blank" rel="noopener noreferrer" class="text-action">Integrated Gradients 方法来源</a></details>
+          </div>
+        </section>
+        <details class="data-details"><summary>片段统计特征与模型设置</summary><p>统计特征是模型输入，不代表因果解释。异常分数为 logit，分数超过校准阈值时触发告警。</p><div class="table-scroll" id="feature-table"></div><div id="model-settings" class="settings-list"></div></details>
+        </div>
+      </section>
+
+      <section id="models" class="view" aria-labelledby="models-title" hidden>
+        <div class="intro"><div><div class="eyebrow" id="model-eyebrow">OPSSAT-AD 官方测试</div><h1 id="models-title">特征融合与异常检出</h1><p>相同划分与校准预算下，对照检出能力和误报代价。</p></div><div class="source"><b id="model-sample-count">—</b><span>三次独立训练 / seed 42、43、44</span></div></div>
+        <fieldset class="filters" id="model-filters" disabled><legend class="sr-only">实验筛选</legend><label>评价划分<select id="model-stage"><option value="test">官方测试</option><option value="validation">开发验证</option></select></label><label>校准误报预算<select id="model-budget"><option value="0.01">1%</option><option value="0.05" selected>5%</option><option value="0.1">10%</option></select></label><div class="filter-actions"><a id="models-download" class="download-action" download>下载逐次实验 CSV</a></div></fieldset>
+        <fieldset id="model-selection" class="model-selection"><legend>比较模型</legend><div id="model-options"></div></fieldset>
+        <p class="section-status" id="models-status" role="status"></p>
+        <div id="model-results" hidden>
+        <div class="results-stage"><div class="signal-toolbar"><div class="chart-title"><span class="line-key"></span>异常召回率</div><span class="chart-context">同一组测试片段</span></div><div id="model-bars" class="model-bars"></div></div>
+        <div class="section-heading table-heading"><h2>完整评价结果</h2><span class="chart-context">三次训练的均值 ± 标准差</span></div><div class="table-scroll" id="model-summary"></div>
+        <details class="data-details"><summary>各次实验的阈值、误报与漏报</summary><div class="table-scroll" id="model-runs"></div></details></div>
+        <div class="foot-context">三个随机种子使用同一数据划分，仅改变初始化与训练顺序。预算约束校准集上的经验误报率；测试误报率取决于实际预测。此处展示已完成的实验，诊断页使用独立导出的 seed 42 演示模型。</div>
+        <section class="research-stage" aria-labelledby="research-title"><div class="section-heading"><div><h2 id="research-title">后续探索记录</h2><p class="foot-context">保留所有取舍，明确哪些结果尚未达到部署条件。</p></div><a id="research-download" class="text-action" download>下载原始实验表</a></div><label class="research-picker">查看实验<select id="research-study"><option value="quality">OPSSAT 新特征拆分</option><option value="adaptation">ESA 参考隔离与支持分支</option><option value="input">ESA 输入工况校正</option><option value="context">ESA 历史与跨通道上下文</option><option value="conditional">ESA 正常关系预测</option></select></label><p id="research-status" role="status"></p><div class="research-note glass"><p id="research-scope"></p><strong id="research-conclusion"></strong></div><div id="research-table" class="table-scroll"></div><p class="foot-context" id="research-source"></p></section>
+        <section class="sensitivity-section" aria-labelledby="sensitivity-title">
+          <div class="section-heading table-heading"><h2 id="sensitivity-title">参数与阈值实验</h2><span class="chart-context">仅开发验证集</span></div>
+          <p class="foot-context">观察 MSTF-AD 在控制其他条件时的变化。所有参数实验使用相同的拟合、校准与验证划分，官方测试集不参与选参。</p>
+          <fieldset class="filters"><legend class="sr-only">参数实验筛选</legend><label>变化参数<select id="sensitivity-factor"><option value="length">序列长度</option><option value="learning_rate">学习率</option><option value="dropout">Dropout</option><option value="positive_weight">正样本权重</option></select></label><label>校准误报预算<select id="sensitivity-budget"><option value="0.01">1%</option><option value="0.05" selected>5%</option><option value="0.1">10%</option></select></label><div class="filter-actions"><a id="sensitivity-download" class="download-action" download>下载参数实验 CSV</a></div></fieldset>
+          <p id="sensitivity-status" class="section-status" role="status"></p>
+          <div id="sensitivity-results" hidden><div class="results-stage"><div class="signal-toolbar"><div class="chart-title"><span class="line-key"></span>验证集召回率与误报率</div><span class="chart-context">误差线表示三次训练的标准差</span></div><svg id="sensitivity-chart" viewBox="0 0 760 280" role="img" aria-label="参数变化对验证集召回率和误报率的影响"></svg></div><div class="table-scroll table-heading" id="sensitivity-table"></div>
+          <div class="section-heading table-heading"><h2>阈值决策对照</h2><a id="thresholds-download" class="text-action" download>下载逐次阈值实验</a></div><p class="foot-context">在参考配置的相同分数上比较阈值规则。F1、F0.5 最优阈值和误报约束阈值只由校准集确定；下表为三次训练的开发验证均值。</p><div class="table-scroll" id="thresholds-table"></div></div>
+        </section>
+      </section>
+
+      <section id="alerts" class="view" aria-labelledby="alerts-title" hidden>
+        <div class="intro"><div><div class="eyebrow">ESA Mission 1 / 时间顺序回放</div><h1 id="alerts-title">连续遥测的告警表现</h1><p>对照误报负担、真正异常检出与稀有正常事件触发，逐事件核对策略得失。</p></div><div class="source"><b>2007—2013</b><span>已完成的测试期回放</span></div></div>
+        <fieldset class="filters" id="alert-filters" disabled><legend class="sr-only">告警分析筛选</legend><label>评价范围<select id="alert-scope"><option value="group">六通道汇总</option><option value="channel_41">通道 41</option><option value="channel_42">通道 42</option><option value="channel_43">通道 43</option><option value="channel_44">通道 44</option><option value="channel_45">通道 45</option><option value="channel_46">通道 46</option></select></label><label>校准误报预算<select id="alert-budget"><option value="0.001">0.1%</option><option value="0.005">0.5%</option><option value="0.01">1%</option></select></label><label>分析模型<select id="alert-model"></select></label><div class="filter-actions"><a id="alerts-download" class="download-action" download>下载策略 CSV</a></div></fieldset>
+        <p class="section-status" id="alerts-status" role="status"></p>
+        <div id="alert-results" hidden>
+          <section class="overview-metrics alert-metrics" aria-label="滚动分位数工作点"><div><span>有效测试窗口</span><strong id="alert-windows"></strong><small>当前评价范围</small></div><div><span>真正异常检出</span><strong id="alert-anomalies"></strong><small>滚动分位数</small></div><div><span>稀有正常事件触发</span><strong id="alert-rare"></strong><small>滚动分位数</small></div><div><span>每有效通道日误报</span><strong id="alert-false"></strong><small>滚动分位数</small></div></section>
+          <div class="live-alert-stage"><div class="results-stage"><div class="chart-title"><span class="line-key"></span>三种阈值策略的误报负担</div><div class="alert-comparison" id="alert-bars"></div></div><aside class="overview-benefit glass"><h2>滚动分位数相对固定阈值</h2><strong id="alert-change"></strong><p id="alert-change-label"></p><div id="alert-tradeoff" class="tradeoff-note"></div><small id="alert-protocol"></small></aside></div>
+          <div class="section-heading table-heading"><h2>策略详细结果</h2><span class="chart-context">当前模型与预算</span></div><div class="table-scroll" id="alert-summary"></div>
+          <div class="section-heading table-heading event-heading"><h2>逐事件核对</h2><a id="events-download" class="text-action" download>下载逐事件 CSV</a></div><div class="event-filters"><label>事件类别<select id="event-category"><option value="all">全部事件</option><option value="Anomaly">真正异常</option><option value="Rare Event">稀有正常事件</option></select></label><label>查找事件<input id="event-search" type="search" placeholder="输入事件 ID，如 id_116"></label><span id="event-count" role="status"></span></div><div class="table-scroll event-table" id="event-table"></div>
+        </div><div class="foot-context">告警由连续窗口合并，每五分钟生成一次分数。滚动策略每天更新，使用滞后一天的 30 天未标注分数；历史事件标签不参与阈值更新。真正异常触发对应检出，稀有正常事件触发对应需要复查的告警。</div>
+      </section>
+    </main>
+    <footer><span>公开航天遥测数据</span><span>本机模型推理 / 已完成实验记录</span><span><a href="/materials/comparison" target="_blank" rel="noopener">公开研究对照</a> / <a href="/materials/defense" target="_blank" rel="noopener">答辩手册</a></span></footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+# Local environments, generated packages and authoring intermediates
+/.venv/
+/venv/
+/dist/
+/tmp/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+
+# Local credentials and editor state
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.vscode/
+.idea/
+*.pem
+*.key
+
+# ESA raw archives are fetched from the pinned official release
+/data/esa/*.zip
+/data/esa/.download/
+
+# Large intermediate tensors and replay tables; kept in the full local package
+/outputs/**/*.npz
+!/outputs/demo_model/preprocessing.npz
+/outputs/**/*.parquet
+
+# Machine-specific installation logs and mutable local verification pointers
+/outputs/clean_environment/
+/outputs/clean_install_report.json
+/outputs/clean_install.log
+/outputs/*verification.log
+/outputs/*launcher.log
+/outputs/missing_dependencies.log
+/outputs/preflight.json
+/outputs/release_acceptance.json
+/outputs/github_publish*.json
+
+# Downloaded paper copies; citations and source metadata remain versioned
+/sources/*.pdf

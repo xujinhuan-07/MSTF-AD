@@ -1,0 +1,52 @@
+{
+  "scope": "Official training partition only; official test untouched by this pilot",
+  "fits": 45,
+  "validation_units": "1594 training segments, each evaluated in one outer fold per seed",
+  "summary_sd": "Descriptive variation across folds and seeds, not an independent-sample standard error",
+  "promotion_rule": "pAUC01 +0.005, recall +0.01, AP ≥ -0.003, FPR increase ≤ 0.0025; pAUC gains in at least 2/3 folds; then follow-up only",
+  "candidates": [
+    {
+      "mode": "concat",
+      "pauc_01_gain": -0.004663656756206391,
+      "recall_gain": 0.0,
+      "fpr_change": -0.0026217782710568436,
+      "ap_change": -0.0016401916855703913,
+      "pauc_fold_wins": 1,
+      "eligible_for_followup": false
+    },
+    {
+      "mode": "residual",
+      "pauc_01_gain": -0.00694698078741951,
+      "recall_gain": 0.006230529595015577,
+      "fpr_change": 0.003145270686891112,
+      "ap_change": -0.002693182341854783,
+      "pauc_fold_wins": 2,
+      "eligible_for_followup": false
+    },
+    {
+      "mode": "auxiliary",
+      "pauc_01_gain": -0.0034089144572531094,
+      "recall_gain": 0.009345794392523255,
+      "fpr_change": 0.0020970526575409994,
+      "ap_change": 0.00013267889627910368,
+      "pauc_fold_wins": 1,
+      "eligible_for_followup": false
+    },
+    {
+      "mode": "ranked",
+      "pauc_01_gain": -0.0007042541590248641,
+      "recall_gain": 0.01038421599169248,
+      "fpr_change": 0.0013121223332100106,
+      "ap_change": 0.0008308728451679182,
+      "pauc_fold_wins": 2,
+      "eligible_for_followup": false
+    }
+  ],
+  "deployed": false,
+  "limitations": [
+    "Exploratory comparison after earlier development studies, not a new external test.",
+    "Outer training sets overlap; no independent-fold t-test or confirmatory significance claim.",
+    "Calibration FPR is an empirical budget, not a guarantee on future samples.",
+    "No new ESA training is claimed."
+  ]
+}

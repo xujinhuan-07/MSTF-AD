@@ -1,0 +1,14 @@
+segment,alert_votes,seeds,channel,anomaly,sampling,len,length_group,majority_alert,disagreement,wrong,kind
+81,0,3,CADC0872,1,1,182,41–200,False,False,True,anomaly
+256,0,3,CADC0874,1,1,470,201+,False,False,True,anomaly
+315,0,3,CADC0874,1,1,601,201+,False,False,True,anomaly
+458,0,3,CADC0873,1,1,215,201+,False,False,True,anomaly
+632,0,3,CADC0873,1,1,291,201+,False,False,True,anomaly
+817,1,3,CADC0886,1,5,36,1–40,False,True,True,anomaly
+861,0,3,CADC0892,1,1,146,41–200,False,False,True,anomaly
+868,0,3,CADC0892,1,1,109,41–200,False,False,True,anomaly
+870,1,3,CADC0892,1,1,127,41–200,False,True,True,anomaly
+1068,1,3,CADC0888,1,5,10,1–40,False,True,True,anomaly
+1579,0,3,CADC0888,1,5,31,1–40,False,False,True,anomaly
+1734,3,3,CADC0894,0,1,474,201+,True,False,True,nominal
+1793,0,3,CADC0894,1,1,630,201+,False,False,True,anomaly

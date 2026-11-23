@@ -1,0 +1,74 @@
+{
+  "models": [
+    "ridge_history",
+    "ridge_full"
+  ],
+  "alpha": 10.0,
+  "solver": "cholesky",
+  "fits_per_channel": 2,
+  "stochastic_seed_replicates": 0,
+  "cpu_threads": 2,
+  "scope": "Sequential exploratory control registered after observing neural development and early channel41 high FPR. Not confirmatory or untouched testing.",
+  "fitting": "Reuse post365d fitting timestamps, then retain only non-anomaly AND non-rare rows; fit context transform and target median/IQR on those rows only.",
+  "information": "History group vs full104 context; target current and target deviation absent. Same208 transformed values/missing-mask dimensions; disabled peer values and masks zeroed.",
+  "target": "Ridge predicts standardized last, restored to physical value; score=max(abs(min-pred),abs(max-pred))/normal-fitting target IQR. No online model/scaler refitting.",
+  "scale_fallback": "If ordinary-fit target IQR<=1e-12, ordinary-fit SD then fixed1; explicitly recorded.",
+  "calibration": "Non-anomalous calibration windows, including rare normals, matching the original protocol.",
+  "primary": {
+    "model": "ridge_full",
+    "policy": "fixed",
+    "budget": 0.001
+  },
+  "secondary": {
+    "policies": [
+      "fixed",
+      "rolling_quantile",
+      "rolling_median_shift"
+    ],
+    "budgets": [
+      0.001,
+      0.005,
+      0.01
+    ]
+  },
+  "engineering_references": "Historical std rolling and logistic-regression fixed; different preprocessing/training information, not paired seed controls.",
+  "gate": "Full-fixed primary must retain history-fixed anomaly IDs and lower FPR/false episodes without more rare hits; separately compare strong std rolling reference, no test-time parameter search.",
+  "development": {
+    "channel": 41,
+    "fit_end": "2005-01-01",
+    "calibration_end": "2005-05-01",
+    "evaluation_end": "2006-10-01"
+  },
+  "replay": {
+    "channels": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "fit_end": "2006-10-01",
+    "calibration_end": "2007-01-01"
+  },
+  "source_sha256": {
+    "esa_conditional.py": "cf679deba8f589c0926bde18958ef077c41bf657afa2f32b35ec0e4761a305f6",
+    "esa_context_data.py": "6b09f7ec382f22e73d26dc0c0449b6a80e9077a9582e1258566115365569cf63",
+    "esa_context_model.py": "80f11e814ceaf02a1445fa1cf71bc3e11c82658a6a83e716ce4b2ba0e3a6b77c",
+    "esa_context_evaluation.py": "e4c84ad7a398798ade0f4d5561b3c00e555e6cf4556fc93f080d7aa4d0636df4",
+    "esa_rolling.py": "4a7244a748afaef92d0f81fe9c9ca6bcf1e5448359a9e9f63febfccc910543bf",
+    "esa_experiment.py": "ef9e839d0c8e8f77fe4dd8ab48541997976959aa026f4d5e44d933efa44d6b99"
+  },
+  "parent_manifests": {
+    "outputs\\esa_input_adaptation\\development\\channel_41": "7fdb38e948a000ce41fb870219dac2d8e55500e099372a860eef8a7d15d37580",
+    "outputs\\esa_input_adaptation\\replay\\channel_41": "aedc6abd3303ecb77cb1b534ac284162642e90bfd2accbb2afeff62df94ed963",
+    "outputs\\esa_input_adaptation\\replay\\channel_42": "0fa7d010745acd4f43111cb8151e53e38e53d643a794938ff9634f139848ae8f",
+    "outputs\\esa_input_adaptation\\replay\\channel_43": "ea059d9ace9ec76c398928ddafc5f8f5cc6bff970f20b8777bb546ce07887410",
+    "outputs\\esa_input_adaptation\\replay\\channel_44": "24df901df2bcdcf3f27869c89ab67b4916c817ebbfb09a77bd94b153f5649c56",
+    "outputs\\esa_input_adaptation\\replay\\channel_45": "096b1c9bfe3bc10cf86c69113b864cc4971a8f8cc09819316c4f9db24a601d40",
+    "outputs\\esa_input_adaptation\\replay\\channel_46": "f6b72d64a20b5ecbe12276cc8260eca9733678361ccca1fb426c274ced30580b"
+  },
+  "context_data_manifest_sha256": "2948c0596ccf632fdfd5ebee944936940c46500b35b7fa3deb17790d03141bb8",
+  "grid_fingerprint": "600179fa8350d01f76fe8cb42ed1b25224d0bdf949bdd87b099ca026e4d2e4ff",
+  "created_utc": "2026-11-22T07:35:17.522340+00:00"
+}

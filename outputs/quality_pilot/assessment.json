@@ -1,0 +1,43 @@
+{
+  "scope": "Official training only; same outer/inner folds as structural pilot",
+  "fits": 27,
+  "features": [
+    "zero_fraction",
+    "zero_run_fraction",
+    "flat_pair_fraction",
+    "flat_run_fraction",
+    "gap_time_fraction",
+    "log_max_gap_ratio",
+    "max_step_over_spread",
+    "mean_step_over_spread",
+    "normalized_slope",
+    "head_tail_shift",
+    "lag1_correlation",
+    "robust_outlier_fraction",
+    "peak_asymmetry",
+    "relative_variation"
+  ],
+  "criteria": [
+    {
+      "control": "original",
+      "pauc_gain": 0.006588772565909062,
+      "recall_gain": 0.039460020768431914,
+      "fpr_change": 0.0044493772351708,
+      "ap_change": 0.0038588824471857963,
+      "pauc_fold_wins": 3,
+      "eligible_for_followup": false
+    },
+    {
+      "control": "capacity_control",
+      "pauc_gain": 0.009761101641614922,
+      "recall_gain": 0.03219106957424711,
+      "fpr_change": 0.005760266370699232,
+      "ap_change": 0.0026959573193000574,
+      "pauc_fold_wins": 3,
+      "eligible_for_followup": false
+    }
+  ],
+  "nominated": false,
+  "deployed": false,
+  "note": "Observed zeros are features, not assumed gaps or faults. Exploratory CV; not a new external test."
+}

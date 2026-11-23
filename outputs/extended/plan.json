@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 30,
+  "device": "cuda",
+  "split_seed": 42,
+  "baselines": [
+    "xgboost",
+    "cnn",
+    "lstm",
+    "tcn",
+    "transformer"
+  ],
+  "settings": [
+    {
+      "name": "reference",
+      "factor": "reference",
+      "value": "reference",
+      "length": 128,
+      "learning_rate": 0.001,
+      "dropout": 0.2,
+      "positive_weight": null
+    },
+    {
+      "name": "length_256",
+      "factor": "length",
+      "value": "256",
+      "length": 256,
+      "learning_rate": 0.001,
+      "dropout": 0.2,
+      "positive_weight": null
+    },
+    {
+      "name": "length_512",
+      "factor": "length",
+      "value": "512",
+      "length": 512,
+      "learning_rate": 0.001,
+      "dropout": 0.2,
+      "positive_weight": null
+    },
+    {
+      "name": "learning_rate_0.0001",
+      "factor": "learning_rate",
+      "value": "0.0001",
+      "length": 128,
+      "learning_rate": 0.0001,
+      "dropout": 0.2,
+      "positive_weight": null
+    },
+    {
+      "name": "learning_rate_0.0005",
+      "factor": "learning_rate",
+      "value": "0.0005",
+      "length": 128,
+      "learning_rate": 0.0005,
+      "dropout": 0.2,
+      "positive_weight": null
+    },
+    {
+      "name": "dropout_0.1",
+      "factor": "dropout",
+      "value": "0.1",
+      "length": 128,
+      "learning_rate": 0.001,
+      "dropout": 0.1,
+      "positive_weight": null
+    },
+    {
+      "name": "dropout_0.3",
+      "factor": "dropout",
+      "value": "0.3",
+      "length": 128,
+      "learning_rate": 0.001,
+      "dropout": 0.3,
+      "positive_weight": null
+    },
+    {
+      "name": "positive_weight_1",
+      "factor": "positive_weight",
+      "value": "1.0",
+      "length": 128,
+      "learning_rate": 0.001,
+      "dropout": 0.2,
+      "positive_weight": 1.0
+    },
+    {
+      "name": "positive_weight_2",
+      "factor": "positive_weight",
+      "value": "2.0",
+      "length": 128,
+      "learning_rate": 0.001,
+      "dropout": 0.2,
+      "positive_weight": 2.0
+    },
+    {
+      "name": "positive_weight_4",
+      "factor": "positive_weight",
+      "value": "4.0",
+      "length": 128,
+      "learning_rate": 0.001,
+      "dropout": 0.2,
+      "positive_weight": 4.0
+    },
+    {
+      "name": "positive_weight_6",
+      "factor": "positive_weight",
+      "value": "6.0",
+      "length": 128,
+      "learning_rate": 0.001,
+      "dropout": 0.2,
+      "positive_weight": 6.0
+    }
+  ],
+  "budgets": [
+    0.01,
+    0.05,
+    0.1
+  ],
+  "protocol": "Fit preprocessing on fitting split only; select thresholds on calibration. Sensitivity and threshold studies evaluate development validation only. Fixed new baselines evaluate both validation and official test; no test-based selection.",
+  "xgboost": {
+    "n_estimators": 200,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "reg_lambda": 1.0,
+    "tree_method": "hist",
+    "n_jobs": 3,
+    "scale_pos_weight": "fit class ratio"
+  },
+  "training": {
+    "batch_size": 64,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0001,
+    "scheduler": "CosineAnnealingLR",
+    "checkpoint": "last epoch; no early stopping"
+  },
+  "architecture": {
+    "cnn": "Conv(4,32,k7)-GN-GELU-Conv(32,48,k5)-GN-GELU-Conv(48,48,k3)-GELU; masked mean/max; MLP(96,48,1)",
+    "lstm": "2-layer unidirectional LSTM, hidden 48; masked mean/max; MLP(96,48,1)",
+    "tcn": "4 causal residual blocks, width 32, two kernel-3 convolutions/block, dilations 1/2/4/8; masked mean/max; MLP(64,48,1)",
+    "transformer": "4-to-48 projection; sinusoidal positions; 2 encoder layers, 4 heads, FFN 96; gap key mask; masked mean/max; MLP(96,48,1)"
+  },
+  "per_neural_run_timeout_seconds": 900,
+  "dataset_md5": {
+    "dataset.csv": "5246fdc5e4630a4cecbf7fb6bc8b795e",
+    "segments.csv": "72f109630abb933a386106897a631188"
+  },
+  "source_sha256": {
+    "extended_experiments.py": "13f50720a2ab350e0e7eb8cff7c1dff729032ca998739ec2abd83a29ab486bff",
+    "comparison_models.py": "eddc06c9b389dd92dd3f66ecac3525b2f45c33f58bde874fdd89ec85057bf16b",
+    "mstf.py": "6309074b04fee723610687b1336b53272a78290080e7592c2e81677d92603bbc",
+    "preprocessing.py": "35431bc7418e4fec1f62f01611d1ebbf360eecd2de47be6041f25fc7648717dd",
+    "sequences.py": "2ab7666daeeadf01447c6202ba5cc2bc4316dacdbf842b4d07ee16b5b01d659d",
+    "baselines.py": "9c03b5447686f6bdbbfd4c1e0ad0f19f655af9f430c768b4180c2c204f4faf55"
+  },
+  "versions": {
+    "torch": "1.11.0+cu113",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "sklearn": "1.6.1",
+    "xgboost": "2.1.4",
+    "cuda": "11.3"
+  },
+  "created_utc": "2026-11-21T09:16:15.692947+00:00"
+}

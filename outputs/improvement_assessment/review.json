@@ -1,0 +1,61 @@
+{
+  "coverage": "11/11 checked",
+  "confidence": "CAUTION: exploratory development evidence",
+  "training_segments": 1594,
+  "training_anomalies": 321,
+  "training_prevalence": 0.2013801756587202,
+  "checks": [
+    {
+      "type": "Simpson paradox",
+      "finding": "Fold-level pAUC agrees in direction. Channel recall/FPR diagnostics saved; no claim of uniform gains across channels."
+    },
+    {
+      "type": "Ecological fallacy",
+      "finding": "Segment-level results are not interpreted as event recall or mission-wide reliability."
+    },
+    {
+      "type": "Berkson selection",
+      "finding": "Official benchmark sampling may differ from operational telemetry; no population transfer claim."
+    },
+    {
+      "type": "Collider bias",
+      "finding": "No causal covariate adjustment or causal interpretation; descriptor transformations use fitting rows only."
+    },
+    {
+      "type": "Base-rate neglect",
+      "finding": "Training class prevalence recorded. AP/precision on this benchmark does not estimate operational precision."
+    },
+    {
+      "type": "Regression to mean",
+      "finding": "All three controls use paired folds and seeds; no selection of worst-run-only outcomes."
+    },
+    {
+      "type": "Survivorship bias",
+      "finding": "All 45 structural and 27 descriptor fits completed; no failed runs silently removed."
+    },
+    {
+      "type": "Look-elsewhere effect",
+      "finding": "All tested modes retained. No p-values, significance claims or multiple-testing discovery claims."
+    },
+    {
+      "type": "Forking paths",
+      "finding": "Sequential exploration disclosed; calibration diagnostic is post-hoc; original promotion decisions remain failed."
+    },
+    {
+      "type": "Correlation versus causation",
+      "finding": "Capacity control supports an implementation comparison, not a causal explanation of physical faults."
+    },
+    {
+      "type": "Reverse causality",
+      "finding": "Descriptors do not read labels. Offline end-of-segment classification is not early warning."
+    }
+  ],
+  "checks_passed": 37,
+  "full_suite": "python -B -m unittest discover -s tests -v",
+  "checks_result": "OK; includes original dashboard integration and frozen experiment artifact checks",
+  "next_steps": [
+    "Descriptor group ablations under the same controls, before promotion.",
+    "Temporal/channel robustness checks with explicit data reuse disclosure.",
+    "Causal ESA drift adaptation using past-only references; jointly monitor event recall and alarm burden."
+  ]
+}

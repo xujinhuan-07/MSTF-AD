@@ -1,0 +1,29 @@
+{
+  "checked_utc": "2026-11-22T14:54:16.538569+00:00",
+  "supported_segments": 529,
+  "converged": 529,
+  "nonconverged": [],
+  "max_absolute_residual": 0.08677745566648198,
+  "max_elapsed_ms": 426.4,
+  "mean_elapsed_ms": 28.088846880907372,
+  "seconds": 14.891230500000002,
+  "no_parameter_gradients": true,
+  "references": {
+    "CADC0872": 2046,
+    "CADC0873": 1509,
+    "CADC0874": 748,
+    "CADC0884": 370,
+    "CADC0886": 811,
+    "CADC0888": 1532,
+    "CADC0890": 1722,
+    "CADC0892": 837,
+    "CADC0894": 1099
+  },
+  "reference_scope": "Only label-normal fitting rows; no calibration, validation or test references",
+  "model_weights_sha256": "200bb34c52ffa234e5c64a527056e925383dc4f529028579f8b079d805f16840",
+  "source_sha256": {
+    "explanations.py": "2dec77c9294a405af40132d7c9ddcf633b64f36e9b1e0d9f50fe005df76eb576",
+    "audit_explanations.py": "80117afa0a427b0d51cfd0f8693c9d3473a2a0cb621c95288f05d1f500718d1a"
+  },
+  "note": "Completeness is a numerical integration diagnostic, not proof of causal fault explanation."
+}

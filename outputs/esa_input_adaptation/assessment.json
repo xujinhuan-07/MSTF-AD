@@ -1,0 +1,155 @@
+{
+  "status": "completed",
+  "deployed": false,
+  "scope": "Follow-up exploratory replay after earlier adaptation failed, not untouched official testing. One seed.",
+  "primary_candidate": "causal_normalized / fixed / .001",
+  "candidate_checks": [
+    {
+      "model": "causal_normalized",
+      "policy": "fixed",
+      "control": "raw_matched_fixed",
+      "lost_count": 15,
+      "gained_count": 0,
+      "lost_events": "id_118;id_129;id_130;id_132;id_140;id_142;id_149;id_153;id_157;id_160;id_165;id_184;id_186;id_187;id_42",
+      "gained_events": "",
+      "fpr_change": -0.39481683884408425,
+      "false_episodes_per_channel_day_change": -7.785138647827185,
+      "rare_hit_change": -19,
+      "alert_duty_change": -0.3920516637105486,
+      "passes_joint_gate": false
+    },
+    {
+      "model": "causal_normalized",
+      "policy": "fixed",
+      "control": "full_period_cpu_mstf_fixed",
+      "lost_count": 14,
+      "gained_count": 0,
+      "lost_events": "id_124;id_129;id_132;id_140;id_142;id_149;id_153;id_157;id_160;id_165;id_184;id_186;id_187;id_42",
+      "gained_events": "",
+      "fpr_change": -0.39805154655893743,
+      "false_episodes_per_channel_day_change": -8.780110983450262,
+      "rare_hit_change": -18,
+      "alert_duty_change": -0.3955412865134919,
+      "passes_joint_gate": false
+    },
+    {
+      "model": "causal_normalized",
+      "policy": "fixed",
+      "control": "strong_std_rolling",
+      "lost_count": 14,
+      "gained_count": 0,
+      "lost_events": "id_118;id_124;id_129;id_130;id_132;id_140;id_142;id_149;id_160;id_165;id_184;id_186;id_187;id_42",
+      "gained_events": "",
+      "fpr_change": 0.0041076813687277,
+      "false_episodes_per_channel_day_change": 0.3120574310835146,
+      "rare_hit_change": 3,
+      "alert_duty_change": 0.0091866012246387,
+      "passes_joint_gate": false
+    }
+  ],
+  "all_comparisons": "candidate_checks.csv",
+  "source_checks": [
+    {
+      "source": "esa_input_adaptation.py",
+      "matches": true
+    },
+    {
+      "source": "esa_adaptation.py",
+      "matches": true
+    },
+    {
+      "source": "esa_experiment.py",
+      "matches": true
+    },
+    {
+      "source": "esa_rolling.py",
+      "matches": true
+    },
+    {
+      "source": "mstf.py",
+      "matches": true
+    }
+  ],
+  "artifact_checks": [
+    {
+      "run": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_input_adaptation\\development\\channel_41",
+      "verified_files": 15,
+      "calibration_budgets": true
+    },
+    {
+      "run": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_input_adaptation\\replay\\channel_41",
+      "verified_files": 15,
+      "calibration_budgets": true
+    },
+    {
+      "run": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_input_adaptation\\replay\\channel_42",
+      "verified_files": 15,
+      "calibration_budgets": true
+    },
+    {
+      "run": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_input_adaptation\\replay\\channel_43",
+      "verified_files": 15,
+      "calibration_budgets": true
+    },
+    {
+      "run": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_input_adaptation\\replay\\channel_44",
+      "verified_files": 15,
+      "calibration_budgets": true
+    },
+    {
+      "run": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_input_adaptation\\replay\\channel_45",
+      "verified_files": 15,
+      "calibration_budgets": true
+    },
+    {
+      "run": "D:\\智能算法设计\\MSTF-AD\\outputs\\esa_input_adaptation\\replay\\channel_46",
+      "verified_files": 15,
+      "calibration_budgets": true
+    }
+  ],
+  "recommended_engineering_operating_point": {
+    "model": "global_std",
+    "policy": "rolling_quantile",
+    "calibration_budget": 0.001,
+    "detected_events": 27,
+    "total_events": 29,
+    "retains_same_events_as_own_fixed": true,
+    "lost_vs_own_fixed": [],
+    "gained_vs_own_fixed": [],
+    "missed_event_ids": [
+      "id_153",
+      "id_157"
+    ],
+    "false_episodes_per_channel_day": 0.1299859029831895,
+    "window_fpr": 0.0005182567296287,
+    "rare_events_alerted": 10,
+    "false_episode_reduction_vs_own_fixed": 0.9230383264502683,
+    "scope": "Best established engineering operating point among evaluated approaches; additional single-mission evidence, no neural-method attribution or future-error guarantee."
+  },
+  "saved_weight_reproduction": [
+    {
+      "mode": "raw_matched",
+      "samples": 64,
+      "maximum_absolute_error": 1.9073486328125e-06
+    },
+    {
+      "mode": "causal_normalized",
+      "samples": 64,
+      "maximum_absolute_error": 9.5367431640625e-07
+    }
+  ],
+  "audit_coverage": "11/11 checked",
+  "interpretation_checks": [
+    "Simpson: per-channel metrics retained; mission union is not uniform channel improvement.",
+    "Ecological: event recall, window false alarms and workload reported as different quantities.",
+    "Berkson: six selected channels from one mission do not establish arbitrary spacecraft transfer.",
+    "Collider: no causal-covariate adjustment; no causal fault diagnosis claimed.",
+    "Base rate: rare normals separately counted, ordinary hours and alert duty retained.",
+    "Regression to mean: raw and normalized models share fitting timestamps and CPU seed; no worst-only selection.",
+    "Survivorship: all seven runs and both input modes required; no failed run suppression.",
+    "Look elsewhere: only one normalization candidate; original three policies all retained; no p-values.",
+    "Forking paths: this is a disclosed follow-up after failed adaptation; official data previously inspected.",
+    "Correlation: deterministic input intervention compares implementations, not causes of physical failures.",
+    "Reverse causality: references use unlabelled history; no current/future test labels used for adaptation."
+  ]
+}

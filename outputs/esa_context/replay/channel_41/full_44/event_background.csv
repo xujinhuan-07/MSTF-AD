@@ -1,0 +1,319 @@
+event_id,category,interval_start,prior_ordinary_windows,background_available,prior_ordinary_alert_fraction,interval_detected,low_background_detected,model,seed,policy,budget
+id_14,Rare Event,2013-06-30 19:36:39.687000+00:00,288,True,0.003472222222222222,False,False,full,44,fixed,0.001
+id_15,Rare Event,2007-04-25 15:00:25.035000+00:00,288,True,0.0,False,False,full,44,fixed,0.001
+id_15,Rare Event,2007-04-25 18:00:25.035000+00:00,287,True,0.0,False,False,full,44,fixed,0.001
+id_15,Rare Event,2007-04-25 21:00:25.035000+00:00,286,True,0.0,False,False,full,44,fixed,0.001
+id_15,Rare Event,2007-04-26 00:00:25.035000+00:00,285,True,0.0,False,False,full,44,fixed,0.001
+id_18,Anomaly,2008-09-08 13:46:47.460000+00:00,288,True,0.0,True,True,full,44,fixed,0.001
+id_24,Rare Event,2012-12-18 06:32:09.723000+00:00,288,True,0.041666666666666664,False,False,full,44,fixed,0.001
+id_24,Rare Event,2012-12-19 00:30:09.723000+00:00,284,True,0.05985915492957746,False,False,full,44,fixed,0.001
+id_26,Rare Event,2007-10-09 21:20:55.008000+00:00,288,True,0.0,False,False,full,44,fixed,0.001
+id_27,Rare Event,2007-10-26 12:26:47.505000+00:00,288,True,0.003472222222222222,True,True,full,44,fixed,0.001
+id_28,Rare Event,2007-12-24 02:34:24.999000+00:00,288,True,0.0,True,True,full,44,fixed,0.001
+id_29,Rare Event,2008-06-07 15:36:47.475000+00:00,288,True,0.003472222222222222,True,True,full,44,fixed,0.001
+id_31,Rare Event,2008-06-10 16:20:54.975000+00:00,288,True,0.0,False,False,full,44,fixed,0.001
+id_32,Rare Event,2008-10-15 20:23:54.957000+00:00,288,True,0.020833333333333332,False,False,full,44,fixed,0.001
+id_33,Rare Event,2009-03-08 10:32:54.936000+00:00,288,True,0.006944444444444444,True,True,full,44,fixed,0.001
+id_34,Rare Event,2009-06-10 20:07:39.921000+00:00,188,True,1.0,True,False,full,44,fixed,0.001
+id_40,Rare Event,2009-09-20 14:33:09.906000+00:00,288,True,0.8402777777777778,True,False,full,44,fixed,0.001
+id_42,Anomaly,2012-12-06 18:34:09.723000+00:00,286,True,0.10839160839160839,True,False,full,44,fixed,0.001
+id_44,Rare Event,2010-05-22 18:03:09.870000+00:00,288,True,0.0,False,False,full,44,fixed,0.001
+id_47,Rare Event,2010-03-07 11:29:09.882000+00:00,288,True,0.7951388888888888,True,False,full,44,fixed,0.001
+id_48,Rare Event,2009-11-22 12:45:09.897000+00:00,288,True,0.9895833333333334,False,False,full,44,fixed,0.001
+id_49,Rare Event,2011-10-08 07:15:06.792000+00:00,288,True,0.9895833333333334,True,False,full,44,fixed,0.001
+id_50,Rare Event,2007-07-30 04:27:55.020000+00:00,288,True,0.0,False,False,full,44,fixed,0.001
+id_51,Rare Event,2011-08-14 19:12:39.801000+00:00,288,True,0.9861111111111112,True,False,full,44,fixed,0.001
+id_55,Rare Event,2011-04-23 08:19:39.819000+00:00,288,True,0.9479166666666666,True,False,full,44,fixed,0.001
+id_116,Anomaly,2007-04-14 08:14:16.035000+00:00,288,True,0.0,True,True,full,44,fixed,0.001
+id_117,Rare Event,2007-05-10 07:12:55.032000+00:00,288,True,0.003472222222222222,False,False,full,44,fixed,0.001
+id_117,Rare Event,2007-05-10 07:37:25.032000+00:00,286,True,0.0034965034965034965,False,False,full,44,fixed,0.001
+id_117,Rare Event,2007-05-10 12:13:55.032000+00:00,285,True,0.0035087719298245615,False,False,full,44,fixed,0.001
+id_118,Anomaly,2007-05-22 05:30:06.120000+00:00,288,True,0.0,True,True,full,44,fixed,0.001
+id_121,Anomaly,2007-09-25 22:59:09.099000+00:00,288,True,0.0,False,False,full,44,fixed,0.001
+id_122,Anomaly,2007-09-29 11:58:42.099000+00:00,288,True,0.0,True,True,full,44,fixed,0.001
+id_123,Rare Event,2007-10-07 00:31:55.011000+00:00,288,True,0.0,False,False,full,44,fixed,0.001
+id_124,Anomaly,2007-10-26 18:59:42.093000+00:00,238,True,0.004201680672268907,False,False,full,44,fixed,0.001
+id_125,Rare Event,2007-12-27 07:27:54.999000+00:00,288,True,0.0,True,True,full,44,fixed,0.001
+id_128,Rare Event,2008-05-25 19:31:54.978000+00:00,288,True,0.0,False,False,full,44,fixed,0.001
+id_128,Rare Event,2008-05-25 20:03:54.978000+00:00,286,True,0.0,False,False,full,44,fixed,0.001
+id_128,Rare Event,2008-05-25 20:08:24.978000+00:00,285,True,0.0,False,False,full,44,fixed,0.001
+id_128,Rare Event,2008-05-25 20:26:24.978000+00:00,283,True,0.0,False,False,full,44,fixed,0.001
+id_128,Rare Event,2008-05-25 20:27:54.978000+00:00,283,True,0.0,False,False,full,44,fixed,0.001
+id_129,Anomaly,2008-07-24 21:43:18.057000+00:00,288,True,0.0,True,True,full,44,fixed,0.001
+id_130,Anomaly,2008-08-16 09:05:54.051000+00:00,288,True,0.013888888888888888,True,False,full,44,fixed,0.001
+id_132,Anomaly,2009-01-23 19:26:24.942000+00:00,288,True,0.003472222222222222,True,True,full,44,fixed,0.001
+id_133,Rare Event,2009-03-13 03:10:54.936000+00:00,288,True,0.0,False,False,full,44,fixed,0.001
+id_133,Rare Event,2009-03-13 03:30:54.936000+00:00,287,True,0.0,False,False,full,44,fixed,0.001
+id_134,Anomaly,2009-05-25 13:15:57.924000+00:00,288,True,0.0,True,True,full,44,fixed,0.001
+id_134,Anomaly,2009-06-10 11:46:39.921000+00:00,288,True,0.9965277777777778,True,False,full,44,fixed,0.001
+id_134,Anomaly,2009-06-19 15:19:39.921000+00:00,288,True,1.0,True,False,full,44,fixed,0.001
+id_134,Anomaly,2009-06-22 21:47:09.921000+00:00,288,True,0.5729166666666666,False,False,full,44,fixed,0.001
+id_136,Rare Event,2009-07-16 20:01:09.915000+00:00,288,True,0.9097222222222222,False,False,full,44,fixed,0.001
+id_136,Rare Event,2009-07-16 20:28:39.915000+00:00,285,True,0.9017543859649123,True,False,full,44,fixed,0.001
+id_138,Anomaly,2009-10-13 06:40:09.903000+00:00,288,True,0.8958333333333334,True,False,full,44,fixed,0.001
+id_139,Rare Event,2009-12-10 13:11:39.894000+00:00,288,True,0.9965277777777778,True,False,full,44,fixed,0.001
+id_139,Rare Event,2009-12-10 13:37:02.394000+00:00,283,True,0.9964664310954063,True,False,full,44,fixed,0.001
+id_139,Rare Event,2009-12-10 13:39:09.894000+00:00,283,True,0.9964664310954063,True,False,full,44,fixed,0.001
+id_139,Rare Event,2009-12-10 13:44:09.894000+00:00,282,True,0.9964539007092199,True,False,full,44,fixed,0.001
+id_140,Anomaly,2010-03-22 01:06:59.967000+00:00,288,True,0.9166666666666666,True,False,full,44,fixed,0.001
+id_142,Anomaly,2010-04-22 01:18:53.964000+00:00,288,True,0.8055555555555556,True,False,full,44,fixed,0.001
+id_145,Anomaly,2010-05-19 00:47:09.873000+00:00,288,True,0.8576388888888888,True,False,full,44,fixed,0.001
+id_147,Rare Event,2010-08-18 22:31:39.858000+00:00,288,True,0.96875,True,False,full,44,fixed,0.001
+id_149,Anomaly,2010-09-07 02:23:09.855000+00:00,288,True,0.8854166666666666,True,False,full,44,fixed,0.001
+id_150,Anomaly,2010-10-26 17:25:39.846000+00:00,288,True,0.8645833333333334,True,False,full,44,fixed,0.001
+id_153,Anomaly,2011-01-28 22:30:09.831000+00:00,288,True,0.9895833333333334,True,False,full,44,fixed,0.001
+id_154,Rare Event,2011-02-23 19:41:39.828000+00:00,288,True,0.9027777777777778,True,False,full,44,fixed,0.001
+id_155,Rare Event,2011-04-21 23:58:39.819000+00:00,288,True,0.9305555555555556,False,False,full,44,fixed,0.001
+id_155,Rare Event,2011-04-22 00:17:39.819000+00:00,287,True,0.926829268292683,False,False,full,44,fixed,0.001
+id_155,Rare Event,2011-04-22 01:37:09.819000+00:00,286,True,0.8951048951048951,False,False,full,44,fixed,0.001
+id_155,Rare Event,2011-04-24 03:55:09.819000+00:00,287,True,0.9233449477351916,True,False,full,44,fixed,0.001
+id_155,Rare Event,2011-04-24 05:14:39.819000+00:00,286,True,0.9195804195804196,True,False,full,44,fixed,0.001
+id_155,Rare Event,2011-04-24 06:03:09.819000+00:00,284,True,0.9225352112676056,True,False,full,44,fixed,0.001
+id_157,Anomaly,2011-04-19 07:22:09.819000+00:00,288,True,0.9340277777777778,True,False,full,44,fixed,0.001
+id_159,Rare Event,2011-06-09 03:00:39.813000+00:00,288,True,0.8715277777777778,False,False,full,44,fixed,0.001
+id_159,Rare Event,2011-06-09 03:24:09.813000+00:00,285,True,0.8666666666666667,False,False,full,44,fixed,0.001
+id_159,Rare Event,2011-06-09 03:25:39.813000+00:00,284,True,0.8661971830985915,True,False,full,44,fixed,0.001
+id_160,Anomaly,2011-08-12 19:57:32.889000+00:00,288,True,0.9444444444444444,True,False,full,44,fixed,0.001
+id_164,Rare Event,2011-11-24 17:17:39.786000+00:00,288,True,0.9618055555555556,False,False,full,44,fixed,0.001
+id_164,Rare Event,2011-11-24 17:39:09.786000+00:00,286,True,0.9615384615384616,False,False,full,44,fixed,0.001
+id_164,Rare Event,2011-11-24 17:40:39.786000+00:00,285,True,0.9614035087719298,True,False,full,44,fixed,0.001
+id_165,Anomaly,2011-12-28 04:02:39.780000+00:00,288,True,0.9861111111111112,True,False,full,44,fixed,0.001
+id_166,Anomaly,2012-01-07 03:42:26.865000+00:00,288,True,0.90625,True,False,full,44,fixed,0.001
+id_169,Rare Event,2012-06-20 22:45:09.750000+00:00,288,True,0.9375,True,False,full,44,fixed,0.001
+id_172,Anomaly,2012-09-19 13:42:51+00:00,288,True,0.9131944444444444,True,False,full,44,fixed,0.001
+id_174,Rare Event,2012-10-04 15:18:09.735000+00:00,288,True,0.8506944444444444,True,False,full,44,fixed,0.001
+id_175,Rare Event,2012-12-06 12:45:09.723000+00:00,288,True,0.1111111111111111,False,False,full,44,fixed,0.001
+id_175,Rare Event,2012-12-06 13:05:39.723000+00:00,287,True,0.11149825783972125,False,False,full,44,fixed,0.001
+id_176,Anomaly,2013-02-09 23:44:53.799000+00:00,288,True,0.013888888888888888,False,False,full,44,fixed,0.001
+id_177,Anomaly,2013-03-24 16:57:39.705000+00:00,288,True,0.010416666666666666,True,False,full,44,fixed,0.001
+id_180,Rare Event,2013-08-12 02:55:39.681000+00:00,288,True,0.0,False,False,full,44,fixed,0.001
+id_180,Rare Event,2013-08-12 05:55:39.681000+00:00,284,True,0.0,False,False,full,44,fixed,0.001
+id_180,Rare Event,2013-08-12 08:55:09.681000+00:00,280,True,0.0,False,False,full,44,fixed,0.001
+id_180,Rare Event,2013-08-12 11:55:09.681000+00:00,276,True,0.0,False,False,full,44,fixed,0.001
+id_180,Rare Event,2013-08-12 14:55:09.681000+00:00,272,True,0.0,False,False,full,44,fixed,0.001
+id_180,Rare Event,2013-08-12 17:55:09.681000+00:00,268,True,0.0,False,False,full,44,fixed,0.001
+id_180,Rare Event,2013-08-12 20:55:09.681000+00:00,264,True,0.0,False,False,full,44,fixed,0.001
+id_180,Rare Event,2013-08-12 23:55:09.681000+00:00,260,True,0.0,False,False,full,44,fixed,0.001
+id_180,Rare Event,2013-08-13 02:55:39.681000+00:00,256,True,0.0,False,False,full,44,fixed,0.001
+id_180,Rare Event,2013-08-13 21:05:09.681000+00:00,279,True,0.0,False,False,full,44,fixed,0.001
+id_180,Rare Event,2013-08-13 21:52:09.681000+00:00,280,True,0.0,False,False,full,44,fixed,0.001
+id_180,Rare Event,2013-08-14 18:59:39.681000+00:00,285,True,0.0,False,False,full,44,fixed,0.001
+id_182,Rare Event,2013-09-12 02:00:39.675000+00:00,288,True,0.0,False,False,full,44,fixed,0.001
+id_182,Rare Event,2013-09-12 02:21:09.675000+00:00,287,True,0.0,False,False,full,44,fixed,0.001
+id_182,Rare Event,2013-09-12 02:22:09.675000+00:00,287,True,0.0,False,False,full,44,fixed,0.001
+id_183,Anomaly,2013-09-05 18:32:23.763000+00:00,288,True,0.0,True,True,full,44,fixed,0.001
+id_184,Anomaly,2013-10-01 01:13:39.672000+00:00,288,True,0.0,True,True,full,44,fixed,0.001
+id_186,Anomaly,2013-11-11 05:27:23.754000+00:00,288,True,0.0,False,False,full,44,fixed,0.001
+id_187,Anomaly,2013-11-19 14:57:17.751000+00:00,288,True,0.0,False,False,full,44,fixed,0.001
+id_14,Rare Event,2013-06-30 19:36:39.687000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_15,Rare Event,2007-04-25 15:00:25.035000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_15,Rare Event,2007-04-25 18:00:25.035000+00:00,287,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_15,Rare Event,2007-04-25 21:00:25.035000+00:00,286,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_15,Rare Event,2007-04-26 00:00:25.035000+00:00,285,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_18,Anomaly,2008-09-08 13:46:47.460000+00:00,288,True,0.0,True,True,full,44,rolling_quantile,0.001
+id_24,Rare Event,2012-12-18 06:32:09.723000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_24,Rare Event,2012-12-19 00:30:09.723000+00:00,284,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_26,Rare Event,2007-10-09 21:20:55.008000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_27,Rare Event,2007-10-26 12:26:47.505000+00:00,288,True,0.0,True,True,full,44,rolling_quantile,0.001
+id_28,Rare Event,2007-12-24 02:34:24.999000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_29,Rare Event,2008-06-07 15:36:47.475000+00:00,288,True,0.003472222222222222,True,True,full,44,rolling_quantile,0.001
+id_31,Rare Event,2008-06-10 16:20:54.975000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_32,Rare Event,2008-10-15 20:23:54.957000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_33,Rare Event,2009-03-08 10:32:54.936000+00:00,288,True,0.006944444444444444,True,True,full,44,rolling_quantile,0.001
+id_34,Rare Event,2009-06-10 20:07:39.921000+00:00,188,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_40,Rare Event,2009-09-20 14:33:09.906000+00:00,288,True,0.006944444444444444,False,False,full,44,rolling_quantile,0.001
+id_42,Anomaly,2012-12-06 18:34:09.723000+00:00,286,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_44,Rare Event,2010-05-22 18:03:09.870000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_47,Rare Event,2010-03-07 11:29:09.882000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_48,Rare Event,2009-11-22 12:45:09.897000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_49,Rare Event,2011-10-08 07:15:06.792000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_50,Rare Event,2007-07-30 04:27:55.020000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_51,Rare Event,2011-08-14 19:12:39.801000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_55,Rare Event,2011-04-23 08:19:39.819000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_116,Anomaly,2007-04-14 08:14:16.035000+00:00,288,True,0.0,True,True,full,44,rolling_quantile,0.001
+id_117,Rare Event,2007-05-10 07:12:55.032000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_117,Rare Event,2007-05-10 07:37:25.032000+00:00,286,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_117,Rare Event,2007-05-10 12:13:55.032000+00:00,285,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_118,Anomaly,2007-05-22 05:30:06.120000+00:00,288,True,0.0,True,True,full,44,rolling_quantile,0.001
+id_121,Anomaly,2007-09-25 22:59:09.099000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_122,Anomaly,2007-09-29 11:58:42.099000+00:00,288,True,0.0,True,True,full,44,rolling_quantile,0.001
+id_123,Rare Event,2007-10-07 00:31:55.011000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_124,Anomaly,2007-10-26 18:59:42.093000+00:00,238,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_125,Rare Event,2007-12-27 07:27:54.999000+00:00,288,True,0.0,True,True,full,44,rolling_quantile,0.001
+id_128,Rare Event,2008-05-25 19:31:54.978000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_128,Rare Event,2008-05-25 20:03:54.978000+00:00,286,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_128,Rare Event,2008-05-25 20:08:24.978000+00:00,285,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_128,Rare Event,2008-05-25 20:26:24.978000+00:00,283,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_128,Rare Event,2008-05-25 20:27:54.978000+00:00,283,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_129,Anomaly,2008-07-24 21:43:18.057000+00:00,288,True,0.0,True,True,full,44,rolling_quantile,0.001
+id_130,Anomaly,2008-08-16 09:05:54.051000+00:00,288,True,0.0,True,True,full,44,rolling_quantile,0.001
+id_132,Anomaly,2009-01-23 19:26:24.942000+00:00,288,True,0.003472222222222222,True,True,full,44,rolling_quantile,0.001
+id_133,Rare Event,2009-03-13 03:10:54.936000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_133,Rare Event,2009-03-13 03:30:54.936000+00:00,287,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_134,Anomaly,2009-05-25 13:15:57.924000+00:00,288,True,0.0,True,True,full,44,rolling_quantile,0.001
+id_134,Anomaly,2009-06-10 11:46:39.921000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_134,Anomaly,2009-06-19 15:19:39.921000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_134,Anomaly,2009-06-22 21:47:09.921000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_136,Rare Event,2009-07-16 20:01:09.915000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_136,Rare Event,2009-07-16 20:28:39.915000+00:00,285,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_138,Anomaly,2009-10-13 06:40:09.903000+00:00,288,True,0.003472222222222222,True,True,full,44,rolling_quantile,0.001
+id_139,Rare Event,2009-12-10 13:11:39.894000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_139,Rare Event,2009-12-10 13:37:02.394000+00:00,283,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_139,Rare Event,2009-12-10 13:39:09.894000+00:00,283,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_139,Rare Event,2009-12-10 13:44:09.894000+00:00,282,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_140,Anomaly,2010-03-22 01:06:59.967000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_142,Anomaly,2010-04-22 01:18:53.964000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_145,Anomaly,2010-05-19 00:47:09.873000+00:00,288,True,0.0,True,True,full,44,rolling_quantile,0.001
+id_147,Rare Event,2010-08-18 22:31:39.858000+00:00,288,True,0.006944444444444444,False,False,full,44,rolling_quantile,0.001
+id_149,Anomaly,2010-09-07 02:23:09.855000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_150,Anomaly,2010-10-26 17:25:39.846000+00:00,288,True,0.003472222222222222,False,False,full,44,rolling_quantile,0.001
+id_153,Anomaly,2011-01-28 22:30:09.831000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_154,Rare Event,2011-02-23 19:41:39.828000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_155,Rare Event,2011-04-21 23:58:39.819000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_155,Rare Event,2011-04-22 00:17:39.819000+00:00,287,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_155,Rare Event,2011-04-22 01:37:09.819000+00:00,286,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_155,Rare Event,2011-04-24 03:55:09.819000+00:00,287,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_155,Rare Event,2011-04-24 05:14:39.819000+00:00,286,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_155,Rare Event,2011-04-24 06:03:09.819000+00:00,284,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_157,Anomaly,2011-04-19 07:22:09.819000+00:00,288,True,0.003472222222222222,False,False,full,44,rolling_quantile,0.001
+id_159,Rare Event,2011-06-09 03:00:39.813000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_159,Rare Event,2011-06-09 03:24:09.813000+00:00,285,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_159,Rare Event,2011-06-09 03:25:39.813000+00:00,284,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_160,Anomaly,2011-08-12 19:57:32.889000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_164,Rare Event,2011-11-24 17:17:39.786000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_164,Rare Event,2011-11-24 17:39:09.786000+00:00,286,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_164,Rare Event,2011-11-24 17:40:39.786000+00:00,285,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_165,Anomaly,2011-12-28 04:02:39.780000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_166,Anomaly,2012-01-07 03:42:26.865000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_169,Rare Event,2012-06-20 22:45:09.750000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_172,Anomaly,2012-09-19 13:42:51+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_174,Rare Event,2012-10-04 15:18:09.735000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_175,Rare Event,2012-12-06 12:45:09.723000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_175,Rare Event,2012-12-06 13:05:39.723000+00:00,287,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_176,Anomaly,2013-02-09 23:44:53.799000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_177,Anomaly,2013-03-24 16:57:39.705000+00:00,288,True,0.0,True,True,full,44,rolling_quantile,0.001
+id_180,Rare Event,2013-08-12 02:55:39.681000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_180,Rare Event,2013-08-12 05:55:39.681000+00:00,284,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_180,Rare Event,2013-08-12 08:55:09.681000+00:00,280,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_180,Rare Event,2013-08-12 11:55:09.681000+00:00,276,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_180,Rare Event,2013-08-12 14:55:09.681000+00:00,272,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_180,Rare Event,2013-08-12 17:55:09.681000+00:00,268,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_180,Rare Event,2013-08-12 20:55:09.681000+00:00,264,True,0.003787878787878788,False,False,full,44,rolling_quantile,0.001
+id_180,Rare Event,2013-08-12 23:55:09.681000+00:00,260,True,0.0038461538461538464,False,False,full,44,rolling_quantile,0.001
+id_180,Rare Event,2013-08-13 02:55:39.681000+00:00,256,True,0.00390625,False,False,full,44,rolling_quantile,0.001
+id_180,Rare Event,2013-08-13 21:05:09.681000+00:00,279,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_180,Rare Event,2013-08-13 21:52:09.681000+00:00,280,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_180,Rare Event,2013-08-14 18:59:39.681000+00:00,285,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_182,Rare Event,2013-09-12 02:00:39.675000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_182,Rare Event,2013-09-12 02:21:09.675000+00:00,287,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_182,Rare Event,2013-09-12 02:22:09.675000+00:00,287,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_183,Anomaly,2013-09-05 18:32:23.763000+00:00,288,True,0.0,True,True,full,44,rolling_quantile,0.001
+id_184,Anomaly,2013-10-01 01:13:39.672000+00:00,288,True,0.0,True,True,full,44,rolling_quantile,0.001
+id_186,Anomaly,2013-11-11 05:27:23.754000+00:00,288,True,0.003472222222222222,False,False,full,44,rolling_quantile,0.001
+id_187,Anomaly,2013-11-19 14:57:17.751000+00:00,288,True,0.0,False,False,full,44,rolling_quantile,0.001
+id_14,Rare Event,2013-06-30 19:36:39.687000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_15,Rare Event,2007-04-25 15:00:25.035000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_15,Rare Event,2007-04-25 18:00:25.035000+00:00,287,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_15,Rare Event,2007-04-25 21:00:25.035000+00:00,286,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_15,Rare Event,2007-04-26 00:00:25.035000+00:00,285,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_18,Anomaly,2008-09-08 13:46:47.460000+00:00,288,True,0.0,True,True,full,44,rolling_median_shift,0.001
+id_24,Rare Event,2012-12-18 06:32:09.723000+00:00,288,True,0.006944444444444444,False,False,full,44,rolling_median_shift,0.001
+id_24,Rare Event,2012-12-19 00:30:09.723000+00:00,284,True,0.007042253521126761,False,False,full,44,rolling_median_shift,0.001
+id_26,Rare Event,2007-10-09 21:20:55.008000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_27,Rare Event,2007-10-26 12:26:47.505000+00:00,288,True,0.0,True,True,full,44,rolling_median_shift,0.001
+id_28,Rare Event,2007-12-24 02:34:24.999000+00:00,288,True,0.0,True,True,full,44,rolling_median_shift,0.001
+id_29,Rare Event,2008-06-07 15:36:47.475000+00:00,288,True,0.0,True,True,full,44,rolling_median_shift,0.001
+id_31,Rare Event,2008-06-10 16:20:54.975000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_32,Rare Event,2008-10-15 20:23:54.957000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_33,Rare Event,2009-03-08 10:32:54.936000+00:00,288,True,0.006944444444444444,True,True,full,44,rolling_median_shift,0.001
+id_34,Rare Event,2009-06-10 20:07:39.921000+00:00,188,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_40,Rare Event,2009-09-20 14:33:09.906000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_42,Anomaly,2012-12-06 18:34:09.723000+00:00,286,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_44,Rare Event,2010-05-22 18:03:09.870000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_47,Rare Event,2010-03-07 11:29:09.882000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_48,Rare Event,2009-11-22 12:45:09.897000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_49,Rare Event,2011-10-08 07:15:06.792000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_50,Rare Event,2007-07-30 04:27:55.020000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_51,Rare Event,2011-08-14 19:12:39.801000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_55,Rare Event,2011-04-23 08:19:39.819000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_116,Anomaly,2007-04-14 08:14:16.035000+00:00,288,True,0.0,True,True,full,44,rolling_median_shift,0.001
+id_117,Rare Event,2007-05-10 07:12:55.032000+00:00,288,True,0.003472222222222222,False,False,full,44,rolling_median_shift,0.001
+id_117,Rare Event,2007-05-10 07:37:25.032000+00:00,286,True,0.0034965034965034965,False,False,full,44,rolling_median_shift,0.001
+id_117,Rare Event,2007-05-10 12:13:55.032000+00:00,285,True,0.0035087719298245615,False,False,full,44,rolling_median_shift,0.001
+id_118,Anomaly,2007-05-22 05:30:06.120000+00:00,288,True,0.0,True,True,full,44,rolling_median_shift,0.001
+id_121,Anomaly,2007-09-25 22:59:09.099000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_122,Anomaly,2007-09-29 11:58:42.099000+00:00,288,True,0.0,True,True,full,44,rolling_median_shift,0.001
+id_123,Rare Event,2007-10-07 00:31:55.011000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_124,Anomaly,2007-10-26 18:59:42.093000+00:00,238,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_125,Rare Event,2007-12-27 07:27:54.999000+00:00,288,True,0.0,True,True,full,44,rolling_median_shift,0.001
+id_128,Rare Event,2008-05-25 19:31:54.978000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_128,Rare Event,2008-05-25 20:03:54.978000+00:00,286,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_128,Rare Event,2008-05-25 20:08:24.978000+00:00,285,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_128,Rare Event,2008-05-25 20:26:24.978000+00:00,283,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_128,Rare Event,2008-05-25 20:27:54.978000+00:00,283,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_129,Anomaly,2008-07-24 21:43:18.057000+00:00,288,True,0.0,True,True,full,44,rolling_median_shift,0.001
+id_130,Anomaly,2008-08-16 09:05:54.051000+00:00,288,True,0.0,True,True,full,44,rolling_median_shift,0.001
+id_132,Anomaly,2009-01-23 19:26:24.942000+00:00,288,True,0.003472222222222222,True,True,full,44,rolling_median_shift,0.001
+id_133,Rare Event,2009-03-13 03:10:54.936000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_133,Rare Event,2009-03-13 03:30:54.936000+00:00,287,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_134,Anomaly,2009-05-25 13:15:57.924000+00:00,288,True,0.0,True,True,full,44,rolling_median_shift,0.001
+id_134,Anomaly,2009-06-10 11:46:39.921000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_134,Anomaly,2009-06-19 15:19:39.921000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_134,Anomaly,2009-06-22 21:47:09.921000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_136,Rare Event,2009-07-16 20:01:09.915000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_136,Rare Event,2009-07-16 20:28:39.915000+00:00,285,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_138,Anomaly,2009-10-13 06:40:09.903000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_139,Rare Event,2009-12-10 13:11:39.894000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_139,Rare Event,2009-12-10 13:37:02.394000+00:00,283,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_139,Rare Event,2009-12-10 13:39:09.894000+00:00,283,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_139,Rare Event,2009-12-10 13:44:09.894000+00:00,282,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_140,Anomaly,2010-03-22 01:06:59.967000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_142,Anomaly,2010-04-22 01:18:53.964000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_145,Anomaly,2010-05-19 00:47:09.873000+00:00,288,True,0.0,True,True,full,44,rolling_median_shift,0.001
+id_147,Rare Event,2010-08-18 22:31:39.858000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_149,Anomaly,2010-09-07 02:23:09.855000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_150,Anomaly,2010-10-26 17:25:39.846000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_153,Anomaly,2011-01-28 22:30:09.831000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_154,Rare Event,2011-02-23 19:41:39.828000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_155,Rare Event,2011-04-21 23:58:39.819000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_155,Rare Event,2011-04-22 00:17:39.819000+00:00,287,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_155,Rare Event,2011-04-22 01:37:09.819000+00:00,286,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_155,Rare Event,2011-04-24 03:55:09.819000+00:00,287,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_155,Rare Event,2011-04-24 05:14:39.819000+00:00,286,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_155,Rare Event,2011-04-24 06:03:09.819000+00:00,284,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_157,Anomaly,2011-04-19 07:22:09.819000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_159,Rare Event,2011-06-09 03:00:39.813000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_159,Rare Event,2011-06-09 03:24:09.813000+00:00,285,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_159,Rare Event,2011-06-09 03:25:39.813000+00:00,284,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_160,Anomaly,2011-08-12 19:57:32.889000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_164,Rare Event,2011-11-24 17:17:39.786000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_164,Rare Event,2011-11-24 17:39:09.786000+00:00,286,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_164,Rare Event,2011-11-24 17:40:39.786000+00:00,285,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_165,Anomaly,2011-12-28 04:02:39.780000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_166,Anomaly,2012-01-07 03:42:26.865000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_169,Rare Event,2012-06-20 22:45:09.750000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_172,Anomaly,2012-09-19 13:42:51+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_174,Rare Event,2012-10-04 15:18:09.735000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_175,Rare Event,2012-12-06 12:45:09.723000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_175,Rare Event,2012-12-06 13:05:39.723000+00:00,287,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_176,Anomaly,2013-02-09 23:44:53.799000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_177,Anomaly,2013-03-24 16:57:39.705000+00:00,288,True,0.0,True,True,full,44,rolling_median_shift,0.001
+id_180,Rare Event,2013-08-12 02:55:39.681000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_180,Rare Event,2013-08-12 05:55:39.681000+00:00,284,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_180,Rare Event,2013-08-12 08:55:09.681000+00:00,280,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_180,Rare Event,2013-08-12 11:55:09.681000+00:00,276,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_180,Rare Event,2013-08-12 14:55:09.681000+00:00,272,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_180,Rare Event,2013-08-12 17:55:09.681000+00:00,268,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_180,Rare Event,2013-08-12 20:55:09.681000+00:00,264,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_180,Rare Event,2013-08-12 23:55:09.681000+00:00,260,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_180,Rare Event,2013-08-13 02:55:39.681000+00:00,256,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_180,Rare Event,2013-08-13 21:05:09.681000+00:00,279,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_180,Rare Event,2013-08-13 21:52:09.681000+00:00,280,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_180,Rare Event,2013-08-14 18:59:39.681000+00:00,285,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_182,Rare Event,2013-09-12 02:00:39.675000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_182,Rare Event,2013-09-12 02:21:09.675000+00:00,287,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_182,Rare Event,2013-09-12 02:22:09.675000+00:00,287,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_183,Anomaly,2013-09-05 18:32:23.763000+00:00,288,True,0.0,True,True,full,44,rolling_median_shift,0.001
+id_184,Anomaly,2013-10-01 01:13:39.672000+00:00,288,True,0.0,True,True,full,44,rolling_median_shift,0.001
+id_186,Anomaly,2013-11-11 05:27:23.754000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001
+id_187,Anomaly,2013-11-19 14:57:17.751000+00:00,288,True,0.0,False,False,full,44,rolling_median_shift,0.001

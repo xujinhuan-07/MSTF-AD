@@ -1,0 +1,66 @@
+category,event_id,background_available,low_background_detected
+Anomaly,id_116,True,True
+Anomaly,id_118,True,True
+Anomaly,id_121,True,True
+Anomaly,id_122,True,True
+Anomaly,id_124,True,True
+Anomaly,id_129,True,True
+Anomaly,id_130,True,True
+Anomaly,id_132,True,True
+Anomaly,id_134,True,True
+Anomaly,id_138,True,False
+Anomaly,id_140,True,True
+Anomaly,id_142,True,True
+Anomaly,id_145,True,True
+Anomaly,id_149,True,True
+Anomaly,id_150,True,True
+Anomaly,id_153,True,False
+Anomaly,id_157,True,False
+Anomaly,id_160,True,True
+Anomaly,id_165,True,True
+Anomaly,id_166,True,True
+Anomaly,id_172,True,True
+Anomaly,id_176,True,True
+Anomaly,id_177,True,True
+Anomaly,id_18,True,True
+Anomaly,id_183,True,True
+Anomaly,id_184,True,True
+Anomaly,id_186,True,True
+Anomaly,id_187,True,True
+Anomaly,id_42,True,False
+Rare Event,id_117,True,True
+Rare Event,id_123,True,True
+Rare Event,id_125,True,True
+Rare Event,id_128,True,True
+Rare Event,id_133,True,True
+Rare Event,id_136,True,True
+Rare Event,id_139,True,True
+Rare Event,id_14,True,True
+Rare Event,id_147,True,True
+Rare Event,id_15,True,True
+Rare Event,id_154,True,True
+Rare Event,id_155,True,True
+Rare Event,id_159,True,True
+Rare Event,id_164,True,False
+Rare Event,id_169,True,False
+Rare Event,id_174,True,False
+Rare Event,id_175,True,True
+Rare Event,id_180,True,True
+Rare Event,id_182,True,True
+Rare Event,id_24,True,False
+Rare Event,id_26,True,True
+Rare Event,id_27,True,True
+Rare Event,id_28,True,True
+Rare Event,id_29,True,True
+Rare Event,id_31,True,True
+Rare Event,id_32,True,True
+Rare Event,id_33,True,True
+Rare Event,id_34,True,False
+Rare Event,id_40,True,False
+Rare Event,id_44,True,True
+Rare Event,id_47,True,False
+Rare Event,id_48,True,False
+Rare Event,id_49,True,False
+Rare Event,id_50,True,False
+Rare Event,id_51,True,False
+Rare Event,id_55,True,True

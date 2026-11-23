@@ -1,0 +1,5 @@
+model,registered_primary,seed_count,paired_lost_events_seed42,paired_lost_events_seed43,paired_lost_events_seed44,all_seeds_retain_paired_events,mean_fpr_change,mean_false_episodes_per_channel_day_change,mean_rare_hit_change,research_joint_gate,strong_lost_events_seed42,strong_lost_events_seed43,strong_lost_events_seed44,engineering_reference_gate,engineering_joint_gate,eligible_for_registered_followup
+none,False,3,0,0,0,True,0.0,0.0,0.0,False,0,0,1,False,False,False
+long_history,False,3,0,0,0,True,-0.022846769673903367,-0.6328501234507531,1.6666666666666679,False,0,0,0,False,False,False
+cross_channel,False,3,0,0,0,True,0.017335371642304365,-1.2549658710951395,0.6666666666666679,False,0,0,0,False,False,False
+full,True,3,0,0,0,True,0.01333351910480679,-1.5148724885444755,-0.33333333333333215,False,0,0,0,False,False,False

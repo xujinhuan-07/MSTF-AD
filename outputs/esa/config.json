@@ -1,0 +1,13 @@
+{
+  "channel": "channel_41",
+  "raw_points": 15381169,
+  "bins_minutes": 5,
+  "lookback_bins": 12,
+  "fit_windows": 709378,
+  "training_examples": 16838,
+  "positive_training_examples": 449,
+  "calibration_windows": 26484,
+  "test_windows": 736326,
+  "seed": 42,
+  "device": "cuda"
+}

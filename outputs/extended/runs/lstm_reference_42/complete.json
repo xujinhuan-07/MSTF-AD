@@ -1,0 +1,17 @@
+{
+  "model": "lstm",
+  "seed": 42,
+  "setting": {
+    "name": "reference",
+    "factor": "reference",
+    "value": "reference",
+    "length": 128,
+    "learning_rate": 0.001,
+    "dropout": 0.2,
+    "positive_weight": null
+  },
+  "parameters": 33889,
+  "positive_weight": 3.9533678756476682,
+  "training_seconds": 9.953631399999999,
+  "finished_utc": "2026-11-21T09:16:49.093210+00:00"
+}

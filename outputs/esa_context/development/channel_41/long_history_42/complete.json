@@ -1,0 +1,16 @@
+{
+  "model": "long_history",
+  "seed": 42,
+  "stage": "development",
+  "channel": "channel_41",
+  "sha256": {
+    "cost.json": "34dded6458a997f3d3a1481b3ec59717f5470cba95602a03cf111959c2701c83",
+    "daily_thresholds.parquet": "1dc72dbee2bb18a3003b2ca3eff2b95190354454b32e5128b7b2b68d0fbeb238",
+    "event_background.csv": "9918f67ca726f99cf03d221f025cbc0f5addf6b003f48adc8563306d5709daa0",
+    "event_predictions.csv": "c65aa0c0e4e95f8da260ce1952b25746b087e034a49a42e4119f2690ae776503",
+    "policy_metrics.csv": "44b0120e8d8cee59f06c832d4cea3f3e0c62ef110b9a718bf58f5fb39d41646b",
+    "scores.npz": "b88120126f1243b39dfb645da6d9184b9a88aaf36665456774e4a52533c90df4",
+    "training_loss.csv": "4b92f56f22ab225f64c07d2319eb76113723e26de3c62059eeea509cd42a93a2",
+    "weights.pt": "2c5c9c9f60b4cfb2b2f95ee878e11681d3e13b21f6200e32532756153dd9aaf1"
+  }
+}

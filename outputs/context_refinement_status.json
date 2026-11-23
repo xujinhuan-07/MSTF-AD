@@ -1,0 +1,91 @@
+{
+  "completed_utc": "2026-11-22T14:45:32.728867+00:00",
+  "scope": "Sequential exploratory ESA context and normal-relation studies on a previously inspected mission; not new external validation.",
+  "experiments_complete": true,
+  "research_goal_achieved": false,
+  "production_model_replaced": false,
+  "course_report_written": false,
+  "context_classification": {
+    "neural_fits": 84,
+    "linear_fits": 14,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "channels": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "registered_primary": {
+      "model": "full",
+      "policy": "fixed",
+      "budget": 0.001
+    },
+    "primary_gate": {
+      "model": "full",
+      "registered_primary": true,
+      "seed_count": 3,
+      "paired_lost_events_seed42": 0,
+      "paired_lost_events_seed43": 0,
+      "paired_lost_events_seed44": 0,
+      "all_seeds_retain_paired_events": true,
+      "mean_fpr_change": 0.01333351910480679,
+      "mean_false_episodes_per_channel_day_change": -1.5148724885444755,
+      "mean_rare_hit_change": -0.33333333333333215,
+      "research_joint_gate": false,
+      "strong_lost_events_seed42": 0,
+      "strong_lost_events_seed43": 0,
+      "strong_lost_events_seed44": 0,
+      "engineering_reference_gate": false,
+      "engineering_joint_gate": false,
+      "eligible_for_registered_followup": false
+    },
+    "assessment": "outputs/esa_context/assessment.json"
+  },
+  "normal_relation_prediction": {
+    "deterministic_ridge_fits": 14,
+    "replicated_seed_count": 0,
+    "registered_primary": {
+      "model": "ridge_full",
+      "policy": "fixed",
+      "budget": 0.001
+    },
+    "assessment": "outputs/esa_conditional/assessment.json"
+  },
+  "recommendation": {
+    "model": "global_std",
+    "policy": "rolling_quantile",
+    "budget": 0.001,
+    "unique_anomalies": 29,
+    "detected_anomalies": 27,
+    "low_background_diagnostic_hits": 27,
+    "false_episodes_per_valid_channel_day": 0.129986,
+    "uncovered_events": [
+      "id_153",
+      "id_157"
+    ],
+    "description": "Existing verified engineering reference; no newly validated neural replacement."
+  },
+  "verification": {
+    "checks_passed": 106,
+    "failures": 0,
+    "command": "python -B -m unittest discover -s tests -v",
+    "log_sha256": "e9bbae0feec842467683c7fde8fcfd0a105974f2404488e1416f465654ee45b7",
+    "saved_model_calibration_probe": 4096,
+    "note": "Only a plot-legend layout adjustment followed the full suite; audit regenerated, metric/model logic unchanged."
+  },
+  "environment": {
+    "python": "3.9.25",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "sklearn": "1.6.1",
+    "torch": "1.11.0+cu113",
+    "cuda": "11.3",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  }
+}

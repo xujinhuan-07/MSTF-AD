@@ -1,0 +1,52 @@
+{
+  "format_version": 1,
+  "variant": "mstf",
+  "seed": 42,
+  "split_seed": 42,
+  "length": 128,
+  "epochs": 30,
+  "n_fit": 956,
+  "n_calibration": 319,
+  "score_type": "logit",
+  "alarm_rule": "score > threshold",
+  "feature_names": [
+    "duration",
+    "len",
+    "mean",
+    "var",
+    "std",
+    "kurtosis",
+    "skew",
+    "n_peaks",
+    "smooth10_n_peaks",
+    "smooth20_n_peaks",
+    "diff_peaks",
+    "diff2_peaks",
+    "diff_var",
+    "diff2_var",
+    "gaps_squared",
+    "len_weighted",
+    "var_div_duration",
+    "var_div_len"
+  ],
+  "thresholds": {
+    "0.01": 3.4186410903930664,
+    "0.05": 3.4186410903930664,
+    "0.1": 3.4186410903930664
+  },
+  "dataset_md5": {
+    "dataset.csv": "5246fdc5e4630a4cecbf7fb6bc8b795e",
+    "segments.csv": "72f109630abb933a386106897a631188"
+  },
+  "training_device": "cuda",
+  "inference_device": "cpu",
+  "torch_version": "1.11.0+cu113",
+  "numpy_version": "1.26.4",
+  "files": {
+    "development_split.csv": "b87c543c1109a02f7fdb8285991db178a11bb537ec954be1d13dd63116cb4b03",
+    "preprocessing.npz": "511ad3d09322342521b3d758d80c6223bed99f209fe6b331102fbff6baa8d5d7",
+    "test_metrics.csv": "63e558626fbcb4a62f8c0daed5572f1acaf917a2859f2bb7e0c326875fd61f0b",
+    "test_predictions.csv": "bdab3e262c131c82c29ce832b88f4aa83c0f4bfe9af00ecb4651a205494dc950",
+    "weights.pt": "200bb34c52ffa234e5c64a527056e925383dc4f529028579f8b079d805f16840"
+  }
+}

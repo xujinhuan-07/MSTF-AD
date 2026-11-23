@@ -1,0 +1,17 @@
+{
+  "model": "cnn",
+  "seed": 43,
+  "setting": {
+    "name": "reference",
+    "factor": "reference",
+    "value": "reference",
+    "length": 128,
+    "learning_rate": 0.001,
+    "dropout": 0.2,
+    "positive_weight": null
+  },
+  "parameters": 20481,
+  "positive_weight": 3.9533678756476682,
+  "training_seconds": 3.6196701000000004,
+  "finished_utc": "2026-11-21T09:16:34.616150+00:00"
+}

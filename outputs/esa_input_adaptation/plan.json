@@ -1,0 +1,55 @@
+{
+  "reference_mode": "unfiltered",
+  "reference_settings": {
+    "history_days": 30,
+    "lag_days": 1,
+    "min_history_windows": 2016,
+    "guard_width_iqr": 6.0,
+    "max_center_step_iqr": 0.25,
+    "scale_ratio_lower": 0.95,
+    "scale_ratio_upper": 1.05,
+    "scale_floor_training_iqr": 0.1,
+    "scale_ceiling_training_iqr": 10.0
+  },
+  "warmup_days": 365,
+  "target_coordinate": "Unlabelled prefix median/IQR; no post-prefix fitting data used to initialize references.",
+  "window_transform": "One target-day reference for all 12 bins; amplitude/peaks/changes/statistics transformed consistently; count/coverage unchanged.",
+  "modes": [
+    "raw_matched",
+    "causal_normalized"
+  ],
+  "seed": 42,
+  "device": "cpu",
+  "epochs": 12,
+  "model": "Unmodified original ESA MSTF",
+  "paired_control": "Same selected fitting timestamps after warm-up; original raw inputs vs normalized inputs; separate fitting-only quantile transforms.",
+  "primary": "causal_normalized fixed threshold at .001; all budgets and original rolling policies reported",
+  "development": {
+    "channel": 41,
+    "fit_end": "2005-01-01",
+    "calibration_end": "2005-05-01",
+    "evaluation_end": "2006-10-01"
+  },
+  "replay": {
+    "channels": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "fit_end": "2006-10-01",
+    "calibration_end": "2007-01-01"
+  },
+  "promotion": "No lost raw-matched fixed unique anomaly; lower window FPR and false episodes, no extra rare-event hits; separately compare full-period original and stronger std rolling.",
+  "scope": "Follow-up exploratory replay after earlier adaptation failed, not untouched official testing. One seed.",
+  "source_sha256": {
+    "esa_input_adaptation.py": "31a2df7b3e5a563fe8f2f0f9d364785424b2974401b1e23bc72de0c58323b351",
+    "esa_adaptation.py": "0ef73debf7f096ab407dd4e30558631d8198f93506aa2810fa713ea361ace722",
+    "esa_experiment.py": "ef9e839d0c8e8f77fe4dd8ab48541997976959aa026f4d5e44d933efa44d6b99",
+    "esa_rolling.py": "4a7244a748afaef92d0f81fe9c9ca6bcf1e5448359a9e9f63febfccc910543bf",
+    "mstf.py": "6309074b04fee723610687b1336b53272a78290080e7592c2e81677d92603bbc"
+  },
+  "created_utc": "2026-11-21T11:45:30.161078+00:00"
+}
