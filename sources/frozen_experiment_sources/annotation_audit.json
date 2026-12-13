@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "files": [
+    {
+      "file": "analyze_extended.py",
+      "frozen_sha256": "9473b36a945ab358fddd9e85467f8633fdfa01660affd7e00bc44b0679895415",
+      "current_sha256": "3b7708983dfc217d5ce86988ce483cd6313fc8437d61e545347beec31aa4bb88",
+      "executable_ast_unchanged": true,
+      "note": "Current source adds explanatory module strings; frozen experiment bytes preserved separately."
+    },
+    {
+      "file": "baselines.py",
+      "frozen_sha256": "9c03b5447686f6bdbbfd4c1e0ad0f19f655af9f430c768b4180c2c204f4faf55",
+      "current_sha256": "081206eb1c500d5b2e6531fa846df65e6051645891625cd305229bd73ab5163e",
+      "executable_ast_unchanged": true,
+      "note": "Current source adds explanatory module strings; frozen experiment bytes preserved separately."
+    },
+    {
+      "file": "case_study.py",
+      "frozen_sha256": "75fad1d777802b9e1a44134e89cc785c1338439e9f1cd42ec4154ea78ee9e0ff",
+      "current_sha256": "044759a936b3ea3ccc097f6b3eac60ca70ec418fe0976dd73864fe14ea43365b",
+      "executable_ast_unchanged": true,
+      "note": "Current source adds explanatory module strings; frozen experiment bytes preserved separately."
+    },
+    {
+      "file": "comparison_models.py",
+      "frozen_sha256": "eddc06c9b389dd92dd3f66ecac3525b2f45c33f58bde874fdd89ec85057bf16b",
+      "current_sha256": "3d4956e83f96b21d4db60b4701bfcbe0e868bb4e0de43228f1d773be92d1d252",
+      "executable_ast_unchanged": true,
+      "note": "Current source adds explanatory module strings; frozen experiment bytes preserved separately."
+    },
+    {
+      "file": "experiment.py",
+      "frozen_sha256": "a4a7874ed05fc0df431f6be2aefe823fefb5f88ea9aac246616df6964d1e21cc",
+      "current_sha256": "5a53554dce4e6f41cbf40d85b1610181072b07cf35000e49762edf2e846ced67",
+      "executable_ast_unchanged": true,
+      "note": "Current source adds explanatory module strings; frozen experiment bytes preserved separately."
+    },
+    {
+      "file": "extended_experiments.py",
+      "frozen_sha256": "13f50720a2ab350e0e7eb8cff7c1dff729032ca998739ec2abd83a29ab486bff",
+      "current_sha256": "ec1bead3953db705c1417f09365f5586fe37af1394be66a59a047ec0ab8f229d",
+      "executable_ast_unchanged": true,
+      "note": "Current source adds explanatory module strings; frozen experiment bytes preserved separately."
+    }
+  ]
+}

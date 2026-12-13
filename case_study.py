@@ -1,5 +1,5 @@
 """Summarize held-out MSTF-AD errors by segment length and sampling cadence."""
-
+"""	复盘误报和漏报，按通道等条件统计错误，选取波形案例"""
 import argparse
 from pathlib import Path
 

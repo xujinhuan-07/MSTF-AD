@@ -1,5 +1,5 @@
 """Evaluate classical baselines on the OPSSAT-AD official training partition."""
-
+"""	定义并评价逻辑回归、RBF-SVM、随机森林、Isolation Forest；还提供共享的数据划分、阈值选择和指标计算函数"""
 import argparse
 from pathlib import Path
 

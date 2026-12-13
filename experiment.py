@@ -1,5 +1,5 @@
 """Run a shared low-false-alarm protocol for baseline and MSTF-AD variants."""
-
+"""主实验入口：比较传统基线、仅统计、仅时序、拼接、门控、单尺度和普通 BCE 等配置"""
 import argparse
 import json
 from pathlib import Path

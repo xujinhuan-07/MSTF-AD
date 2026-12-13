@@ -23,11 +23,11 @@
     const svg = $('import-wave'); svg.replaceChildren();
     const values = result.points.map(p=>p[1]);
     const min = Math.min(...values), max = Math.max(...values), spread=max-min||1;
-    const x=t=>60+t/result.duration*820, y=v=>180-(v-min)/spread*145;
+    const x=t=>110+t/result.duration*750, y=v=>180-(v-min)/spread*145;
     for(let i=0;i<4;i++) {
       const yy=35+i*145/3, value=max-i*spread/3;
-      svg.append(svgElement('line',{x1:60,x2:880,y1:yy,y2:yy,stroke:'#ffffff12'}));
-      svg.append(svgElement('text',{x:50,y:yy+4,fill:'#9eb4c5','font-size':11,'text-anchor':'end'},Number(value.toPrecision(3)).toString()));
+      svg.append(svgElement('line',{x1:110,x2:860,y1:yy,y2:yy,stroke:'#ffffff12'}));
+      svg.append(svgElement('text',{x:100,y:yy+4,fill:'#9eb4c5','font-size':14,'text-anchor':'end'},Number(value.toPrecision(3)).toString()));
     }
     let d='';
     result.points.forEach((point,i)=>{
@@ -40,7 +40,7 @@
       const dot=svgElement('circle',{cx:x(point[0]),cy:y(point[1]),r:1.6,fill:'#b6e6e0'});
       dot.append(svgElement('title',{},point[0]+' 秒 / '+point[1])); svg.append(dot);
     });
-    for(let i=0;i<5;i++)svg.append(svgElement('text',{x:x(result.duration*i/4),y:211,fill:'#9eb4c5','font-size':11,'text-anchor':'middle'},(result.duration*i/4).toFixed(0)+' s'));
+    for(let i=0;i<5;i++)svg.append(svgElement('text',{x:x(result.duration*i/4),y:211,fill:'#9eb4c5','font-size':14,'text-anchor':'middle'},(result.duration*i/4).toFixed(0)+' s'));
   }
   $('import-form').addEventListener('submit', async event => {
     event.preventDefault();

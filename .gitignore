@@ -43,3 +43,8 @@ Thumbs.db
 
 # Downloaded paper copies; citations and source metadata remain versioned
 /sources/*.pdf
+
+# Personal reports and local publication packaging are not published.
+/reports/
+/PUBLICATION_MANIFEST.json
+/docs/publication_checks/

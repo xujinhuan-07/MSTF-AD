@@ -1,3 +1,4 @@
+
 param(
     [string]$Python = 'D:\Anaconda3\envs\chengxu\python.exe',
     [ValidateSet('cpu', 'cuda')][string]$Device = 'cuda'
@@ -12,3 +13,6 @@ try {
 } finally {
     Pop-Location
 }
+
+
+"""	顺序调用补充实验和分析脚本的快捷入口"""

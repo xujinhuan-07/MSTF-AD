@@ -82,8 +82,8 @@
     const min = lo - padding;
     const max = hi + padding;
     const exponent = Math.floor(Math.log10(Math.max(Math.abs(lo), Math.abs(hi)) || 1));
-    const left = width < 450 ? 47 : 54;
-    const right = width - 13;
+    const left = width < 450 ? 58 : 68;
+    const right = width - 24;
     const top = 32;
     const bottom = height - 30;
     return {width, height, left, right, top, bottom, min, max, exponent,
@@ -113,7 +113,7 @@
     canvas.height = Math.round(g.height * ratio);
     context.setTransform(ratio, 0, 0, ratio, 0, 0);
     context.clearRect(0, 0, g.width, g.height);
-    context.font = '10px Geist, "Microsoft YaHei", sans-serif';
+    context.font = '14px Geist, "Microsoft YaHei", sans-serif';
     context.fillStyle = "#a7becc";
     context.lineWidth = 1;
     const divisor = 10 ** g.exponent;
@@ -281,19 +281,19 @@
   const overviewSample = data.samples["13"];
   const rawValues = overviewSample.points.map(point => point[1]);
   const rawMin = Math.min(...rawValues), rawMax = Math.max(...rawValues);
-  const overviewX = time => 49 + time / overviewSample.duration * 635;
+  const overviewX = time => 72 + time / overviewSample.duration * 606;
   const overviewY = value => 183 - (value - rawMin) / (rawMax - rawMin) * 153;
   for (let index = 0; index <= 4; index++) {
     const value = rawMin + (rawMax - rawMin) * index / 4;
     const y = overviewY(value);
-    svgNode("line", {x1:49,x2:684,y1:y,y2:y,stroke:"#afdae012"});
-    svgNode("text", {x:36,y:y+4,"text-anchor":"end",fill:"#9db5c4","font-size":10}, (value * 1e5).toFixed(1));
+    svgNode("line", {x1:72,x2:678,y1:y,y2:y,stroke:"#afdae012"});
+    svgNode("text", {x:60,y:y+4,"text-anchor":"end",fill:"#9db5c4","font-size":14}, (value * 1e5).toFixed(1));
   }
   for (let index = 0; index <= 5; index++) {
     const time = overviewSample.duration * index / 5;
-    svgNode("text", {x:overviewX(time),y:209,"text-anchor":"middle",fill:"#9db5c4","font-size":10}, time.toFixed(0) + " s");
+    svgNode("text", {x:overviewX(time),y:209,"text-anchor":"middle",fill:"#9db5c4","font-size":14}, time.toFixed(0) + " s");
   }
-  svgNode("text", {x:13,y:13,fill:"#9db5c4","font-size":10}, "遥测值 × 10⁻⁵");
+  svgNode("text", {x:13,y:13,fill:"#9db5c4","font-size":14}, "遥测值 × 10⁻⁵");
   let waveformPath = "";
   overviewSample.points.forEach((point, index) => {
     const startsRun = index === 0 || point[0] - overviewSample.points[index - 1][0] > 3 * overviewSample.sampling;
@@ -402,12 +402,12 @@
       svg.append(element); return element;
     };
     const rows = result.timeline, maximum = Math.max(...rows.map(row => Math.abs(row.contribution))) || 1;
-    const left = 53, right = 605, middle = 120, height = 84;
+    const left = 78, right = 605, middle = 120, height = 84;
     const duration = rows[rows.length-1].time || 1;
     for (const ratio of [-1, 0, 1]) {
       const y = middle-ratio*height;
       append("line", {x1:left, x2:right, y1:y, y2:y, stroke:ratio ? "#afdae015" : "#afdae04a"});
-      append("text", {x:left-9, y:y+4, "text-anchor":"end", fill:"#9eb4c5", "font-size":11}, ratio ? (ratio*maximum).toFixed(2) : "0");
+      append("text", {x:left-9, y:y+4, "text-anchor":"end", fill:"#9eb4c5", "font-size":14}, ratio ? (ratio*maximum).toFixed(2) : "0");
     }
     rows.forEach(row => {
       if (!row.observed) return;
@@ -419,7 +419,7 @@
       title.textContent = row.time.toFixed(2) + " 秒 / 编码位置 " + row.position + " / 贡献 " + signedContribution(row.contribution);
       bar.append(title);
     });
-    for (let i=0; i<=4; i++) append("text", {x:left+i/4*(right-left), y:233, "text-anchor":"middle", fill:"#9eb4c5", "font-size":11}, (duration*i/4).toFixed(0)+" s");
+    for (let i=0; i<=4; i++) append("text", {x:left+i/4*(right-left), y:233, "text-anchor":"middle", fill:"#9eb4c5", "font-size":14}, (duration*i/4).toFixed(0)+" s");
   }
   async function loadExplanation() {
     const version = diagnosisVersion, id = sampleControl.value, budget = $("diagnosis-budget").value;
@@ -594,7 +594,7 @@
       const x = index => 85 + index * 575 / Math.max(1,result.settings.length - 1);
       [0,.25,.5,.75,1].forEach(value => {
         add("line", {x1:55,x2:720,y1:y(value),y2:y(value),stroke:"#b9d9e116"});
-        add("text", {x:43,y:y(value)+4,"text-anchor":"end",fill:"#a3bdcc","font-size":11}, (value * 100).toFixed(0) + "%");
+        add("text", {x:43,y:y(value)+4,"text-anchor":"end",fill:"#a3bdcc","font-size":14}, (value * 100).toFixed(0) + "%");
       });
       [{field:"recall",color:"#96dfd0",label:"召回率"},{field:"fpr",color:"#d8b093",label:"误报率"}].forEach((series, seriesIndex) => {
         const line = result.settings.map((row,index) => [x(index), y(row[series.field])].join(",")).join(" ");
@@ -610,9 +610,9 @@
           point.append(tooltip);
         });
         add("circle", {cx:520+seriesIndex*100,cy:14,r:3,fill:series.color});
-        add("text", {x:531+seriesIndex*100,y:18,fill:"#bcd2dc","font-size":11}, series.label);
+        add("text", {x:531+seriesIndex*100,y:18,fill:"#bcd2dc","font-size":14}, series.label);
       });
-      result.settings.forEach((row,index) => add("text", {x:x(index),y:253,"text-anchor":"middle",fill:"#aec6d3","font-size":11}, formatValue(row)));
+      result.settings.forEach((row,index) => add("text", {x:x(index),y:253,"text-anchor":"middle",fill:"#aec6d3","font-size":14}, formatValue(row)));
       table("sensitivity-table", [factorNames[params.factor], "召回率 ± 标准差", "误报率 ± 标准差", "AP ± 标准差", "训练次数"], result.settings.map(row => [
         formatValue(row), pct(row.recall) + " ± " + pct(row.recall_std), pct(row.fpr) + " ± " + pct(row.fpr_std),
         row.average_precision.toFixed(4) + " ± " + row.average_precision_std.toFixed(4), row.runs]));
@@ -715,4 +715,19 @@
   await Promise.all([loadCatalog(), loadModels(), loadAlerts(), loadSensitivity()]);
   show("system-status", "数据已就绪 · 本机模型推理");
   $("app-main").setAttribute("aria-busy", "false");
+})();
+
+// SVG viewBoxes scale geometries; keep text legible in actual screen pixels.
+(() => {
+  const charts = document.querySelectorAll('.plot-scroll svg');
+  function sizeLabels(svg) {
+    const width = svg.getBoundingClientRect().width;
+    if (!width || !svg.viewBox.baseVal.width) return;
+    const size = 14 * svg.viewBox.baseVal.width / width;
+    svg.querySelectorAll('text').forEach(text => text.setAttribute('font-size', size.toFixed(2)));
+  }
+  charts.forEach(svg => {
+    new ResizeObserver(() => sizeLabels(svg)).observe(svg);
+    new MutationObserver(() => sizeLabels(svg)).observe(svg, {childList:true, subtree:true});
+  });
 })();

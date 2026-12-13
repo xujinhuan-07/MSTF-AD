@@ -1,5 +1,5 @@
 """Run predeclared independent baselines and development-only sensitivity studies."""
-
+"""	训练和评价补充基线；执行输入长度、学习率、Dropout、正类权重与阈值规则实验"""
 import os
 os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
 

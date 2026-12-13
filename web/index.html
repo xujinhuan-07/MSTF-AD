@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#091c29">
   <title>遥测实验室 · 航天遥测异常检测</title>
-  <link rel="stylesheet" href="theme.css">
-  <link rel="stylesheet" href="explanations.css">
-  <link rel="stylesheet" href="workflow.css">
-  <script src="dashboard.js" defer></script>
-  <script src="workflow.js" defer></script>
+  <link rel="stylesheet" href="theme.css?v=20261209-readable">
+  <link rel="stylesheet" href="explanations.css?v=20261209-readable">
+  <link rel="stylesheet" href="workflow.css?v=20261209-readable">
+  <script src="dashboard.js?v=20261209-readable" defer></script>
+  <script src="workflow.js?v=20261209-readable" defer></script>
 </head>
 <body>
   <div class="atmosphere" aria-hidden="true"><div class="haze one"></div><div class="haze two"></div><div class="orbit"></div></div>
@@ -43,7 +43,7 @@
           <div><span>唯一异常检出</span><strong id="overview-events"></strong><small>全局标准差 / 滚动分位数</small></div>
         </section>
         <div class="overview-main">
-          <section class="overview-signal signal-stage" aria-labelledby="overview-signal-title"><div class="signal-toolbar"><h2 id="overview-signal-title" class="chart-title"><span class="line-key"></span>在轨遥测切片</h2><button class="text-action" data-open="diagnosis">查看诊断 <span aria-hidden="true">↗</span></button></div><div class="overview-wave-meta">CADC0872 / 磁强计通道 / 异常片段 13</div><svg id="overview-wave" viewBox="0 0 700 220" role="img" aria-label="片段 13 的 230 个原始遥测采样点，121 至 170 秒出现零值平台"></svg><div class="chart-bottom"><span>230 个实测点 / 229 秒</span><span>保留原始波形与零值</span></div></section>
+          <section class="overview-signal signal-stage" aria-labelledby="overview-signal-title"><div class="signal-toolbar"><h2 id="overview-signal-title" class="chart-title"><span class="line-key"></span>在轨遥测切片</h2><button class="text-action" data-open="diagnosis">查看诊断 <span aria-hidden="true">↗</span></button></div><div class="overview-wave-meta">CADC0872 / 磁强计通道 / 异常片段 13</div><div class="plot-scroll"><svg id="overview-wave" viewBox="0 0 700 220" role="img" aria-label="片段 13 的 230 个原始遥测采样点，121 至 170 秒出现零值平台"></svg></div><div class="chart-bottom"><span>230 个实测点 / 229 秒</span><span>保留原始波形与零值</span></div></section>
           <section class="overview-benefit glass" aria-labelledby="overview-benefit-title"><h2 id="overview-benefit-title">滚动阈值的告警收益</h2><strong id="overview-reduction"></strong><p>每有效通道日误报告警下降</p><div class="benefit-comparison"><span>固定阈值</span><b id="overview-fixed"></b></div><div class="benefit-comparison"><span>滚动分位数</span><b id="overview-rolling"></b></div><small>保留原先检出的 27 个异常事件。<br>全局标准差模型 / 0.1% 校准预算</small><button class="text-action" data-open="alerts">查看连续告警 <span aria-hidden="true">↗</span></button></section>
         </div>
         <div class="overview-detail">
@@ -57,7 +57,7 @@
           <div class="section-heading"><div><h2 id="import-title">让新片段进入视野</h2><p class="foot-context">导入一个 CSV，使用当前 MSTF-AD 模型现场检测。</p></div><a class="text-action" href="/api/download?kind=import_example" download>下载格式示例</a></div>
           <form id="import-form"><div class="import-fields"><label class="file-slot">选择遥测 CSV<input id="import-file" type="file" accept=".csv,text/csv" required><span>timestamp,value / UTF-8 / 最大 1 MB</span></label><label>对应通道<select id="import-channel" required aria-label="导入通道"><option>CADC0872</option><option>CADC0873</option><option>CADC0874</option><option>CADC0884</option><option>CADC0886</option><option>CADC0888</option><option>CADC0890</option><option>CADC0892</option><option>CADC0894</option></select></label><label>标称采样间隔 / 秒<input id="import-sampling" type="number" min="1" max="86399" step="1" value="1" required></label><label>校准误报预算<select id="import-budget"><option value="0.01">1%</option><option value="0.05" selected>5%</option><option value="0.1">10%</option></select></label></div><div class="import-actions"><button class="primary-action" id="import-run" type="submit">检测新片段</button><span id="import-status" role="status">支持 8–1040 个测点、整秒间隔、时长不足 24 小时的单通道片段。</span></div></form>
           <p class="foot-context">时间戳需带 Z 或时区偏移，按时间递增；数值单位和物理含义须与所选通道一致。文件仅在本机处理，检测记录临时保留一小时；新文件没有人工标注。</p>
-          <div id="import-result" hidden><div class="import-result-head"><div><span id="import-meta"></span><h3 id="import-verdict"></h3></div><div><span>异常分数 / 阈值</span><strong id="import-score"></strong></div><a id="import-download" class="download-action" download>下载检测结果</a></div><svg id="import-wave" viewBox="0 0 900 230" role="img" aria-label="导入片段的原始时间轴波形"></svg><p id="import-notes" class="foot-context"></p></div>
+          <div id="import-result" hidden><div class="import-result-head"><div><span id="import-meta"></span><h3 id="import-verdict"></h3></div><div><span>异常分数 / 阈值</span><strong id="import-score"></strong></div><a id="import-download" class="download-action" download>下载检测结果</a></div><div class="plot-scroll"><svg id="import-wave" viewBox="0 0 900 230" role="img" aria-label="导入片段的原始时间轴波形"></svg></div><p id="import-notes" class="foot-context"></p></div>
         </section>
         <div class="intro"><div><div class="eyebrow"><span class="status-dot"></span>OPSSAT-AD 真实片段回放</div><h1 id="diagnosis-title">在轨遥测的异常剖面</h1><p>在轨信号、异常分数与人工标注，在同一个视野中对照。</p></div><div class="source"><b id="source-channel">—</b><span>官方测试集 / 单通道片段</span></div></div>
         <fieldset class="filters" id="diagnosis-filters" disabled><legend class="sr-only">诊断筛选</legend>
@@ -94,7 +94,7 @@
             <div class="explanation-summary glass"><div><span>正常拟合参考</span><strong id="explanation-reference"></strong></div><div><span>时序输入贡献</span><strong id="explanation-temporal"></strong></div><div><span>统计输入贡献</span><strong id="explanation-statistical"></strong></div><div><span>数值核对</span><strong id="explanation-quality"></strong></div></div>
             <div class="explanation-grid">
               <section class="explanation-features" aria-label="统计特征贡献"><div class="signal-toolbar"><h3 class="chart-title">统计特征贡献</h3><span class="chart-context">按贡献幅度排序 / logit</span></div><div class="attribution-legend"><span class="contribution-negative">降低分数</span><span class="contribution-positive">推动异常分数</span></div><div id="attribution-bars"></div><button id="toggle-attributions" class="text-action" type="button" aria-expanded="false">展开全部 18 项</button></section>
-              <section class="explanation-time" aria-label="波形位置贡献"><div class="signal-toolbar"><h3 class="chart-title">波形位置贡献</h3><span class="chart-context">模型编码网格 / 非逐采样点因果解释</span></div><svg id="attribution-time" viewBox="0 0 620 250" role="img" aria-label="时序位置对异常分数的正负贡献"></svg><p class="foot-context">上方暖色推动异常分数，下方青色降低分数。数据缺口保持空白；不会把缺失掩码归因为故障。</p></section>
+              <section class="explanation-time" aria-label="波形位置贡献"><div class="signal-toolbar"><h3 class="chart-title">波形位置贡献</h3><span class="chart-context">模型编码网格 / 非逐采样点因果解释</span></div><div class="plot-scroll"><svg id="attribution-time" viewBox="0 0 620 250" role="img" aria-label="时序位置对异常分数的正负贡献"></svg></div><p class="foot-context">上方暖色推动异常分数，下方青色降低分数。数据缺口保持空白；不会把缺失掩码归因为故障。</p></section>
             </div>
             <div class="explanation-footer"><p>归因解释模型的数值判定，不代表物理故障原因。</p><div><a id="explanation-features-download" class="text-action" download>下载特征贡献</a><a id="explanation-time-download" class="text-action" download>下载位置贡献</a></div></div>
             <details class="data-details"><summary>参考与计算核对</summary><p id="explanation-method"></p><p>参考来自同通道拟合集正常片段，按相对进度对齐，并保持当前片段的观测掩码不变。贡献以模型输入空间为基础；相关特征之间可能分摊贡献。积分完整性核对只检查计算误差，不证明归因就是故障原因。</p><a href="https://proceedings.mlr.press/v70/sundararajan17a.html" target="_blank" rel="noopener noreferrer" class="text-action">Integrated Gradients 方法来源</a></details>
@@ -120,7 +120,7 @@
           <p class="foot-context">观察 MSTF-AD 在控制其他条件时的变化。所有参数实验使用相同的拟合、校准与验证划分，官方测试集不参与选参。</p>
           <fieldset class="filters"><legend class="sr-only">参数实验筛选</legend><label>变化参数<select id="sensitivity-factor"><option value="length">序列长度</option><option value="learning_rate">学习率</option><option value="dropout">Dropout</option><option value="positive_weight">正样本权重</option></select></label><label>校准误报预算<select id="sensitivity-budget"><option value="0.01">1%</option><option value="0.05" selected>5%</option><option value="0.1">10%</option></select></label><div class="filter-actions"><a id="sensitivity-download" class="download-action" download>下载参数实验 CSV</a></div></fieldset>
           <p id="sensitivity-status" class="section-status" role="status"></p>
-          <div id="sensitivity-results" hidden><div class="results-stage"><div class="signal-toolbar"><div class="chart-title"><span class="line-key"></span>验证集召回率与误报率</div><span class="chart-context">误差线表示三次训练的标准差</span></div><svg id="sensitivity-chart" viewBox="0 0 760 280" role="img" aria-label="参数变化对验证集召回率和误报率的影响"></svg></div><div class="table-scroll table-heading" id="sensitivity-table"></div>
+          <div id="sensitivity-results" hidden><div class="results-stage"><div class="signal-toolbar"><div class="chart-title"><span class="line-key"></span>验证集召回率与误报率</div><span class="chart-context">误差线表示三次训练的标准差</span></div><div class="plot-scroll"><svg id="sensitivity-chart" viewBox="0 0 760 280" role="img" aria-label="参数变化对验证集召回率和误报率的影响"></svg></div></div><div class="table-scroll table-heading" id="sensitivity-table"></div>
           <div class="section-heading table-heading"><h2>阈值决策对照</h2><a id="thresholds-download" class="text-action" download>下载逐次阈值实验</a></div><p class="foot-context">在参考配置的相同分数上比较阈值规则。F1、F0.5 最优阈值和误报约束阈值只由校准集确定；下表为三次训练的开发验证均值。</p><div class="table-scroll" id="thresholds-table"></div></div>
         </section>
       </section>

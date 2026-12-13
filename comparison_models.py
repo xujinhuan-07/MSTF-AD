@@ -1,5 +1,5 @@
 """Compact sequence baselines sharing MSTF's four-channel, gap-aware input."""
-
+"""	定义 CNN、LSTM、TCN、Transformer 的具体网络结构"""
 import math
 
 import torch
